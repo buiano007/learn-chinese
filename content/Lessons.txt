@@ -1,0 +1,23 @@
+lesson_id|unit|unit_title|order|title|goal|kind
+L01|1|Sounds and Tones|1|The four tones|Hear and say the four tones and the neutral tone|tones
+L02|1|Sounds and Tones|2|Starting sounds|The 21 consonants that start a syllable|initials
+L03|1|Sounds and Tones|3|Ending sounds|The vowel sounds that end a syllable|finals
+L04|1|Sounds and Tones|4|Tone trainer|Listen and pick the tone you hear|tone_drill
+L05|2|First Characters|5|Picture characters|Characters that look like what they mean|characters
+L06|2|First Characters|6|Numbers and positions|One to ten, big, small, up and down|characters
+L07|2|First Characters|7|Building blocks|Small characters join to make new ones|characters
+L08|2|First Characters|8|Everyday characters|Characters you will see everywhere|characters
+L09|3|Survival Chinese|9|Hello and thank you|Greet people and be polite|phrases
+L10|3|Survival Chinese|10|Numbers and age|Count things and say your age|vocab
+L11|3|Survival Chinese|11|Food and drink|Order in a restaurant|phrases
+L12|3|Survival Chinese|12|Shopping|Ask prices and buy things|phrases
+L13|3|Survival Chinese|13|Getting around|Taxis, directions and asking for help|phrases
+L14|4|Everyday Words|14|People and family|Talk about who people are|vocab
+L15|4|Everyday Words|15|Time and weather|Days, times and the weather|vocab
+L16|4|Everyday Words|16|Places and things|Objects around you and where you are|vocab
+L17|4|Everyday Words|17|Action words|Verbs for daily life|vocab
+L18|4|Everyday Words|18|Describing and asking|Adjectives, question words and small words|vocab
+L19|5|First Conversations|19|Meeting someone|Introduce yourself|dialogue
+L20|5|First Conversations|20|At the restaurant|Order a meal and pay|dialogue
+L21|5|First Conversations|21|At the market|Ask the price and bargain|dialogue
+L22|5|First Conversations|22|Taking a taxi|Tell the driver where to go|dialogue

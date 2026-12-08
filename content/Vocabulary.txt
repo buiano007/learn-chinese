@@ -1,0 +1,153 @@
+hanzi|pinyin|meaning|part_of_speech|lesson_id
+谢谢|xièxie|thank you|phrase|L09
+不客气|bú kèqi|you're welcome|phrase|L09
+再见|zàijiàn|goodbye|phrase|L09
+请|qǐng|please; to invite|verb|L09
+对不起|duìbuqǐ|sorry|phrase|L09
+没关系|méi guānxi|it doesn't matter|phrase|L09
+一|yī|one|number|L10
+二|èr|two|number|L10
+三|sān|three|number|L10
+四|sì|four|number|L10
+五|wǔ|five|number|L10
+六|liù|six|number|L10
+七|qī|seven|number|L10
+八|bā|eight|number|L10
+九|jiǔ|nine|number|L10
+十|shí|ten|number|L10
+几|jǐ|how many (small numbers)|question|L10
+岁|suì|years old|measure word|L10
+个|gè|(general measure word)|measure word|L10
+吃|chī|to eat|verb|L11
+喝|hē|to drink|verb|L11
+水|shuǐ|water|noun|L11
+茶|chá|tea|noun|L11
+菜|cài|dish; vegetable|noun|L11
+米饭|mǐfàn|cooked rice|noun|L11
+水果|shuǐguǒ|fruit|noun|L11
+苹果|píngguǒ|apple|noun|L11
+杯子|bēizi|cup; glass|noun|L11
+饭店|fàndiàn|restaurant; hotel|noun|L11
+买|mǎi|to buy|verb|L12
+钱|qián|money|noun|L12
+块|kuài|yuan (spoken money unit)|measure word|L12
+多少|duōshao|how many; how much|question|L12
+东西|dōngxi|thing; stuff|noun|L12
+衣服|yīfu|clothes|noun|L12
+商店|shāngdiàn|shop|noun|L12
+本|běn|(measure word for books)|measure word|L12
+些|xiē|some|measure word|L12
+太|tài|too; extremely|adverb|L12
+漂亮|piàoliang|pretty; beautiful|adjective|L12
+去|qù|to go|verb|L13
+来|lái|to come|verb|L13
+回|huí|to return|verb|L13
+坐|zuò|to sit; to take (a bus, taxi)|verb|L13
+出租车|chūzūchē|taxi|noun|L13
+飞机|fēijī|aeroplane|noun|L13
+火车站|huǒchēzhàn|railway station|noun|L13
+医院|yīyuàn|hospital|noun|L13
+学校|xuéxiào|school|noun|L13
+前面|qiánmiàn|in front|noun|L13
+后面|hòumiàn|behind|noun|L13
+哪儿|nǎr|where|question|L13
+这儿|zhèr|here|pronoun|L13
+那儿|nàr|there|pronoun|L13
+在|zài|at; in; to be at|preposition|L13
+里|lǐ|inside|noun|L13
+上|shàng|on; above|noun|L13
+下|xià|under; below|noun|L13
+我|wǒ|I; me|pronoun|L14
+你|nǐ|you|pronoun|L14
+他|tā|he; him|pronoun|L14
+她|tā|she; her|pronoun|L14
+我们|wǒmen|we; us|pronoun|L14
+人|rén|person|noun|L14
+爸爸|bàba|dad|noun|L14
+妈妈|māma|mum|noun|L14
+儿子|érzi|son|noun|L14
+女儿|nǚ'ér|daughter|noun|L14
+老师|lǎoshī|teacher|noun|L14
+学生|xuésheng|student|noun|L14
+同学|tóngxué|classmate|noun|L14
+朋友|péngyou|friend|noun|L14
+医生|yīshēng|doctor|noun|L14
+先生|xiānsheng|Mr; sir|noun|L14
+小姐|xiǎojiě|Miss|noun|L14
+名字|míngzi|name|noun|L14
+叫|jiào|to be called|verb|L14
+认识|rènshi|to know (a person)|verb|L14
+家|jiā|home; family|noun|L14
+是|shì|to be|verb|L14
+今天|jīntiān|today|noun|L15
+明天|míngtiān|tomorrow|noun|L15
+昨天|zuótiān|yesterday|noun|L15
+上午|shàngwǔ|morning|noun|L15
+中午|zhōngwǔ|noon|noun|L15
+下午|xiàwǔ|afternoon|noun|L15
+年|nián|year|noun|L15
+月|yuè|month|noun|L15
+日|rì|day; date|noun|L15
+星期|xīngqī|week|noun|L15
+点|diǎn|o'clock|measure word|L15
+分钟|fēnzhōng|minute|noun|L15
+现在|xiànzài|now|noun|L15
+时候|shíhou|time; when|noun|L15
+天气|tiānqì|weather|noun|L15
+冷|lěng|cold|adjective|L15
+热|rè|hot|adjective|L15
+下雨|xià yǔ|to rain|verb|L15
+中国|Zhōngguó|China|noun|L16
+北京|Běijīng|Beijing|noun|L16
+书|shū|book|noun|L16
+汉语|Hànyǔ|Chinese language|noun|L16
+字|zì|character; written word|noun|L16
+桌子|zhuōzi|table; desk|noun|L16
+椅子|yǐzi|chair|noun|L16
+电视|diànshì|television|noun|L16
+电脑|diànnǎo|computer|noun|L16
+电影|diànyǐng|film|noun|L16
+猫|māo|cat|noun|L16
+狗|gǒu|dog|noun|L16
+看|kàn|to look; to watch; to read|verb|L17
+听|tīng|to listen|verb|L17
+说话|shuōhuà|to speak|verb|L17
+读|dú|to read aloud|verb|L17
+写|xiě|to write|verb|L17
+看见|kànjiàn|to see|verb|L17
+睡觉|shuìjiào|to sleep|verb|L17
+打电话|dǎ diànhuà|to make a phone call|verb|L17
+做|zuò|to do; to make|verb|L17
+开|kāi|to open; to drive|verb|L17
+住|zhù|to live (somewhere)|verb|L17
+学习|xuéxí|to study|verb|L17
+工作|gōngzuò|to work; job|verb|L17
+爱|ài|to love|verb|L17
+喜欢|xǐhuan|to like|verb|L17
+想|xiǎng|to want to; to think|verb|L17
+会|huì|can (know how to)|verb|L17
+能|néng|can (be able to)|verb|L17
+有|yǒu|to have; there is|verb|L17
+好|hǎo|good|adjective|L18
+大|dà|big|adjective|L18
+小|xiǎo|small|adjective|L18
+多|duō|many; much|adjective|L18
+少|shǎo|few; little|adjective|L18
+高兴|gāoxìng|happy; glad|adjective|L18
+很|hěn|very|adverb|L18
+不|bù|not|adverb|L18
+没|méi|not (have); didn't|adverb|L18
+都|dōu|all; both|adverb|L18
+和|hé|and|conjunction|L18
+这|zhè|this|pronoun|L18
+那|nà|that|pronoun|L18
+哪|nǎ|which|question|L18
+谁|shéi|who|question|L18
+什么|shénme|what|question|L18
+怎么|zěnme|how|question|L18
+怎么样|zěnmeyàng|how is it?|question|L18
+的|de|(shows possession, like 's)|particle|L18
+了|le|(shows a change or a finished action)|particle|L18
+吗|ma|(turns a sentence into a question)|particle|L18
+呢|ne|(and you? / what about…?)|particle|L18
+喂|wéi|hello (on the phone)|phrase|L18

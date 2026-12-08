@@ -1,0 +1,55 @@
+char|pinyin|meaning|radical|strokes|kind|memory_tip|example_word|example_pinyin|example_meaning|lesson_id
+人|rén|person|人|2|picture|A person walking, two legs striding.|中国人|Zhōngguó rén|Chinese person|L05
+口|kǒu|mouth|口|3|picture|An open mouth, drawn as a square.|人口|rénkǒu|population|L05
+日|rì|sun; day|日|4|picture|The sun with a line across the middle.|生日|shēngrì|birthday|L05
+月|yuè|moon; month|月|4|picture|A crescent moon.|一月|yī yuè|January|L05
+山|shān|mountain|山|3|picture|Three peaks, the middle one tallest.|火山|huǒshān|volcano|L05
+水|shuǐ|water|水|4|picture|A stream with drops splashing off each side.|水果|shuǐguǒ|fruit|L05
+火|huǒ|fire|火|4|picture|Flames leaping up, sparks on the sides.|火车|huǒchē|train|L05
+木|mù|tree; wood|木|4|picture|A tree: branches up, roots down.|木头|mùtou|wood|L05
+目|mù|eye|目|5|picture|An eye turned on its side.|目的|mùdì|purpose|L05
+手|shǒu|hand|手|4|picture|A hand with the fingers spread.|手机|shǒujī|mobile phone|L05
+心|xīn|heart|心|4|picture|A heart with drops of feeling around it.|小心|xiǎoxīn|be careful|L05
+门|mén|door; gate|门|3|picture|A door seen from the front.|门口|ménkǒu|doorway|L05
+田|tián|field|田|5|picture|A rice field split into four plots.|田地|tiándì|farmland|L05
+一|yī|one|一|1|symbol|One line.|一个|yí ge|one (of something)|L06
+二|èr|two|二|2|symbol|Two lines.|二月|èr yuè|February|L06
+三|sān|three|一|3|symbol|Three lines.|三月|sān yuè|March|L06
+十|shí|ten|十|2|symbol|A cross, like all ten fingers crossed.|十月|shí yuè|October|L06
+大|dà|big|大|3|picture|A person stretching their arms wide: "this big!"|大学|dàxué|university|L06
+小|xiǎo|small|小|3|picture|A small hook with two tiny bits beside it.|小狗|xiǎo gǒu|puppy|L06
+中|zhōng|middle|丨|4|symbol|A line straight through the middle of a box.|中国|Zhōngguó|China|L06
+上|shàng|up; on|一|3|symbol|A mark standing above the ground line.|上午|shàngwǔ|morning|L06
+下|xià|down; under|一|3|symbol|A mark hanging below the line.|下午|xiàwǔ|afternoon|L06
+天|tiān|sky; day|大|4|compound|A big person (大) with the sky (一) above their head.|今天|jīntiān|today|L06
+女|nǚ|woman|女|3|picture|A woman kneeling with her arms crossed.|女儿|nǚ'ér|daughter|L07
+子|zǐ|child|子|3|picture|A baby wrapped up, arms reaching out.|儿子|érzi|son|L07
+好|hǎo|good|女|6|compound|A woman (女) with her child (子): that is good.|你好|nǐ hǎo|hello|L07
+力|lì|strength|力|2|picture|A strong arm, or an old plough.|能力|nénglì|ability|L07
+男|nán|man|田|7|compound|Strength (力) in the field (田): the one who works it.|男人|nánrén|man|L07
+明|míng|bright|日|8|compound|Sun (日) and moon (月) together: very bright.|明天|míngtiān|tomorrow|L07
+休|xiū|rest|亻|6|compound|A person (亻) leaning on a tree (木) to rest.|休息|xiūxi|to rest|L07
+林|lín|woods|木|8|compound|Two trees make a wood.|森林|sēnlín|forest|L07
+森|sēn|forest|木|12|compound|Three trees make a forest.|森林|sēnlín|forest|L07
+看|kàn|look|目|9|compound|A hand (手) over the eye (目), shading it to look far.|看书|kàn shū|read a book|L07
+马|mǎ|horse|马|3|picture|A horse with its mane and legs.|马上|mǎshàng|right away|L07
+妈|mā|mum|女|6|compound|A woman (女) plus the sound "ma" (马).|妈妈|māma|mum|L07
+吗|ma|question word|口|6|compound|A mouth (口) plus the sound "ma" (马): a spoken question.|好吗|hǎo ma|OK?|L07
+我|wǒ|I; me|戈|7|common|A hand holding a spear: me, defending myself.|我们|wǒmen|we|L08
+你|nǐ|you|亻|7|common|A person (亻) on the left: the one you talk to.|你们|nǐmen|you (plural)|L08
+他|tā|he; him|亻|5|common|A person (亻) on the left: someone else.|他们|tāmen|they|L08
+是|shì|to be|日|9|common|Under the sun (日), things are what they are.|不是|bú shì|is not|L08
+不|bù|not|一|4|common|A bird flying up into the sky and not coming back.|不好|bù hǎo|not good|L08
+有|yǒu|to have|月|6|common|A hand holding a piece of meat (月): to have.|没有|méiyǒu|not have|L08
+爱|ài|love|爫|10|common|A hand (爫) covering a friend (友) with care.|爱人|àirén|husband or wife|L08
+家|jiā|home; family|宀|10|compound|A pig under a roof (宀): a home with food.|大家|dàjiā|everyone|L08
+学|xué|study|子|8|compound|A child (子) under a roof, learning.|学生|xuésheng|student|L08
+生|shēng|life; be born|生|5|picture|A plant growing out of the ground.|生日|shēngrì|birthday|L08
+车|chē|vehicle|车|4|picture|A cart seen from above: wheel and axle.|火车|huǒchē|train|L08
+米|mǐ|rice; metre|米|6|picture|Grains of rice scattered around a stalk.|米饭|mǐfàn|cooked rice|L08
+吃|chī|eat|口|6|compound|A mouth (口) plus a sound part (乞).|好吃|hǎochī|delicious|L08
+喝|hē|drink|口|12|compound|A mouth (口) plus a sound part (曷).|喝水|hē shuǐ|drink water|L08
+茶|chá|tea|艹|9|compound|Grass (艹) above a person (人) and a tree (木): leaves people pick.|喝茶|hē chá|drink tea|L08
+来|lái|come|木|7|common|Once a picture of wheat; now it means "come".|回来|huílai|come back|L08
+去|qù|go|厶|5|common|A person stepping away from the doorway.|回去|huíqu|go back|L08
+国|guó|country|囗|8|compound|Jade (玉) inside borders (囗): a country's treasure.|中国|Zhōngguó|China|L08

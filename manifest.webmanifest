@@ -1,0 +1,13 @@
+{
+  "name": "Zhú · Learn Chinese",
+  "short_name": "Zhú",
+  "description": "Learn Chinese from zero: tones, characters, phrases and conversations.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FAF6F0",
+  "theme_color": "#C8372D",
+  "icons": [
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

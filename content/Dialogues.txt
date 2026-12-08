@@ -1,0 +1,32 @@
+lesson_id|title|turn|speaker|side|hanzi|pinyin|meaning
+L19|Meeting someone|1|You|me|你好！|nǐ hǎo!|Hello!
+L19|Meeting someone|2|Wang Li|them|你好！你叫什么名字？|nǐ hǎo! nǐ jiào shénme míngzi?|Hello! What's your name?
+L19|Meeting someone|3|You|me|我叫大卫。你呢？|wǒ jiào Dàwèi. nǐ ne?|I'm David. And you?
+L19|Meeting someone|4|Wang Li|them|我叫王丽。认识你很高兴。|wǒ jiào Wáng Lì. rènshi nǐ hěn gāoxìng.|I'm Wang Li. Nice to meet you.
+L19|Meeting someone|5|You|me|我也很高兴。|wǒ yě hěn gāoxìng.|Nice to meet you too.
+L19|Meeting someone|6|Wang Li|them|你是哪国人？|nǐ shì nǎ guó rén?|Which country are you from?
+L19|Meeting someone|7|You|me|我是坦桑尼亚人。|wǒ shì Tǎnsāngníyà rén.|I'm from Tanzania.
+L19|Meeting someone|8|Wang Li|them|欢迎你来中国！|huānyíng nǐ lái Zhōngguó!|Welcome to China!
+L20|At the restaurant|1|Waiter|them|你好，几位？|nǐ hǎo, jǐ wèi?|Hello, how many people?
+L20|At the restaurant|2|You|me|两位。|liǎng wèi.|Two.
+L20|At the restaurant|3|Waiter|them|请坐。这是菜单。|qǐng zuò. zhè shì càidān.|Please sit down. Here's the menu.
+L20|At the restaurant|4|You|me|我要一个米饭，一杯茶。|wǒ yào yí ge mǐfàn, yì bēi chá.|I'd like some rice and a cup of tea.
+L20|At the restaurant|5|Waiter|them|好的。还要什么？|hǎo de. hái yào shénme?|OK. Anything else?
+L20|At the restaurant|6|You|me|不要了，谢谢。|bú yào le, xièxie.|That's all, thanks.
+L20|At the restaurant|7|You|me|买单！|mǎidān!|The bill, please!
+L20|At the restaurant|8|Waiter|them|一共三十五块。|yígòng sānshíwǔ kuài.|Thirty-five yuan altogether.
+L21|At the market|1|You|me|苹果多少钱一斤？|píngguǒ duōshao qián yì jīn?|How much are the apples per jin?
+L21|At the market|2|Seller|them|八块一斤。|bā kuài yì jīn.|Eight yuan a jin.
+L21|At the market|3|You|me|太贵了！便宜一点吧。|tài guì le! piányi yìdiǎn ba.|Too expensive! A bit cheaper?
+L21|At the market|4|Seller|them|好吧，七块。|hǎo ba, qī kuài.|OK, seven yuan.
+L21|At the market|5|You|me|我买两斤。|wǒ mǎi liǎng jīn.|I'll take two jin.
+L21|At the market|6|Seller|them|一共十四块。|yígòng shísì kuài.|Fourteen yuan altogether.
+L21|At the market|7|You|me|给你。谢谢！|gěi nǐ. xièxie!|Here you are. Thanks!
+L22|Taking a taxi|1|Driver|them|你好，去哪儿？|nǐ hǎo, qù nǎr?|Hello, where to?
+L22|Taking a taxi|2|You|me|我去北京火车站。|wǒ qù Běijīng huǒchēzhàn.|Beijing railway station, please.
+L22|Taking a taxi|3|You|me|远吗？|yuǎn ma?|Is it far?
+L22|Taking a taxi|4|Driver|them|不太远，二十分钟。|bú tài yuǎn, èrshí fēnzhōng.|Not too far. Twenty minutes.
+L22|Taking a taxi|5|You|me|在这儿停，谢谢。|zài zhèr tíng, xièxie.|Stop here, thanks.
+L22|Taking a taxi|6|Driver|them|三十块。|sānshí kuài.|Thirty yuan.
+L22|Taking a taxi|7|You|me|可以用微信吗？|kěyǐ yòng Wēixìn ma?|Can I pay with WeChat?
+L22|Taking a taxi|8|Driver|them|可以。|kěyǐ.|Sure.

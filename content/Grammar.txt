@@ -1,0 +1,14 @@
+pattern|title|explanation|example_hanzi|example_pinyin|example_meaning|lesson_id
+Number + 个 + noun|Counting things|Put a measure word between a number and a noun. 个 works for most things.|三个人|sān ge rén|three people|L10
+我要 + thing|Ordering|要 means "I want" or "I'll have" when you order or buy.|我要一杯茶。|wǒ yào yì bēi chá.|I'll have a cup of tea.|L11
+太 + adjective + 了|Too much!|Put the adjective between 太 and 了 to say "too …!"|太贵了！|tài guì le!|Too expensive!|L12
+Place + 在哪儿？|Asking where|Say the place first, then 在哪儿.|医院在哪儿？|yīyuàn zài nǎr?|Where is the hospital?|L13
+A 是 B|Saying who or what|是 links two nouns: "A is B". Do not use 是 before an adjective.|我是学生。|wǒ shì xuésheng.|I am a student.|L14
+A 的 B|Possession|的 works like 's in English.|我的朋友|wǒ de péngyou|my friend|L14
+Subject + time + verb|When things happen|Say the time before the verb, never at the end.|我明天去北京。|wǒ míngtiān qù Běijīng.|I'm going to Beijing tomorrow.|L15
+想 + verb|Would like to|Put 想 before a verb to say what you would like to do.|我想喝茶。|wǒ xiǎng hē chá.|I'd like to drink some tea.|L17
+没有|Don't have|Use 没, not 不, to say "don't have".|我没有钱。|wǒ méiyǒu qián.|I have no money.|L17
+Statement + 吗？|Yes or no questions|Add 吗 to the end of any sentence to turn it into a yes or no question.|你是老师吗？|nǐ shì lǎoshī ma?|Are you a teacher?|L18
+不 + verb or adjective|Saying no|不 makes a verb or adjective negative. Before a fourth tone it becomes bú.|我不是老师。|wǒ bú shì lǎoshī.|I'm not a teacher.|L18
+很 + adjective|Describing|A plain adjective needs 很 in front. Here 很 is light and does not really mean "very".|我很好。|wǒ hěn hǎo.|I'm good.|L18
+…… 呢？|And you?|Add 呢 after a word to ask "what about …?"|我很好，你呢？|wǒ hěn hǎo, nǐ ne?|I'm fine, and you?|L18

@@ -1,0 +1,39 @@
+hanzi|pinyin|meaning|situation|note|lesson_id
+你好|nǐ hǎo|Hello|Greetings||L09
+您好|nín hǎo|Hello (polite)|Greetings|Use with older people and in shops.|L09
+早上好|zǎoshang hǎo|Good morning|Greetings||L09
+你好吗？|nǐ hǎo ma?|How are you?|Greetings||L09
+我很好，谢谢。|wǒ hěn hǎo, xièxie.|I'm fine, thanks.|Greetings||L09
+你叫什么名字？|nǐ jiào shénme míngzi?|What's your name?|Greetings||L09
+我叫……|wǒ jiào …|My name is …|Greetings|Add your name at the end.|L09
+你是哪国人？|nǐ shì nǎ guó rén?|Which country are you from?|Greetings||L09
+认识你很高兴。|rènshi nǐ hěn gāoxìng.|Nice to meet you.|Greetings||L09
+我听不懂。|wǒ tīng bu dǒng.|I don't understand.|Help||L09
+请再说一遍。|qǐng zài shuō yí biàn.|Please say it again.|Help||L09
+请说慢一点。|qǐng shuō màn yìdiǎn.|Please speak a little slower.|Help||L09
+请给我菜单。|qǐng gěi wǒ càidān.|The menu, please.|Food||L11
+我要这个。|wǒ yào zhège.|I'll have this one.|Food|Point at the menu while you say it.|L11
+我要一杯水。|wǒ yào yì bēi shuǐ.|A glass of water, please.|Food||L11
+不要辣的。|bú yào là de.|Not spicy, please.|Food||L11
+我不吃肉。|wǒ bù chī ròu.|I don't eat meat.|Food||L11
+好吃！|hǎochī!|Delicious!|Food||L11
+买单！|mǎidān!|The bill, please!|Food||L11
+可以用微信吗？|kěyǐ yòng Wēixìn ma?|Can I pay with WeChat?|Food|Most shops in China take phone payments.|L11
+这个多少钱？|zhège duōshao qián?|How much is this?|Shopping||L12
+太贵了！|tài guì le!|Too expensive!|Shopping||L12
+便宜一点吧。|piányi yìdiǎn ba.|A bit cheaper, please.|Shopping|Bargaining is normal at markets, not in malls.|L12
+我买这个。|wǒ mǎi zhège.|I'll buy this.|Shopping||L12
+有大一点的吗？|yǒu dà yìdiǎn de ma?|Do you have a bigger one?|Shopping||L12
+我只是看看。|wǒ zhǐshì kànkan.|I'm just looking.|Shopping||L12
+……在哪儿？|… zài nǎr?|Where is …?|Getting around|Put the place first.|L13
+洗手间在哪儿？|xǐshǒujiān zài nǎr?|Where is the toilet?|Getting around||L13
+我要去……|wǒ yào qù …|I want to go to …|Getting around||L13
+请到这个地址。|qǐng dào zhège dìzhǐ.|Please go to this address.|Getting around|Show the driver the address on your phone.|L13
+在这儿停。|zài zhèr tíng.|Stop here.|Getting around||L13
+一直走|yìzhí zǒu|Go straight on|Getting around||L13
+往左拐|wǎng zuǒ guǎi|Turn left|Getting around||L13
+往右拐|wǎng yòu guǎi|Turn right|Getting around||L13
+远吗？|yuǎn ma?|Is it far?|Getting around||L13
+我迷路了。|wǒ mílù le.|I'm lost.|Emergency||L13
+请帮帮我。|qǐng bāngbang wǒ.|Please help me.|Emergency||L13
+救命！|jiùmìng!|Help!|Emergency|Only for real emergencies.|L13

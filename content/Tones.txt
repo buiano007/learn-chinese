@@ -1,0 +1,6 @@
+tone|mark|name|contour|how_to_say|example_pinyin|example_hanzi|example_meaning
+1|ā|First tone|High and flat|Hold one steady high note, like a long "aaah" at the doctor.|mā|妈|mother
+2|á|Second tone|Rising|Start in the middle and go up, like asking "huh?"|má|麻|numb
+3|ǎ|Third tone|Low dip|Go low and dip down. On its own it rises again at the end; in fast speech it stays low.|mǎ|马|horse
+4|à|Fourth tone|Falling|Start high and drop sharply, like a firm "No!"|mà|骂|to scold
+5|a|Neutral tone|Light and short|Say it quickly and softly, with no stress.|ma|吗|question word

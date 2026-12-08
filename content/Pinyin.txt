@@ -1,0 +1,49 @@
+sound|type|sounds_like|example_pinyin|example_hanzi|example_meaning|lesson_id
+b|initial|"p" in "spa": no puff of air|bā|八|eight|L02
+p|initial|"p" in "pie", with a puff of air|pà|怕|afraid|L02
+m|initial|"m" in "mum"|mā|妈|mother|L02
+f|initial|"f" in "fun"|fàn|饭|meal|L02
+d|initial|"t" in "stop": no puff of air|dà|大|big|L02
+t|initial|"t" in "top", with a puff of air|tā|他|he|L02
+n|initial|"n" in "no"|nǐ|你|you|L02
+l|initial|"l" in "love"|lái|来|come|L02
+g|initial|"k" in "skip": no puff of air|gè|个|(measure word)|L02
+k|initial|"k" in "kite", with a puff of air|kàn|看|look|L02
+h|initial|"h" in "hat", a little rougher in the throat|hǎo|好|good|L02
+j|initial|"j" in "jeep", tongue flat behind the lower teeth|jiā|家|home|L02
+q|initial|"ch" in "cheese", tongue flat, with a puff of air|qī|七|seven|L02
+x|initial|"sh" in "she", said with a smile|xiè|谢|thank|L02
+zh|initial|"j" in "jug", tongue curled back|zhōng|中|middle|L02
+ch|initial|"ch" in "church", tongue curled back|chī|吃|eat|L02
+sh|initial|"sh" in "shoe", tongue curled back|shì|是|to be|L02
+r|initial|between "r" in "run" and "s" in "pleasure"|rén|人|person|L02
+z|initial|"ds" in "kids"|zì|字|character|L02
+c|initial|"ts" in "cats", with a puff of air|cài|菜|dish|L02
+s|initial|"s" in "sun"|sān|三|three|L02
+a|final|"a" in "father"|bā|八|eight|L03
+o|final|"aw" in "law"|wǒ|我|I|L03
+e|final|"u" in "duh", from the back of the throat|hē|喝|drink|L03
+i|final|"ee" in "see"; after z, c, s, zh, ch, sh and r it is a buzz|nǐ|你|you|L03
+u|final|"oo" in "food"|wǔ|五|five|L03
+ü|final|say "ee" with rounded lips; written u after j, q, x and y|nǚ|女|woman|L03
+ai|final|"eye"|ài|爱|love|L03
+ei|final|"ay" in "say"|méi|没|not|L03
+ao|final|"ow" in "cow"|hǎo|好|good|L03
+ou|final|"o" in "go"|gǒu|狗|dog|L03
+an|final|"an" in "Khan"|sān|三|three|L03
+en|final|"un" in "under"|rén|人|person|L03
+ang|final|"ahng"|máng|忙|busy|L03
+eng|final|"ung" in "lung"|lěng|冷|cold|L03
+ong|final|"oong", lips rounded|zhōng|中|middle|L03
+er|final|"are" with the tongue curled|èr|二|two|L03
+ia|final|"ya"|jiā|家|home|L03
+ie|final|"yeh"|xiè|谢|thank|L03
+iao|final|"yow"|xiǎo|小|small|L03
+iu|final|"yo" in "yoga"|liù|六|six|L03
+ian|final|"yen"|diàn|电|electric|L03
+in|final|"een" in "seen"|xīn|心|heart|L03
+ing|final|"ing" in "sing"|míng|明|bright|L03
+uo|final|"wo" in "woke"|duō|多|many|L03
+ui|final|"way"|shuǐ|水|water|L03
+uan|final|"wan"|huān|欢|happy|L03
+ue|final|"ü" then "eh"; always written ue after j, q, x and y|xué|学|study|L03
