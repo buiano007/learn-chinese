@@ -255,6 +255,14 @@
   function openSettings() {
     var pop = document.getElementById('settings-pop');
     document.getElementById('set-source').textContent = Course.source === 'sheet' ? 'Lessons come from your Google Sheet.' : 'Using the lessons built into the app.';
+    var sel = document.getElementById('set-voice');
+    var vs = Speech.voices();
+    sel.innerHTML = vs.length
+      ? vs.map(function (v) {
+          return '<option value="' + esc(v.name) + '"' + (v.name === Speech.current() ? ' selected' : '') + '>' +
+            esc(v.name.replace(/\s*\(.*\)$/, '')) + (v.silent ? ' (no sound)' : '') + '</option>';
+        }).join('')
+      : '<option>No Chinese voice</option>';
     pop.hidden = false;
     requestAnimationFrame(function () { pop.classList.add('open'); });
     document.getElementById('btn-settings').setAttribute('aria-expanded', 'true');
@@ -290,6 +298,9 @@
       document.documentElement.setAttribute('data-theme', on ? 'dark' : 'light');
       try { localStorage.setItem('zhu_theme', on ? 'dark' : 'light'); } catch (e) {}
       applySettings();
+    });
+    document.getElementById('set-voice').addEventListener('change', function () {
+      Speech.choose(this.value); Speech.speak('你好，我是你的中文老师。');
     });
     document.getElementById('set-speed').addEventListener('click', function (e) {
       var b = e.target.closest('button'); if (!b) return;
