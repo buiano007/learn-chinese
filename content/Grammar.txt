@@ -12,3 +12,20 @@ Statement + 吗？|Yes or no questions|Add 吗 to the end of any sentence to tur
 不 + verb or adjective|Saying no|不 makes a verb or adjective negative. Before a fourth tone it becomes bú.|我不是老师。|wǒ bú shì lǎoshī.|I'm not a teacher.|L18
 很 + adjective|Describing|A plain adjective needs 很 in front. Here 很 is light and does not really mean "very".|我很好。|wǒ hěn hǎo.|I'm good.|L18
 …… 呢？|And you?|Add 呢 after a word to ask "what about …?"|我很好，你呢？|wǒ hěn hǎo, nǐ ne?|I'm fine, and you?|L18
+3rd + 3rd → 2nd + 3rd|Two third tones|When two third tones meet, say the first one as a second tone. The spelling does not change.|你好|nǐ hǎo|hello (said ní hǎo)|L23
+不 + 4th tone → bú|The tone of 不|不 is bù, but it becomes bú before a fourth tone.|我不去。|wǒ bú qù.|I'm not going.|L23
+一 + 4th → yí, 一 + 1st/2nd/3rd → yì|The tone of 一|一 changes like 不. It only stays yī on its own, at the end of a word, or when counting.|一起去一个地方|yìqǐ qù yí ge dìfang|go somewhere together|L23
+tens + ones|Building numbers|Say the tens, then 十, then the ones. 25 is two-ten-five.|二十五|èrshíwǔ|twenty-five|L24
+两 + measure word|Two of something|Use 两, not 二, before a measure word.|两个人|liǎng ge rén|two people|L24
+块 + 毛|Saying a price|Say the yuan with 块, then the tenths with 毛. The 毛 is often left off.|三块五|sān kuài wǔ|3.50 yuan|L25
+hour + 点 + minutes|Telling the time|Say the hour with 点, then the minutes with 分, or 半 for half past.|现在七点半。|xiànzài qī diǎn bàn.|It's half past seven.|L26
+year + month + day|Saying the date|Go from big to small: year, then month, then day.|二〇二六年十二月九号|èr líng èr liù nián shí'èr yuè jiǔ hào|9 December 2026|L26
+每天 + 都 + verb|Every day|Use 都 after 每天 to say you always do something.|我每天都跑步。|wǒ měitiān dōu pǎobù.|I run every day.|L31
+A 比 B + adjective|Comparing|Put 比 between the two things. Never add 很.|地铁比公共汽车快。|dìtiě bǐ gōnggòng qìchē kuài.|The metro is faster than the bus.|L32
+最 + adjective|The most|Put 最 before an adjective.|这个最好吃。|zhège zuì hǎochī.|This one is the most delicious.|L32
+从 A 到 B|From A to B|Use 从 for the start and 到 for the end.|从北京到上海|cóng Běijīng dào Shànghǎi|from Beijing to Shanghai|L33
+A 离 B + 远 / 近|How far|Use 离 to say how far one place is from another.|机场离这儿很远。|jīchǎng lí zhèr hěn yuǎn.|The airport is far from here.|L33
+verb + 完|Finished doing|Put 完 after a verb to say the action is finished.|我做完作业了。|wǒ zuò wán zuòyè le.|I've finished my homework.|L34
+body part + 疼|Saying what hurts|Name the body part, then 疼.|我头疼。|wǒ tóu téng.|I have a headache.|L35
+verb + 过|Things you have done|Put 过 after a verb to say you have done it before. Use 没 + verb + 过 for never.|我去过中国。|wǒ qù guo Zhōngguó.|I have been to China.|L36
+因为 … 所以 …|Because … so …|Give the reason with 因为 and the result with 所以.|因为下雨，所以我不去。|yīnwèi xià yǔ, suǒyǐ wǒ bú qù.|Because it's raining, I'm not going.|L36

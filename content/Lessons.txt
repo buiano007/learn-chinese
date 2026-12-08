@@ -21,3 +21,22 @@ L19|5|First Conversations|19|Meeting someone|Introduce yourself|dialogue
 L20|5|First Conversations|20|At the restaurant|Order a meal and pay|dialogue
 L21|5|First Conversations|21|At the market|Ask the price and bargain|dialogue
 L22|5|First Conversations|22|Taking a taxi|Tell the driver where to go|dialogue
+L23|6|Real Speech and Numbers|23|Tone changes|How tones shift when words sit side by side|phrases
+L24|6|Real Speech and Numbers|24|Numbers to 100|Count from 11 up to 100|vocab
+L25|6|Real Speech and Numbers|25|Money and prices|Understand and say prices|vocab
+L26|6|Real Speech and Numbers|26|Time and dates|Tell the time and say the date|vocab
+L27|7|More Characters|27|Radicals|The building blocks inside characters|characters
+L28|7|More Characters|28|Nature and body|Weather, animals and parts of the body|characters
+L29|7|More Characters|29|People and school|Family, friends and study|characters
+L30|7|More Characters|30|Doing things|Characters for common actions|characters
+L31|8|Everyday Words 2|31|My day|Talk about your daily routine|vocab
+L32|8|Everyday Words 2|32|Describing and comparing|Say how things are and compare them|vocab
+L33|8|Everyday Words 2|33|Travel|Transport, tickets and trips|vocab
+L34|8|Everyday Words 2|34|Work and study|Jobs, school and the office|vocab
+L35|8|Everyday Words 2|35|Health and body|Feeling ill and seeing a doctor|vocab
+L36|8|Everyday Words 2|36|Things you have done|Talk about the past and experiences|vocab
+L37|9|Out and About|37|At the hotel|Check in and ask for things|dialogue
+L38|9|Out and About|38|At the doctor|Explain what is wrong|dialogue
+L39|9|Out and About|39|Asking the way|Find your way to a place|dialogue
+L40|9|Out and About|40|Making plans|Invite a friend and agree a time|dialogue
+L41|9|Out and About|41|On the phone|Make a short phone call|dialogue

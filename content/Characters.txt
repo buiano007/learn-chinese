@@ -53,3 +53,51 @@ char|pinyin|meaning|radical|strokes|kind|memory_tip|example_word|example_pinyin|
 来|lái|come|木|7|common|Once a picture of wheat; now it means "come".|回来|huílai|come back|L08
 去|qù|go|厶|5|common|A person stepping away from the doorway.|回去|huíqu|go back|L08
 国|guó|country|囗|8|compound|Jade (玉) inside borders (囗): a country's treasure.|中国|Zhōngguó|China|L08
+氵|shuǐ|water (radical)|氵|3|radical|Three drops of water. On the left of words about water and liquids.|洗手|xǐ shǒu|wash hands|L27
+亻|rén|person (radical)|亻|2|radical|A standing person, squeezed onto the left side. Words about people.|你们|nǐmen|you (plural)|L27
+扌|shǒu|hand (radical)|扌|3|radical|A hand squeezed onto the left. Words for things you do with your hands.|打电话|dǎ diànhuà|make a phone call|L27
+讠|yán|speech (radical)|讠|2|radical|Words coming out of a mouth. Words about speaking.|说话|shuōhuà|to speak|L27
+饣|shí|food (radical)|饣|3|radical|A food bowl. Words about eating.|米饭|mǐfàn|cooked rice|L27
+忄|xīn|heart (radical)|忄|3|radical|The heart standing upright. Words about feelings.|忙|máng|busy|L27
+艹|cǎo|grass (radical)|艹|3|radical|Two shoots of grass on top. Words about plants.|花|huā|flower|L27
+宀|mián|roof (radical)|宀|3|radical|A roof with a chimney. Words about houses and inside.|家|jiā|home|L27
+辶|chuò|walking (radical)|辶|3|radical|A road running along the bottom. Words about moving and distance.|远|yuǎn|far|L27
+钅|jīn|metal (radical)|钅|5|radical|Gold or metal. Words about money and metal things.|钱|qián|money|L27
+纟|sī|silk (radical)|纟|3|radical|A twisted thread. Words about cloth, colour and tying.|给|gěi|to give|L27
+雨|yǔ|rain|雨|8|picture|Raindrops falling under the sky.|下雨|xià yǔ|to rain|L28
+云|yún|cloud|二|4|picture|A cloud curling under the sky.|白云|báiyún|white cloud|L28
+风|fēng|wind|风|4|compound|Something blowing inside a sail.|大风|dà fēng|strong wind|L28
+石|shí|stone|石|5|picture|A rock (口) at the foot of a cliff.|石头|shítou|stone|L28
+土|tǔ|earth; soil|土|3|picture|A plant pushing up out of the ground.|土地|tǔdì|land|L28
+花|huā|flower|艹|7|compound|Grass (艹) on top of a sound part (化).|花园|huāyuán|garden|L28
+鸟|niǎo|bird|鸟|5|picture|A bird with its eye and tail feathers.|小鸟|xiǎo niǎo|little bird|L28
+鱼|yú|fish|鱼|8|picture|A fish: head on top, body in the middle, tail below.|金鱼|jīnyú|goldfish|L28
+牛|niú|cow|牛|4|picture|The head of a cow with one horn showing.|牛奶|niúnǎi|milk|L28
+羊|yáng|sheep|羊|6|picture|A sheep's head with two horns on top.|羊肉|yángròu|lamb (meat)|L28
+耳|ěr|ear|耳|6|picture|An ear seen from the side.|耳机|ěrjī|earphones|L28
+头|tóu|head|大|5|common|Two dots like eyes on top of a big (大) body.|头发|tóufa|hair|L28
+白|bái|white|白|5|picture|The sun (日) with a ray of light on top: bright white.|白天|báitiān|daytime|L28
+父|fù|father|父|4|picture|Two hands holding a tool: the father at work.|父亲|fùqīn|father|L29
+母|mǔ|mother|母|5|picture|A woman with two dots: a mother feeding her baby.|母亲|mǔqīn|mother|L29
+儿|ér|child; son|儿|2|picture|A small child's two legs.|儿子|érzi|son|L29
+王|wáng|king|王|4|symbol|Heaven, people and earth, joined by one line: the king.|王先生|Wáng xiānsheng|Mr Wang|L29
+友|yǒu|friend|又|4|compound|Two hands reaching out to help each other.|朋友|péngyou|friend|L29
+们|men|(makes plural for people)|亻|5|compound|A person (亻) at a door (门): a group of people.|我们|wǒmen|we|L29
+先|xiān|first; before|儿|6|compound|A foot stepping out ahead of the legs (儿).|先生|xiānsheng|Mr; sir|L29
+老|lǎo|old|老|6|picture|An old person bent over a walking stick.|老师|lǎoshī|teacher|L29
+师|shī|teacher; master|巾|6|common|Someone in front of a crowd, leading it.|老师|lǎoshī|teacher|L29
+字|zì|character; word|子|6|compound|A child (子) under a roof (宀) learning to write.|名字|míngzi|name|L29
+文|wén|writing; culture|文|4|picture|A person with patterns drawn on their chest.|中文|Zhōngwén|Chinese language|L29
+书|shū|book|乙|4|common|A brush making strokes on a page.|看书|kàn shū|to read|L29
+走|zǒu|to walk; to leave|走|7|compound|A person (土 on top) swinging their arms, feet moving below.|走路|zǒulù|to walk|L30
+坐|zuò|to sit|土|7|compound|Two people (人 人) sitting on the ground (土).|请坐|qǐng zuò|please sit|L30
+立|lì|to stand|立|5|picture|A person standing on the ground with arms out.|立刻|lìkè|at once|L30
+见|jiàn|to see|见|4|compound|A big eye on a pair of legs.|再见|zàijiàn|goodbye|L30
+听|tīng|to listen|口|7|compound|A mouth (口) plus a sound part (斤).|听音乐|tīng yīnyuè|listen to music|L30
+说|shuō|to speak|讠|9|compound|Speech (讠) plus a sound part (兑).|说话|shuōhuà|to speak|L30
+读|dú|to read aloud|讠|10|compound|Speech (讠) plus 卖 (sell): calling out like a seller.|读书|dú shū|to study|L30
+写|xiě|to write|冖|5|common|A hand writing under a cover.|写字|xiě zì|to write characters|L30
+买|mǎi|to buy|乙|6|common|Third tone: mǎi, to buy.|买东西|mǎi dōngxi|to go shopping|L30
+卖|mài|to sell|十|8|compound|买 (buy) with 十 on top: you sell what others buy. Fourth tone.|卖家|màijiā|seller|L30
+开|kāi|to open|一|4|picture|Two hands lifting the bar of a gate.|开门|kāi mén|open the door|L30
+关|guān|to close|八|6|compound|The bar put back across the gate.|关门|guān mén|close the door|L30

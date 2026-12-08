@@ -30,3 +30,44 @@ L22|Taking a taxi|5|You|me|在这儿停，谢谢。|zài zhèr tíng, xièxie.|S
 L22|Taking a taxi|6|Driver|them|三十块。|sānshí kuài.|Thirty yuan.
 L22|Taking a taxi|7|You|me|可以用微信吗？|kěyǐ yòng Wēixìn ma?|Can I pay with WeChat?
 L22|Taking a taxi|8|Driver|them|可以。|kěyǐ.|Sure.
+L37|At the hotel|1|Receptionist|them|您好，欢迎！|nín hǎo, huānyíng!|Hello, welcome!
+L37|At the hotel|2|You|me|你好，我订了一个房间。|nǐ hǎo, wǒ dìng le yí ge fángjiān.|Hello, I've booked a room.
+L37|At the hotel|3|Receptionist|them|请给我看一下您的护照。|qǐng gěi wǒ kàn yíxià nín de hùzhào.|May I see your passport, please?
+L37|At the hotel|4|You|me|给你。|gěi nǐ.|Here you are.
+L37|At the hotel|5|Receptionist|them|您的房间是八零六。|nín de fángjiān shì bā líng liù.|Your room is 806.
+L37|At the hotel|6|You|me|早饭几点开始？|zǎofàn jǐ diǎn kāishǐ?|What time does breakfast start?
+L37|At the hotel|7|Receptionist|them|早上七点。|zǎoshang qī diǎn.|Seven in the morning.
+L37|At the hotel|8|You|me|房间里能上网吗？|fángjiān lǐ néng shàngwǎng ma?|Can I get online in the room?
+L37|At the hotel|9|Receptionist|them|可以，密码在这儿。|kěyǐ, mìmǎ zài zhèr.|Yes, the password is here.
+L38|At the doctor|1|Doctor|them|你怎么了？|nǐ zěnme le?|What's the matter?
+L38|At the doctor|2|You|me|我头疼，还发烧。|wǒ tóu téng, hái fāshāo.|I have a headache and a fever.
+L38|At the doctor|3|Doctor|them|从什么时候开始的？|cóng shénme shíhou kāishǐ de?|When did it start?
+L38|At the doctor|4|You|me|从昨天晚上。|cóng zuótiān wǎnshang.|Since last night.
+L38|At the doctor|5|Doctor|them|你感冒了。|nǐ gǎnmào le.|You've caught a cold.
+L38|At the doctor|6|Doctor|them|这个药一天吃三次。|zhège yào yì tiān chī sān cì.|Take this medicine three times a day.
+L38|At the doctor|7|You|me|好的，谢谢医生。|hǎo de, xièxie yīshēng.|OK, thank you, doctor.
+L38|At the doctor|8|Doctor|them|多喝水，多休息。|duō hē shuǐ, duō xiūxi.|Drink plenty of water and rest.
+L39|Asking the way|1|You|me|请问，地铁站在哪儿？|qǐngwèn, dìtiězhàn zài nǎr?|Excuse me, where is the metro station?
+L39|Asking the way|2|Passer-by|them|一直走，然后往右拐。|yìzhí zǒu, ránhòu wǎng yòu guǎi.|Go straight on, then turn right.
+L39|Asking the way|3|You|me|离这儿远吗？|lí zhèr yuǎn ma?|Is it far from here?
+L39|Asking the way|4|Passer-by|them|不远，走路五分钟。|bù yuǎn, zǒulù wǔ fēnzhōng.|Not far, five minutes on foot.
+L39|Asking the way|5|You|me|在银行旁边吗？|zài yínháng pángbiān ma?|Is it next to the bank?
+L39|Asking the way|6|Passer-by|them|对，就在银行旁边。|duì, jiù zài yínháng pángbiān.|Yes, right next to the bank.
+L39|Asking the way|7|You|me|太好了，谢谢！|tài hǎo le, xièxie!|Great, thanks!
+L39|Asking the way|8|Passer-by|them|不客气。|bú kèqi.|You're welcome.
+L40|Making plans|1|Xiao Ming|them|这个周末你有时间吗？|zhège zhōumò nǐ yǒu shíjiān ma?|Are you free this weekend?
+L40|Making plans|2|You|me|星期六有时间。怎么了？|xīngqīliù yǒu shíjiān. zěnme le?|I'm free on Saturday. Why?
+L40|Making plans|3|Xiao Ming|them|我们一起去看电影吧！|wǒmen yìqǐ qù kàn diànyǐng ba!|Let's go and see a film together!
+L40|Making plans|4|You|me|好啊！几点？|hǎo a! jǐ diǎn?|Sure! What time?
+L40|Making plans|5|Xiao Ming|them|下午三点怎么样？|xiàwǔ sān diǎn zěnmeyàng?|How about three in the afternoon?
+L40|Making plans|6|You|me|可以。在哪儿见？|kěyǐ. zài nǎr jiàn?|OK. Where shall we meet?
+L40|Making plans|7|Xiao Ming|them|在电影院门口见。|zài diànyǐngyuàn ménkǒu jiàn.|Let's meet at the cinema entrance.
+L40|Making plans|8|You|me|好，星期六见！|hǎo, xīngqīliù jiàn!|OK, see you on Saturday!
+L41|On the phone|1|You|me|喂，你好！请问是王老师吗？|wéi, nǐ hǎo! qǐngwèn shì Wáng lǎoshī ma?|Hello! Is that Teacher Wang?
+L41|On the phone|2|Teacher Wang|them|是我。你是哪位？|shì wǒ. nǐ shì nǎ wèi?|Speaking. Who's calling?
+L41|On the phone|3|You|me|我是大卫，您的学生。|wǒ shì Dàwèi, nín de xuésheng.|It's David, your student.
+L41|On the phone|4|Teacher Wang|them|大卫，你好！有什么事？|Dàwèi, nǐ hǎo! yǒu shénme shì?|Hi David! What's up?
+L41|On the phone|5|You|me|我生病了，明天不能去上课。|wǒ shēngbìng le, míngtiān bù néng qù shàngkè.|I'm ill, so I can't come to class tomorrow.
+L41|On the phone|6|Teacher Wang|them|没关系，好好休息。|méi guānxi, hǎohǎo xiūxi.|That's fine. Get some good rest.
+L41|On the phone|7|You|me|谢谢老师，再见！|xièxie lǎoshī, zàijiàn!|Thank you, goodbye!
+L41|On the phone|8|Teacher Wang|them|再见！|zàijiàn!|Bye!

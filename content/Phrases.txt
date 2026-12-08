@@ -37,3 +37,25 @@ hanzi|pinyin|meaning|situation|note|lesson_id
 我迷路了。|wǒ mílù le.|I'm lost.|Emergency||L13
 请帮帮我。|qǐng bāngbang wǒ.|Please help me.|Emergency||L13
 救命！|jiùmìng!|Help!|Emergency|Only for real emergencies.|L13
+很好|hěn hǎo|very good|Tone changes|Two third tones in a row: the first becomes a second tone, so you say hén hǎo.|L23
+可以|kěyǐ|can; may|Tone changes|Said kéyǐ: third + third becomes second + third.|L23
+洗手|xǐ shǒu|wash your hands|Tone changes|Said xí shǒu.|L23
+老虎|lǎohǔ|tiger|Tone changes|Said láohǔ.|L23
+不是|bú shì|is not|Tone changes|不 is bù, but before a fourth tone it becomes bú.|L23
+不对|bú duì|that's not right|Tone changes|duì is a fourth tone, so 不 becomes bú.|L23
+不要|bú yào|don't want; don't|Tone changes|yào is a fourth tone, so 不 becomes bú.|L23
+不忙|bù máng|not busy|Tone changes|Before tones 1, 2 and 3, 不 stays bù.|L23
+一个|yí ge|one (thing)|Tone changes|个 is really gè, a fourth tone, so 一 becomes yí.|L23
+一样|yíyàng|the same|Tone changes|Before a fourth tone, 一 becomes yí.|L23
+一天|yì tiān|one day|Tone changes|Before tones 1, 2 and 3, 一 becomes yì.|L23
+一起|yìqǐ|together|Tone changes|Before a third tone, 一 becomes yì.|L23
+第一|dì yī|first|Tone changes|At the end of a word, or when counting, 一 stays yī.|L23
+一共多少钱？|yígòng duōshao qián?|How much altogether?|Shopping||L25
+能便宜点吗？|néng piányi diǎn ma?|Can you make it cheaper?|Shopping||L25
+我用手机付。|wǒ yòng shǒujī fù.|I'll pay by phone.|Shopping||L25
+找你五块。|zhǎo nǐ wǔ kuài.|Here's five yuan change.|Shopping|What the seller says when giving change.|L25
+打八折|dǎ bā zhé|20% off|Shopping|Literally "pay eight tenths": 八折 means you pay 80%.|L25
+现在几点？|xiànzài jǐ diǎn?|What time is it now?|Time||L26
+三点半|sān diǎn bàn|half past three|Time||L26
+今天几号？|jīntiān jǐ hào?|What's the date today?|Time||L26
+今天星期几？|jīntiān xīngqī jǐ?|What day is it today?|Time||L26

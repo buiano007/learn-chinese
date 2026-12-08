@@ -151,3 +151,132 @@ hanzi|pinyin|meaning|part_of_speech|lesson_id
 吗|ma|(turns a sentence into a question)|particle|L18
 呢|ne|(and you? / what about…?)|particle|L18
 喂|wéi|hello (on the phone)|phrase|L18
+十一|shíyī|eleven|number|L24
+十五|shíwǔ|fifteen|number|L24
+二十|èrshí|twenty|number|L24
+二十一|èrshíyī|twenty-one|number|L24
+三十|sānshí|thirty|number|L24
+五十|wǔshí|fifty|number|L24
+九十九|jiǔshíjiǔ|ninety-nine|number|L24
+一百|yìbǎi|one hundred|number|L24
+零|líng|zero|number|L24
+两|liǎng|two (before a measure word)|number|L24
+第|dì|(makes first, second, third…)|prefix|L24
+半|bàn|half|number|L24
+元|yuán|yuan (written on prices)|measure word|L25
+毛|máo|ten fen; 0.1 yuan (spoken)|measure word|L25
+角|jiǎo|0.1 yuan (written)|measure word|L25
+便宜|piányi|cheap|adjective|L25
+贵|guì|expensive|adjective|L25
+一共|yígòng|altogether|adverb|L25
+给|gěi|to give; for|verb|L25
+找|zhǎo|to look for; to give change|verb|L25
+卖|mài|to sell|verb|L25
+付钱|fù qián|to pay|verb|L25
+现金|xiànjīn|cash|noun|L25
+手机|shǒujī|mobile phone|noun|L25
+几点|jǐ diǎn|what time|question|L26
+刻|kè|quarter of an hour|measure word|L26
+号|hào|day of the month; number|noun|L26
+早上|zǎoshang|early morning|noun|L26
+晚上|wǎnshang|evening; night|noun|L26
+小时|xiǎoshí|hour|noun|L26
+星期一|xīngqīyī|Monday|noun|L26
+星期天|xīngqītiān|Sunday|noun|L26
+周末|zhōumò|weekend|noun|L26
+生日|shēngrì|birthday|noun|L26
+以后|yǐhòu|after; later|noun|L26
+以前|yǐqián|before; in the past|noun|L26
+起床|qǐchuáng|to get up|verb|L31
+洗澡|xǐzǎo|to have a shower or bath|verb|L31
+早饭|zǎofàn|breakfast|noun|L31
+午饭|wǔfàn|lunch|noun|L31
+晚饭|wǎnfàn|dinner|noun|L31
+上班|shàngbān|to go to work|verb|L31
+下班|xiàbān|to finish work|verb|L31
+回家|huí jiā|to go home|verb|L31
+走路|zǒulù|to walk|verb|L31
+跑步|pǎobù|to go running|verb|L31
+每天|měitiān|every day|noun|L31
+有时候|yǒushíhou|sometimes|adverb|L31
+已经|yǐjīng|already|adverb|L31
+还|hái|still; also|adverb|L31
+再|zài|again|adverb|L31
+准备|zhǔnbèi|to get ready|verb|L31
+比|bǐ|than (for comparing)|preposition|L32
+更|gèng|even more|adverb|L32
+最|zuì|most|adverb|L32
+一点儿|yìdiǎnr|a little|measure word|L32
+非常|fēicháng|extremely|adverb|L32
+快|kuài|fast|adjective|L32
+慢|màn|slow|adjective|L32
+长|cháng|long|adjective|L32
+新|xīn|new|adjective|L32
+旧|jiù|old (things)|adjective|L32
+远|yuǎn|far|adjective|L32
+近|jìn|near|adjective|L32
+忙|máng|busy|adjective|L32
+累|lèi|tired|adjective|L32
+好吃|hǎochī|delicious|adjective|L32
+好看|hǎokàn|good-looking; nice to watch|adjective|L32
+容易|róngyì|easy|adjective|L32
+难|nán|difficult|adjective|L32
+公共汽车|gōnggòng qìchē|bus|noun|L33
+地铁|dìtiě|underground; metro|noun|L33
+机场|jīchǎng|airport|noun|L33
+票|piào|ticket|noun|L33
+路|lù|road|noun|L33
+左边|zuǒbian|left side|noun|L33
+右边|yòubian|right side|noun|L33
+旁边|pángbiān|next to|noun|L33
+离|lí|away from|preposition|L33
+从|cóng|from|preposition|L33
+到|dào|to arrive; until|verb|L33
+旅游|lǚyóu|to travel; tourism|verb|L33
+宾馆|bīnguǎn|hotel|noun|L33
+房间|fángjiān|room|noun|L33
+护照|hùzhào|passport|noun|L33
+等|děng|to wait|verb|L33
+公司|gōngsī|company|noun|L34
+上课|shàngkè|to go to class|verb|L34
+考试|kǎoshì|exam|noun|L34
+问题|wèntí|question; problem|noun|L34
+课|kè|lesson; class|noun|L34
+教室|jiàoshì|classroom|noun|L34
+作业|zuòyè|homework|noun|L34
+懂|dǒng|to understand|verb|L34
+知道|zhīdào|to know (a fact)|verb|L34
+告诉|gàosu|to tell|verb|L34
+帮助|bāngzhù|to help|verb|L34
+介绍|jièshào|to introduce|verb|L34
+开始|kāishǐ|to begin|verb|L34
+完|wán|to finish|verb|L34
+事情|shìqing|matter; thing to do|noun|L34
+同事|tóngshì|colleague|noun|L34
+意思|yìsi|meaning|noun|L34
+身体|shēntǐ|body; health|noun|L35
+生病|shēngbìng|to get ill|verb|L35
+药|yào|medicine|noun|L35
+疼|téng|to hurt; to ache|adjective|L35
+头|tóu|head|noun|L35
+眼睛|yǎnjing|eyes|noun|L35
+发烧|fāshāo|to have a fever|verb|L35
+感冒|gǎnmào|a cold; to catch a cold|noun|L35
+休息|xiūxi|to rest|verb|L35
+吃药|chī yào|to take medicine|verb|L35
+舒服|shūfu|comfortable; well|adjective|L35
+希望|xīwàng|to hope|verb|L35
+运动|yùndòng|sport; to exercise|noun|L35
+过|guo|(have done something before)|particle|L36
+去年|qùnián|last year|noun|L36
+上个月|shàng ge yuè|last month|noun|L36
+刚才|gāngcái|just now|noun|L36
+次|cì|time (one time, two times)|measure word|L36
+第一次|dì yī cì|the first time|noun|L36
+觉得|juéde|to feel; to think|verb|L36
+可能|kěnéng|maybe|adverb|L36
+一定|yídìng|definitely|adverb|L36
+因为|yīnwèi|because|conjunction|L36
+所以|suǒyǐ|so; therefore|conjunction|L36
+但是|dànshì|but|conjunction|L36
+虽然|suīrán|although|conjunction|L36

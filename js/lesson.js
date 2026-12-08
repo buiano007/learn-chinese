@@ -39,7 +39,11 @@
       root.classList.remove('open');
       document.body.classList.remove('player-open');
       document.removeEventListener('keydown', Player.onKey);
-      setTimeout(function () { root.hidden = true; root.innerHTML = ''; }, 260);
+      var closing = Player.run;
+      setTimeout(function () {
+        if (Player.run !== closing) return; // a new lesson opened meanwhile
+        root.hidden = true; root.innerHTML = '';
+      }, 260);
       A.refresh();
     },
 
