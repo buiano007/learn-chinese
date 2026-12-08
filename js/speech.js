@@ -31,7 +31,8 @@
     opts = opts || {};
     return new Promise(function (resolve) {
       if (!synth || !text) return resolve();
-      try { synth.cancel(); } catch (e) {}
+      try { if (synth.speaking || synth.pending) synth.cancel(); } catch (e) {}
+      if (!voice) pickVoice();
       var clean = String(text).replace(/……|…/g, '').trim();
       var u = new SpeechSynthesisUtterance(clean);
       u.lang = 'zh-CN';
@@ -44,6 +45,8 @@
       u.onend = fin; u.onerror = fin;
       // Safety net: some browsers never fire onend
       setTimeout(fin, 1200 + clean.length * 650 / rate);
+      // Chrome can get stuck in a paused state; resume before speaking
+      try { synth.resume(); } catch (e) {}
       synth.speak(u);
     });
   }
