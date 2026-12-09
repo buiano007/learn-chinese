@@ -203,3 +203,43 @@ verb + 不起|Can't afford|不起 after 买 or 吃 means you can't afford it.|�
 多 + verb + 点儿|Have some more|多 before a verb and 点儿 after tell someone to have more.|你多吃点儿！|nǐ duō chī diǎnr!|Have some more!|L142
 为 + person + 加油|Cheering someone on|为 + person + 加油 means to cheer them on.|我们都为你加油！|wǒmen dōu wèi nǐ jiā yóu!|We're all cheering for you!|L143
 … 迷|A big fan|迷 after a hobby means a fan of it: 球迷, 电影迷, 书迷.|我爸爸是个足球迷。|wǒ bàba shì ge zúqiú mí.|My dad is a big football fan.|L143
+所 + verb + 的|What someone does|所 before a verb, with 的 after, means "what … does". It's formal.|这就是我所知道的。|zhè jiù shì wǒ suǒ zhīdào de.|That's all I know.|L146
+自从 … 以来|Ever since|自从 + time or event + 以来 means "ever since".|自从来到中国以来，我每天都说中文。|zìcóng lái dào Zhōngguó yǐlái, wǒ měitiān dōu shuō Zhōngwén.|Since coming to China, I've spoken Chinese every day.|L146
+不然 …|Otherwise|不然 means "otherwise" and is common in speech.|快走吧，不然要迟到了。|kuài zǒu ba, bùrán yào chídào le.|Let's go, or we'll be late.|L147
+A 不如 B|Not as good as|A 不如 B means A isn't as good as B. Add an adjective to say in what way.|坐火车不如坐飞机快。|zuò huǒchē bùrú zuò fēijī kuài.|The train isn't as fast as flying.|L147
+既 … 又 …|Both … and …|既 + one quality + 又 + another means it has both.|这家饭馆既便宜又好吃。|zhè jiā fànguǎn jì piányi yòu hǎochī.|This restaurant is both cheap and tasty.|L148
+可 + adjective + 了|Really!|In speech, 可 + adjective + 了 adds strong feeling.|那儿的风景可美了！|nàr de fēngjǐng kě měi le!|The scenery there is gorgeous!|L148
+adjective + 死了|To death|In speech, 死了 after an adjective means "extremely".|今天热死了！|jīntiān rè sǐ le!|It's boiling today!|L149
+adjective + 得要命|Terribly|得要命 after an adjective means "terribly" or "like crazy".|我饿得要命。|wǒ è de yàomìng.|I'm starving.|L149
+导致 / 造成 + result|Leading to|导致 and 造成 link a cause to a usually bad result.|大雾导致很多航班推迟。|dà wù dǎozhì hěn duō hángbān tuīchí.|The heavy fog delayed many flights.|L150
+… 的原因是 …|The reason is|Name the thing, then 的原因是 + the reason.|他迟到的原因是堵车。|tā chídào de yuányīn shì dǔ chē.|He was late because of traffic.|L150
+保持 + state|Keeping it that way|保持 + a state means to keep it: 保持安静, 保持联系.|我们一直保持联系。|wǒmen yìzhí bǎochí liánxì.|We've always kept in touch.|L151
+避免 + verb|Avoiding|避免 + a verb or noun means to avoid it.|为了避免堵车，我们早点儿出发吧。|wèile bìmiǎn dǔ chē, wǒmen zǎo diǎnr chūfā ba.|Let's leave early to avoid the traffic.|L151
+违反 + rule|Breaking the rules|违反 goes with 规定, 规则 or 法律.|他违反了交通规则。|tā wéifǎn le jiāotōng guīzé.|He broke the traffic rules.|L152
+经过 … 批准|With approval|经过 + person + 批准 says something was approved.|经过经理批准，我可以请三天假。|jīngguò jīnglǐ pīzhǔn, wǒ kěyǐ qǐng sān tiān jià.|With the manager's approval, I can take three days off.|L152
+差点儿 + verb|Almost|差点儿 before a verb means it almost happened.|我差点儿忘了你的生日。|wǒ chàdiǎnr wàng le nǐ de shēngrì.|I almost forgot your birthday.|L153
+幸亏 …|Luckily|幸亏 says luckily something good saved the day.|幸亏你提醒我，不然我就忘了。|xìngkuī nǐ tíxǐng wǒ, bùrán wǒ jiù wàng le.|Luckily you reminded me, or I'd have forgotten.|L153
+… 之间|Between|之间 after two people or things means "between".|朋友之间应该互相帮助。|péngyou zhī jiān yīnggāi hùxiāng bāngzhù.|Friends should help each other.|L154
+到了 + age / time|Reaching a point|到了 + an age or time says you've reached it.|到了这个年纪，身体最重要。|dào le zhège niánjì, shēntǐ zuì zhòngyào.|At this age, health matters most.|L154
+跟 + person + 相处|Getting along with|跟 + person + 相处 + 得 + how says how you get along.|他跟同事相处得很好。|tā gēn tóngshì xiāngchǔ de hěn hǎo.|He gets on well with his colleagues.|L155
+彼此 …|Each other|彼此 is a formal way to say "each other".|我们彼此都很了解。|wǒmen bǐcǐ dōu hěn liǎojiě.|We know each other very well.|L155
+带着 + expression|With a smile|带着 + 微笑 or another expression describes how someone does something.|她带着微笑走了进来。|tā dài zhe wēixiào zǒu le jìnlai.|She came in with a smile.|L156
+verb + 起来 (start)|Starting suddenly|起来 after 笑, 哭 or 下 says something suddenly started.|听了这个笑话，大家都笑了起来。|tīng le zhège xiàohua, dàjiā dōu xiào le qǐlai.|Everyone burst out laughing at the joke.|L156
+从 … 角度来看|From this angle|从 + someone's 角度 + 来看 means "from that point of view".|从老板的角度来看，这个方案不错。|cóng lǎobǎn de jiǎodù lái kàn, zhège fāng'àn búcuò.|From the boss's point of view, this plan is good.|L157
+A 等于 B|Equals|等于 means "equals", also in the sense "is the same as".|不说话就等于同意了。|bù shuō huà jiù děngyú tóngyì le.|Saying nothing is the same as agreeing.|L157
+利用 + resource|Making use of|利用 + time or a resource means to make good use of it.|我利用周末学习中文。|wǒ lìyòng zhōumò xuéxí Zhōngwén.|I use the weekends to study Chinese.|L158
+平均 + amount|On average|平均 before a verb or amount means "on average".|我平均每天学二十个生词。|wǒ píngjūn měitiān xué èrshí ge shēngcí.|On average I learn twenty new words a day.|L158
+把 A 改成 B|Changing A to B|把 + thing + 改成 + new version means to change it into that.|请把时间改成下午三点。|qǐng bǎ shíjiān gǎi chéng xiàwǔ sān diǎn.|Please change the time to 3 p.m.|L159
+担任 + post|Holding a post|担任 + a job title means to serve in that role.|她担任公司的经理。|tā dānrèn gōngsī de jīnglǐ.|She's the company's manager.|L159
+针对 + issue|Aimed at|针对 + a problem or group means "aimed at" or "in response to".|针对这个问题，我们开了一个会。|zhēnduì zhège wèntí, wǒmen kāi le yí ge huì.|We held a meeting about this problem.|L160
+调查显示 …|The survey shows|显示 and 表明 introduce what data or research shows.|调查显示，年轻人越来越喜欢网上购物。|diàochá xiǎnshì, niánqīng rén yuè lái yuè xǐhuan wǎngshang gòuwù.|Surveys show young people increasingly like shopping online.|L160
+趁 …|While you can|趁 + a chance means to do something while you have it.|趁天气好，我们出去走走吧。|chèn tiānqì hǎo, wǒmen chūqù zǒuzou ba.|Let's go for a walk while the weather's nice.|L161
+等 … 再 …|Wait until|等 + event + 再 + action means do it after that happens.|等他来了我们再吃饭。|děng tā lái le wǒmen zài chī fàn.|Let's eat once he gets here.|L161
+A 比 B 还 + adjective|Even more than|还 before the adjective means "even more" than something already notable.|这座山比那座还高。|zhè zuò shān bǐ nà zuò hái gāo.|This mountain is even higher than that one.|L162
+有 … 那么 + adjective|As … as|A 有 B 那么 + adjective asks or says whether A is as … as B.|你有你哥哥那么高吗？|nǐ yǒu nǐ gēge nàme gāo ma?|Are you as tall as your brother?|L162
+是用 … 做的|Made of|是用 + material + 做的 says what something is made of.|这个杯子是用玻璃做的。|zhège bēizi shì yòng bōli zuò de.|This cup is made of glass.|L163
+一 + measure + 一 + measure + 地|One by one|Repeating 一 + measure word with 地 means one at a time.|雨一滴一滴地落下来。|yǔ yì dī yì dī de luò xiàlai.|The rain fell drop by drop.|L163
+verb + 倒|Falling over|倒 after a verb means something fell over: 摔倒, 推倒.|他不小心摔倒了。|tā bù xiǎoxīn shuāi dǎo le.|He tripped and fell.|L164
+verb + 着 + verb|Doing one thing while doing another|The first verb with 着 says how the second action is done.|他喜欢蹲着吃饭。|tā xǐhuan dūn zhe chī fàn.|He likes to squat while he eats.|L164
+number + 来 + measure word|About|来 after a round number means "about" or "a bit over".|教室里有二十来个学生。|jiàoshì lǐ yǒu èrshí lái ge xuésheng.|There are about twenty students in the classroom.|L165
+颗, 幅 and 匹|Picture-perfect measure words|颗 for small round things, 幅 for paintings, 匹 for horses.|墙上挂着一幅画。|qiáng shang guà zhe yì fú huà.|There's a painting hanging on the wall.|L165

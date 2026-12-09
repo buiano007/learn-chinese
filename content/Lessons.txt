@@ -144,3 +144,25 @@ L142|34|HSK 5 · Life in China|142|Eating out|Snacks, tofu, chilli, the bill and
 L143|34|HSK 5 · Life in China|143|Fun and entertainment|Stars, finals, fans, parties and pets|vocab
 L144|35|HSK 5 · Conversations|144|At the doctor's|Describe symptoms and get advice|dialogue
 L145|35|HSK 5 · Conversations|145|A new project|Take on a project and ask for what you need|dialogue
+L146|36|HSK 5 · Precise Language|146|Formal words|Currently, since, so-called and in short|vocab
+L147|36|HSK 5 · Precise Language|147|Otherwise, instead, in person|More linking words for real speech|vocab
+L148|36|HSK 5 · Precise Language|148|Describing things|Obvious, perfect, specific and fair|vocab
+L149|36|HSK 5 · Precise Language|149|Strong adjectives|Great, terrible, smelly, intense and calm|vocab
+L150|37|HSK 5 · Cause and Effect|150|Causes and results|Lead to, consequences, factors and value|vocab
+L151|37|HSK 5 · Cause and Effect|151|Change and control|Keep, lose, improve, avoid and prevent|vocab
+L152|37|HSK 5 · Cause and Effect|152|Rules and law|Principles, duties, taxes and elections|vocab
+L153|37|HSK 5 · Cause and Effect|153|Danger and conflict|Risks, emergencies, secrets and victory|vocab
+L154|38|HSK 5 · People and Relationships|154|People|Individuals, identity, partners and age|vocab
+L155|38|HSK 5 · People and Relationships|155|Getting along|Communicate, recommend, comfort and argue|vocab
+L156|38|HSK 5 · People and Relationships|156|Moods and wishes|Smiles, luck, fate, wishes and wisdom|vocab
+L157|38|HSK 5 · People and Relationships|157|Thinking it through|Observe, details, angles and topics|vocab
+L158|39|HSK 5 · Work and Media|158|Money matters|Profit, accounts, negotiating and prices|vocab
+L159|39|HSK 5 · Work and Media|159|Getting it done|Make, revise, save, install and host|vocab
+L160|39|HSK 5 · Work and Media|160|Media and information|Channels, publishing, classics and records|vocab
+L161|39|HSK 5 · Work and Media|161|Time and moments|Future, dates, waiting and making the most of it|vocab
+L162|40|HSK 5 · The Physical World|162|Nature and places|Islands, sky, earthquakes and animals|vocab
+L163|40|HSK 5 · The Physical World|163|Things and materials|Glass, metal, locks, toys and piles|vocab
+L164|40|HSK 5 · The Physical World|164|Body actions|Fall, squat, wave, chop and drive|vocab
+L165|40|HSK 5 · The Physical World|165|Measure words and more|Sets, slices, grams and kinds|vocab
+L166|41|HSK 5 · More Conversations|166|At the bank|Open an account and set up mobile banking|dialogue
+L167|41|HSK 5 · More Conversations|167|Where should I go?|Ask a friend for a recommendation|dialogue

@@ -199,3 +199,19 @@ L145|A new project|5|Boss|them|可以，你先做一个详细的方案。|kěyǐ
 L145|A new project|6|You|me|好的，我星期五以前交给您。|hǎo de, wǒ xīngqīwǔ yǐqián jiāo gěi nín.|Sure, I'll give it to you before Friday.
 L145|A new project|7|Boss|them|有困难随时找我。|yǒu kùnnan suíshí zhǎo wǒ.|Come to me any time if there are problems.
 L145|A new project|8|You|me|谢谢您的信任，我一定尽力。|xièxie nín de xìnrèn, wǒ yídìng jìnlì.|Thanks for trusting me. I'll do my best.
+L166|At the bank|1|Clerk|them|您好，请问办理什么业务？|nín hǎo, qǐngwèn bànlǐ shénme yèwù?|Hello, what can I help you with?
+L166|At the bank|2|You|me|我想开一个账户。|wǒ xiǎng kāi yí ge zhànghù.|I'd like to open an account.
+L166|At the bank|3|Clerk|them|请出示您的护照，再填一下这张表。|qǐng chūshì nín de hùzhào, zài tián yíxià zhè zhāng biǎo.|Please show your passport and fill in this form.
+L166|At the bank|4|You|me|填好了。需要多长时间？|tián hǎo le. xūyào duō cháng shíjiān?|Done. How long will it take?
+L166|At the bank|5|Clerk|them|大概十分钟。您要不要开通手机银行？|dàgài shí fēnzhōng. nín yào bu yào kāitōng shǒujī yínháng?|About ten minutes. Would you like mobile banking?
+L166|At the bank|6|You|me|要，这样比较方便。|yào, zhèyàng bǐjiào fāngbiàn.|Yes, that's more convenient.
+L166|At the bank|7|Clerk|them|好了，这是您的银行卡，请记好密码。|hǎo le, zhè shì nín de yínhángkǎ, qǐng jì hǎo mìmǎ.|All done. Here's your card. Please remember your PIN.
+L166|At the bank|8|You|me|谢谢，麻烦您了！|xièxie, máfan nín le!|Thanks for your help!
+L167|Where should I go?|1|Friend|them|这个周末你打算干什么？|zhège zhōumò nǐ dǎsuàn gàn shénme?|What are you planning this weekend?
+L167|Where should I go?|2|You|me|还没想好。你能给我推荐个地方吗？|hái méi xiǎng hǎo. nǐ néng gěi wǒ tuījiàn ge dìfang ma?|Not sure yet. Can you recommend somewhere?
+L167|Where should I go?|3|Friend|them|你对历史感兴趣吗？|nǐ duì lìshǐ gǎn xìngqù ma?|Are you interested in history?
+L167|Where should I go?|4|You|me|挺感兴趣的，特别是古代建筑。|tǐng gǎn xìngqù de, tèbié shì gǔdài jiànzhù.|Quite, especially old buildings.
+L167|Where should I go?|5|Friend|them|那你一定要去故宫，那里的建筑非常有特色。|nà nǐ yídìng yào qù Gùgōng, nàlǐ de jiànzhù fēicháng yǒu tèsè.|Then you must visit the Forbidden City. The buildings there are really special.
+L167|Where should I go?|6|You|me|人会不会很多？|rén huì bu huì hěn duō?|Will it be crowded?
+L167|Where should I go?|7|Friend|them|周末人肯定多，最好提前在网上买票。|zhōumò rén kěndìng duō, zuìhǎo tíqián zài wǎngshang mǎi piào.|It'll be busy at the weekend for sure. Best to buy tickets online in advance.
+L167|Where should I go?|8|You|me|好主意，我现在就买。|hǎo zhǔyi, wǒ xiànzài jiù mǎi.|Good idea, I'll buy them now.

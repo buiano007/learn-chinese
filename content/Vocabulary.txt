@@ -1584,3 +1584,345 @@ hanzi|pinyin|meaning|part_of_speech|lesson_id
 休闲|xiūxián|leisure|noun|L143
 宠物|chǒngwù|pet|noun|L143
 运气|yùnqi|luck|noun|L143
+所|suǒ|(formal) that which; place|particle|L146
+正|zhèng|just; exactly; straight|adverb|L146
+唯一|wéiyī|only; sole|adjective|L146
+整个|zhěnggè|whole; entire|adjective|L146
+目前|mùqián|at present|noun|L146
+来自|láizì|to come from|verb|L146
+属于|shǔyú|to belong to|verb|L146
+比如|bǐrú|for example|verb|L146
+以来|yǐlái|since|noun|L146
+所谓|suǒwèi|so-called|adjective|L146
+期间|qījiān|period; during|noun|L146
+自从|zìcóng|since|preposition|L146
+如今|rújīn|nowadays|noun|L146
+至今|zhìjīn|so far; to this day|adverb|L146
+此外|cǐwài|besides; in addition|conjunction|L146
+总之|zǒngzhī|in short|conjunction|L146
+除非|chúfēi|unless|conjunction|L146
+不然|bùrán|otherwise|conjunction|L147
+假如|jiǎrú|if; supposing|conjunction|L147
+要不|yàobù|otherwise; how about|conjunction|L147
+反而|fǎn'ér|instead; on the contrary|adverb|L147
+不如|bùrú|not as good as; better to|verb|L147
+不必|búbì|no need to|adverb|L147
+接着|jiēzhe|next; then; to carry on|adverb|L147
+从此|cóngcǐ|from then on|adverb|L147
+始终|shǐzhōng|all along|adverb|L147
+尽量|jǐnliàng|as much as possible|adverb|L147
+亲自|qīnzì|in person|adverb|L147
+迅速|xùnsù|rapid; quickly|adjective|L147
+赶快|gǎnkuài|quickly; hurry|adverb|L147
+似的|shìde|as if; like|particle|L147
+凭|píng|based on; by|preposition|L147
+除|chú|except; besides|preposition|L147
+据说|jùshuō|it is said|verb|L147
+明显|míngxiǎn|obvious|adjective|L148
+基本|jīběn|basic; basically|adjective|L148
+完美|wánměi|perfect|adjective|L148
+真实|zhēnshí|true; real|adjective|L148
+伟大|wěidà|great|adjective|L148
+巨大|jùdà|huge|adjective|L148
+稳定|wěndìng|stable|adjective|L148
+特殊|tèshū|special; unusual|adjective|L148
+具体|jùtǐ|specific; concrete|adjective|L148
+彻底|chèdǐ|thorough; completely|adjective|L148
+合理|hélǐ|reasonable|adjective|L148
+可怕|kěpà|scary; terrible|adjective|L148
+良好|liánghǎo|good; fine|adjective|L148
+公平|gōngpíng|fair|adjective|L148
+强烈|qiángliè|strong; intense|adjective|L148
+神秘|shénmì|mysterious|adjective|L148
+独特|dútè|unique|adjective|L148
+紧|jǐn|tight; tense|adjective|L149
+棒|bàng|great; excellent|adjective|L149
+烂|làn|rotten; worn out|adjective|L149
+臭|chòu|smelly|adjective|L149
+弱|ruò|weak|adjective|L149
+青|qīng|green; blue (natural colour)|adjective|L149
+灰|huī|grey; ash; dust|adjective|L149
+丑|chǒu|ugly|adjective|L149
+糟糕|zāogāo|terrible; oh no|adjective|L149
+严肃|yánsù|serious; stern|adjective|L149
+过分|guòfèn|over the top; too much|adjective|L149
+豪华|háohuá|luxurious|adjective|L149
+激烈|jīliè|intense; fierce|adjective|L149
+平静|píngjìng|calm; peaceful|adjective|L149
+深刻|shēnkè|deep; profound|adjective|L149
+全面|quánmiàn|all-round; comprehensive|adjective|L149
+充分|chōngfèn|full; ample|adjective|L149
+造成|zàochéng|to cause (usually bad)|verb|L150
+导致|dǎozhì|to lead to|verb|L150
+产生|chǎnshēng|to produce; to arise|verb|L150
+反应|fǎnyìng|reaction; to react|noun|L150
+后果|hòuguǒ|consequence|noun|L150
+结论|jiélùn|conclusion|noun|L150
+因素|yīnsù|factor|noun|L150
+程度|chéngdù|degree; level|noun|L150
+状态|zhuàngtài|state; condition|noun|L150
+状况|zhuàngkuàng|situation; condition|noun|L150
+形势|xíngshì|situation; circumstances|noun|L150
+阶段|jiēduàn|stage; phase|noun|L150
+现实|xiànshí|reality; realistic|noun|L150
+意义|yìyì|meaning; significance|noun|L150
+价值|jiàzhí|value|noun|L150
+错误|cuòwù|mistake; wrong|noun|L150
+表现|biǎoxiàn|performance; to show|noun|L150
+控制|kòngzhì|to control|verb|L151
+保持|bǎochí|to keep; to maintain|verb|L151
+存在|cúnzài|to exist|verb|L151
+失去|shīqù|to lose|verb|L151
+消失|xiāoshī|to disappear|verb|L151
+形成|xíngchéng|to form|verb|L151
+转变|zhuǎnbiàn|to change; to transform|verb|L151
+改善|gǎishàn|to improve|verb|L151
+建立|jiànlì|to establish|verb|L151
+成立|chénglì|to found; to set up|verb|L151
+避免|bìmiǎn|to avoid|verb|L151
+阻止|zǔzhǐ|to stop; to prevent|verb|L151
+破坏|pòhuài|to damage; to destroy|verb|L151
+面临|miànlín|to be faced with|verb|L151
+承受|chéngshòu|to bear; to endure|verb|L151
+持续|chíxù|to continue; to last|verb|L151
+集中|jízhōng|to concentrate|verb|L151
+规则|guīzé|rule|noun|L152
+原则|yuánzé|principle|noun|L152
+制度|zhìdù|system (rules)|noun|L152
+道德|dàodé|morality; ethics|noun|L152
+义务|yìwù|duty; voluntary|noun|L152
+权力|quánlì|power; authority|noun|L152
+合法|héfǎ|legal|adjective|L152
+违反|wéifǎn|to break (a rule)|verb|L152
+遵守|zūnshǒu|to follow (rules)|verb|L152
+秩序|zhìxù|order (public)|noun|L152
+批准|pīzhǔn|to approve|verb|L152
+登记|dēngjì|to register; to check in|verb|L152
+注册|zhùcè|to register; to sign up|verb|L152
+税|shuì|tax|noun|L152
+民主|mínzhǔ|democracy|noun|L152
+选举|xuǎnjǔ|election; to elect|noun|L152
+革命|gémìng|revolution|noun|L152
+杀|shā|to kill|verb|L153
+枪|qiāng|gun|noun|L153
+武器|wǔqì|weapon|noun|L153
+敌人|dírén|enemy|noun|L153
+对手|duìshǒu|opponent|noun|L153
+士兵|shìbīng|soldier|noun|L153
+军事|jūnshì|military|noun|L153
+威胁|wēixié|to threaten; threat|verb|L153
+恐怖|kǒngbù|terrifying; terror|adjective|L153
+风险|fēngxiǎn|risk|noun|L153
+意外|yìwài|accident; unexpected|noun|L153
+紧急|jǐnjí|urgent; emergency|adjective|L153
+证据|zhèngjù|evidence; proof|noun|L153
+秘密|mìmì|secret|noun|L153
+胜利|shènglì|victory|noun|L153
+命令|mìnglìng|order; to order|noun|L153
+指挥|zhǐhuī|to command; conductor|verb|L153
+个人|gèrén|individual; personal|noun|L154
+人生|rénshēng|life (one's whole life)|noun|L154
+人物|rénwù|figure; character|noun|L154
+身份|shēnfèn|identity; status|noun|L154
+对方|duìfāng|the other person|noun|L154
+对象|duìxiàng|partner (dating); target|noun|L154
+伙伴|huǒbàn|partner; companion|noun|L154
+主人|zhǔrén|host; owner|noun|L154
+工人|gōngrén|worker|noun|L154
+农民|nóngmín|farmer|noun|L154
+妇女|fùnǚ|women|noun|L154
+青少年|qīngshàonián|teenagers|noun|L154
+公主|gōngzhǔ|princess|noun|L154
+王子|wángzǐ|prince|noun|L154
+年纪|niánjì|age|noun|L154
+身材|shēncái|figure; build|noun|L154
+人口|rénkǒu|population|noun|L154
+彼此|bǐcǐ|each other|pronoun|L155
+双方|shuāngfāng|both sides|noun|L155
+各自|gèzì|each; respective|pronoun|L155
+相处|xiāngchǔ|to get along|verb|L155
+沟通|gōutōng|to communicate|verb|L155
+配合|pèihé|to cooperate|verb|L155
+联合|liánhé|to unite; joint|verb|L155
+对待|duìdài|to treat|verb|L155
+接触|jiēchù|to come into contact with|verb|L155
+接近|jiējìn|to get close to; nearly|verb|L155
+欣赏|xīnshǎng|to appreciate; to admire|verb|L155
+推荐|tuījiàn|to recommend|verb|L155
+安慰|ānwèi|to comfort|verb|L155
+劝|quàn|to advise; to try to persuade|verb|L155
+骂|mà|to scold; to swear at|verb|L155
+矛盾|máodùn|conflict; contradiction|noun|L155
+祝福|zhùfú|blessing; good wishes|noun|L155
+微笑|wēixiào|smile; to smile|verb|L156
+表情|biǎoqíng|facial expression|noun|L156
+唉|āi|(sigh)|particle|L156
+哈|hā|ha (laughter)|particle|L156
+瞧|qiáo|to look|verb|L156
+不好意思|bù hǎoyìsi|sorry; embarrassed|adjective|L156
+魅力|mèilì|charm|noun|L156
+幸运|xìngyùn|lucky|adjective|L156
+命运|mìngyùn|fate|noun|L156
+愿望|yuànwàng|wish|noun|L156
+幻想|huànxiǎng|fantasy; to dream|noun|L156
+智慧|zhìhuì|wisdom|noun|L156
+精力|jīnglì|energy|noun|L156
+决心|juéxīn|determination|noun|L156
+荣誉|róngyù|honour|noun|L156
+沉默|chénmò|silent; silence|adjective|L156
+醉|zuì|drunk|adjective|L156
+观察|guānchá|to observe|verb|L157
+体会|tǐhuì|to come to understand|verb|L157
+体验|tǐyàn|to experience|verb|L157
+记忆|jìyì|memory|noun|L157
+概念|gàiniàn|concept|noun|L157
+角度|jiǎodù|angle; point of view|noun|L157
+话题|huàtí|topic|noun|L157
+细节|xìjié|detail|noun|L157
+特征|tèzhēng|characteristic|noun|L157
+核心|héxīn|core|noun|L157
+事物|shìwù|things; objects|noun|L157
+把握|bǎwò|to grasp; confidence|verb|L157
+明确|míngquè|clear; definite|adjective|L157
+强调|qiángdiào|to emphasise|verb|L157
+突出|tūchū|outstanding; to highlight|adjective|L157
+相对|xiāngduì|relatively; relative|adjective|L157
+相似|xiāngsì|similar|adjective|L157
+等于|děngyú|to equal|verb|L157
+利用|lìyòng|to make use of|verb|L158
+业务|yèwù|business; work|noun|L158
+开发|kāifā|to develop|verb|L158
+商品|shāngpǐn|goods|noun|L158
+利润|lìrùn|profit|noun|L158
+财产|cáichǎn|property; assets|noun|L158
+账户|zhànghù|account|noun|L158
+分配|fēnpèi|to distribute; to assign|verb|L158
+赔偿|péicháng|to compensate|verb|L158
+谈判|tánpàn|to negotiate|verb|L158
+委托|wěituō|to entrust|verb|L158
+工业|gōngyè|industry|noun|L158
+运输|yùnshū|transport|verb|L158
+规模|guīmó|scale; size|noun|L158
+涨|zhǎng|to rise (prices, water)|verb|L158
+咨询|zīxún|to consult; to ask for advice|verb|L158
+平均|píngjūn|average|adjective|L158
+制作|zhìzuò|to make; to produce|verb|L159
+制定|zhìdìng|to draw up (a plan, rules)|verb|L159
+运用|yùnyòng|to apply; to use|verb|L159
+计算|jìsuàn|to calculate|verb|L159
+修改|xiūgǎi|to revise; to edit|verb|L159
+保存|bǎocún|to save; to keep|verb|L159
+保留|bǎoliú|to keep; to retain|verb|L159
+安装|ānzhuāng|to install|verb|L159
+维护|wéihù|to maintain; to protect|verb|L159
+展开|zhǎnkāi|to launch; to unfold|verb|L159
+主持|zhǔchí|to host; to chair|verb|L159
+出席|chūxí|to attend|verb|L159
+担任|dānrèn|to hold (a post)|verb|L159
+从事|cóngshì|to work in; to engage in|verb|L159
+培养|péiyǎng|to train; to foster|verb|L159
+指导|zhǐdǎo|to guide; to coach|verb|L159
+编辑|biānjí|to edit; editor|verb|L159
+显示|xiǎnshì|to show; to display|verb|L160
+表明|biǎomíng|to make clear; to indicate|verb|L160
+公开|gōngkāi|public; to make public|adjective|L160
+宣传|xuānchuán|to promote; publicity|verb|L160
+传播|chuánbō|to spread|verb|L160
+出版|chūbǎn|to publish|verb|L160
+频道|píndào|channel|noun|L160
+通讯|tōngxùn|communication|noun|L160
+标志|biāozhì|sign; symbol|noun|L160
+形象|xíngxiàng|image|noun|L160
+经典|jīngdiǎn|classic|adjective|L160
+背景|bèijǐng|background|noun|L160
+课程|kèchéng|course; curriculum|noun|L160
+领域|lǐngyù|field; area|noun|L160
+形式|xíngshì|form; format|noun|L160
+相关|xiāngguān|related|adjective|L160
+针对|zhēnduì|aimed at; regarding|verb|L160
+纪录|jìlù|record (best result)|noun|L160
+未来|wèilái|future|noun|L161
+时刻|shíkè|moment; always|noun|L161
+时期|shíqī|period (of time)|noun|L161
+秒|miǎo|second (time)|measure word|L161
+夜|yè|night|noun|L161
+临时|línshí|temporary; at the last minute|adjective|L161
+固定|gùdìng|fixed|adjective|L161
+日期|rìqī|date|noun|L161
+届|jiè|(for graduating classes, sessions)|measure word|L161
+度过|dùguò|to spend (time)|verb|L161
+等待|děngdài|to wait|verb|L161
+到达|dàodá|to arrive|verb|L161
+一路|yílù|all the way|noun|L161
+去世|qùshì|to pass away|verb|L161
+抓紧|zhuājǐn|to make the most of; to hurry|verb|L161
+趁|chèn|while; to take the chance|preposition|L161
+阵|zhèn|(for short bursts: rain, wind)|measure word|L161
+岛|dǎo|island|noun|L162
+土地|tǔdì|land|noun|L162
+天空|tiānkōng|sky|noun|L162
+石头|shítou|stone|noun|L162
+洞|dòng|hole; cave|noun|L162
+塔|tǎ|tower; pagoda|noun|L162
+建筑|jiànzhù|building; architecture|noun|L162
+设施|shèshī|facilities|noun|L162
+县|xiàn|county|noun|L162
+地震|dìzhèn|earthquake|noun|L162
+雷|léi|thunder|noun|L162
+狼|láng|wolf|noun|L162
+蛇|shé|snake|noun|L162
+老鼠|lǎoshǔ|mouse; rat|noun|L162
+玉米|yùmǐ|corn|noun|L162
+黄金|huángjīn|gold|noun|L162
+银|yín|silver|noun|L162
+玻璃|bōli|glass|noun|L163
+金属|jīnshǔ|metal|noun|L163
+布|bù|cloth|noun|L163
+锁|suǒ|lock; to lock|noun|L163
+锅|guō|pot; wok|noun|L163
+玩具|wánjù|toy|noun|L163
+服装|fúzhuāng|clothing|noun|L163
+装饰|zhuāngshì|decoration; to decorate|noun|L163
+物质|wùzhì|matter; material|noun|L163
+结构|jiégòu|structure|noun|L163
+顶|dǐng|top; (for hats)|noun|L163
+表面|biǎomiàn|surface|noun|L163
+堆|duī|pile; to pile up|measure word|L163
+圈|quān|circle; ring|noun|L163
+滴|dī|drop; to drip|measure word|L163
+卷|juǎn|roll; to roll up|verb|L163
+吨|dūn|ton|measure word|L163
+寻找|xúnzhǎo|to look for|verb|L164
+移动|yídòng|to move; mobile|verb|L164
+摔|shuāi|to fall; to drop|verb|L164
+甩|shuǎi|to swing; to dump (someone)|verb|L164
+挡|dǎng|to block|verb|L164
+绕|rào|to go around|verb|L164
+砍|kǎn|to chop|verb|L164
+拆|chāi|to take apart; to tear down|verb|L164
+蹲|dūn|to squat|verb|L164
+晒|shài|to dry in the sun; to sunbathe|verb|L164
+冻|dòng|to freeze|verb|L164
+牵|qiān|to lead (by the hand)|verb|L164
+挥|huī|to wave|verb|L164
+露|lù|to show; to reveal|verb|L164
+呆|dāi|to stay; blank (look)|verb|L164
+驾驶|jiàshǐ|to drive; to pilot|verb|L164
+乘|chéng|to ride; to multiply|verb|L164
+套|tào|set; suite; (for flats)|measure word|L165
+颗|kē|(for small round things)|measure word|L165
+幅|fú|(for paintings)|measure word|L165
+支|zhī|(for pens, teams, songs)|measure word|L165
+项|xiàng|item; (for tasks)|measure word|L165
+批|pī|batch|measure word|L165
+匹|pǐ|(for horses)|measure word|L165
+片|piàn|slice; piece|measure word|L165
+节|jié|section; (for classes)|measure word|L165
+根|gēn|(for long thin things)|measure word|L165
+克|kè|gram|measure word|L165
+钟|zhōng|clock; bell|noun|L165
+系|xì|department (university)|noun|L165
+方|fāng|side; square|noun|L165
+类|lèi|kind; type|noun|L165
+团|tuán|group; ball|noun|L165
+官|guān|official|noun|L165

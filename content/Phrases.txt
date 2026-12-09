@@ -308,3 +308,63 @@ hanzi|pinyin|meaning|situation|note|lesson_id
 周末有个聚会，你来吗？|zhōumò yǒu ge jùhuì, nǐ lái ma?|There's a party this weekend, are you coming?|HSK 5||L143
 他是我最喜欢的明星。|tā shì wǒ zuì xǐhuan de míngxīng.|He's my favourite star.|HSK 5||L143
 今天运气真好！|jīntiān yùnqi zhēn hǎo!|I'm so lucky today!|HSK 5||L143
+我目前在北京工作。|wǒ mùqián zài Běijīng gōngzuò.|I'm currently working in Beijing.|HSK 5||L146
+你来自哪个国家？|nǐ láizì nǎge guójiā?|Which country are you from?|HSK 5||L146
+总之，我们明天见。|zǒngzhī, wǒmen míngtiān jiàn.|Anyway, see you tomorrow.|HSK 5||L146
+不必客气。|búbì kèqi.|No need to be so polite.|HSK 5||L147
+我尽量早点儿来。|wǒ jǐnliàng zǎo diǎnr lái.|I'll try to come early.|HSK 5||L147
+据说明天会下雪。|jùshuō míngtiān huì xià xuě.|They say it'll snow tomorrow.|HSK 5||L147
+这个理由不太合理。|zhège lǐyóu bú tài hélǐ.|That reason doesn't really make sense.|HSK 5||L148
+你能说得具体一点儿吗？|nǐ néng shuō de jùtǐ yìdiǎnr ma?|Could you be a bit more specific?|HSK 5||L148
+这不公平！|zhè bù gōngpíng!|That's not fair!|HSK 5||L148
+你太棒了！|nǐ tài bàng le!|You're amazing!|HSK 5||L149
+真糟糕！|zhēn zāogāo!|Oh no, that's terrible!|HSK 5||L149
+你别太过分了。|nǐ bié tài guòfèn le.|Don't go too far.|HSK 5||L149
+这是我的错误。|zhè shì wǒ de cuòwù.|That's my mistake.|HSK 5||L150
+你考虑过后果吗？|nǐ kǎolǜ guo hòuguǒ ma?|Have you thought about the consequences?|HSK 5||L150
+他的反应很快。|tā de fǎnyìng hěn kuài.|He reacts quickly.|HSK 5||L150
+请保持安静。|qǐng bǎochí ānjìng.|Please keep quiet.|HSK 5||L151
+我集中不了注意力。|wǒ jízhōng bù liǎo zhùyìlì.|I can't concentrate.|HSK 5||L151
+情况已经改善了。|qíngkuàng yǐjīng gǎishàn le.|Things have got better.|HSK 5||L151
+请遵守规则。|qǐng zūnshǒu guīzé.|Please follow the rules.|HSK 5||L152
+我需要先注册吗？|wǒ xūyào xiān zhùcè ma?|Do I need to sign up first?|HSK 5||L152
+这是违法的。|zhè shì wéifǎ de.|That's illegal.|HSK 5||L152
+这是我们的秘密。|zhè shì wǒmen de mìmì.|This is our secret.|HSK 5||L153
+有紧急情况请打这个电话。|yǒu jǐnjí qíngkuàng qǐng dǎ zhège diànhuà.|In an emergency, call this number.|HSK 5||L153
+你有证据吗？|nǐ yǒu zhèngjù ma?|Do you have proof?|HSK 5||L153
+这是我个人的看法。|zhè shì wǒ gèrén de kànfǎ.|That's just my personal view.|HSK 5||L154
+你有对象了吗？|nǐ yǒu duìxiàng le ma?|Are you seeing anyone?|HSK 5||L154
+人生只有一次。|rénshēng zhǐ yǒu yí cì.|You only live once.|HSK 5||L154
+我们相处得很好。|wǒmen xiāngchǔ de hěn hǎo.|We get along well.|HSK 5||L155
+你能给我推荐一家餐厅吗？|nǐ néng gěi wǒ tuījiàn yì jiā cāntīng ma?|Can you recommend a restaurant?|HSK 5||L155
+别骂他了。|bié mà tā le.|Stop telling him off.|HSK 5||L155
+你真幸运！|nǐ zhēn xìngyùn!|You're so lucky!|HSK 5||L156
+他喝醉了。|tā hē zuì le.|He's drunk.|HSK 5||L156
+我的愿望实现了。|wǒ de yuànwàng shíxiàn le.|My wish came true.|HSK 5||L156
+换个角度想想。|huàn ge jiǎodù xiǎngxiang.|Try looking at it another way.|HSK 5||L157
+我们换个话题吧。|wǒmen huàn ge huàtí ba.|Let's change the subject.|HSK 5||L157
+你有把握吗？|nǐ yǒu bǎwò ma?|Are you sure you can do it?|HSK 5||L157
+房价又涨了。|fángjià yòu zhǎng le.|House prices have gone up again.|HSK 5||L158
+我想开一个银行账户。|wǒ xiǎng kāi yí ge yínháng zhànghù.|I'd like to open a bank account.|HSK 5||L158
+我想咨询一下。|wǒ xiǎng zīxún yíxià.|I'd like to ask about something.|HSK 5||L158
+记得保存文件。|jìde bǎocún wénjiàn.|Remember to save the file.|HSK 5||L159
+我帮你安装吧。|wǒ bāng nǐ ānzhuāng ba.|I'll install it for you.|HSK 5||L159
+这个计划需要修改。|zhège jìhuà xūyào xiūgǎi.|This plan needs some changes.|HSK 5||L159
+这是一部经典电影。|zhè shì yí bù jīngdiǎn diànyǐng.|This is a classic film.|HSK 5||L160
+换个频道吧。|huàn ge píndào ba.|Let's change the channel.|HSK 5||L160
+他打破了世界纪录。|tā dǎpò le shìjiè jìlù.|He broke the world record.|HSK 5||L160
+我们一起度过了美好的时光。|wǒmen yìqǐ dùguò le měihǎo de shíguāng.|We had a wonderful time together.|HSK 5||L161
+一路顺风！|yílù shùnfēng!|Have a safe trip!|HSK 5||L161
+时间不多了，抓紧点儿！|shíjiān bù duō le, zhuājǐn diǎnr!|Not much time left, hurry up!|HSK 5||L161
+这座建筑很有名。|zhè zuò jiànzhù hěn yǒumíng.|This building is famous.|HSK 5||L162
+天空真蓝！|tiānkōng zhēn lán!|What a blue sky!|HSK 5||L162
+昨天晚上打雷了。|zuótiān wǎnshang dǎ léi le.|There was thunder last night.|HSK 5||L162
+小心，地上有玻璃。|xiǎoxīn, dì shang yǒu bōli.|Careful, there's glass on the floor.|HSK 5||L163
+门锁了吗？|mén suǒ le ma?|Is the door locked?|HSK 5||L163
+孩子们在玩玩具。|háizimen zài wán wánjù.|The kids are playing with toys.|HSK 5||L163
+小心别摔倒了。|xiǎoxīn bié shuāi dǎo le.|Careful not to fall.|HSK 5||L164
+出去晒晒太阳吧。|chūqù shàishai tàiyáng ba.|Let's go out and enjoy the sun.|HSK 5||L164
+别挡路！|bié dǎng lù!|Don't block the way!|HSK 5||L164
+我想买一套房子。|wǒ xiǎng mǎi yí tào fángzi.|I want to buy a flat.|HSK 5||L165
+给我两片面包。|gěi wǒ liǎng piàn miànbāo.|Give me two slices of bread.|HSK 5||L165
+你是哪个系的？|nǐ shì nǎge xì de?|Which department are you in?|HSK 5||L165
