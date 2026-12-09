@@ -243,3 +243,43 @@ verb + 倒|Falling over|倒 after a verb means something fell over: 摔倒, 推�
 verb + 着 + verb|Doing one thing while doing another|The first verb with 着 says how the second action is done.|他喜欢蹲着吃饭。|tā xǐhuan dūn zhe chī fàn.|He likes to squat while he eats.|L164
 number + 来 + measure word|About|来 after a round number means "about" or "a bit over".|教室里有二十来个学生。|jiàoshì lǐ yǒu èrshí lái ge xuésheng.|There are about twenty students in the classroom.|L165
 颗, 幅 and 匹|Picture-perfect measure words|颗 for small round things, 幅 for paintings, 匹 for horses.|墙上挂着一幅画。|qiáng shang guà zhe yì fú huà.|There's a painting hanging on the wall.|L165
+以 … 为 …|Taking as|以 A 为 B means "take A as B": 以…为主 means "mainly".|这家餐厅以川菜为主。|zhè jiā cāntīng yǐ chuāncài wéi zhǔ.|This restaurant mainly serves Sichuan food.|L168
+起 … 作用|Playing a role|起 + adjective + 作用 says something plays that kind of role.|运动对健康起很大的作用。|yùndòng duì jiànkāng qǐ hěn dà de zuòyòng.|Exercise plays a big part in health.|L168
+由 … 构成|Made up of|由 + parts + 构成 or 组成 says what something is made of.|这个团队由五个人组成。|zhège tuánduì yóu wǔ ge rén zǔchéng.|This team is made up of five people.|L169
+把 A 跟 B 结合起来|Combining|把 A 跟 B 结合起来 means to combine A with B.|要把理论跟实践结合起来。|yào bǎ lǐlùn gēn shíjiàn jiéhé qǐlai.|You need to combine theory with practice.|L169
+不是 … 而是 …|Not … but …|不是 A 而是 B corrects: it's not A, it's B.|他不是不想来，而是没时间。|tā bú shì bù xiǎng lái, ér shì méi shíjiān.|It's not that he doesn't want to come, he just has no time.|L170
+并 + 不 / 没|Actually not|并 before 不 or 没 stresses that something isn't what you'd expect.|这个问题并不难。|zhège wèntí bìng bù nán.|This question really isn't hard.|L170
+要么 … 要么 …|Either … or …|要么 A 要么 B gives two choices.|要么你来，要么我去。|yàome nǐ lái, yàome wǒ qù.|Either you come here or I go there.|L171
+甚至 …|Even|甚至 adds something more extreme.|他忙得甚至没时间吃饭。|tā máng de shènzhì méi shíjiān chī fàn.|He's so busy he doesn't even have time to eat.|L171
+一 + measure + 比 + 一 + measure|Better and better|一天比一天 means "day by day", getting more and more.|天气一天比一天冷。|tiānqì yì tiān bǐ yì tiān lěng.|It's getting colder by the day.|L172
+verb + 开|Opening up|开 after a verb means opening or separating: 睁开, 打开, 离开.|他慢慢睁开了眼睛。|tā mànmàn zhēng kāi le yǎnjing.|He slowly opened his eyes.|L172
+忍不住 + verb|Can't help it|忍不住 + verb means you couldn't stop yourself doing it.|她听了忍不住哭了。|tā tīng le rěn bu zhù kū le.|When she heard it she couldn't help crying.|L173
+为 … 感到自豪|Proud of|为 + person or thing + 感到自豪 means to feel proud of it.|父母为你感到自豪。|fùmǔ wèi nǐ gǎndào zìháo.|Your parents are proud of you.|L173
+哪怕 … 也 …|Even if|哪怕 + condition + 也 + result means "even if … still …".|哪怕下雨，我也要去。|nǎpà xià yǔ, wǒ yě yào qù.|Even if it rains, I'm still going.|L174
+难怪 …|No wonder|难怪 + result says "no wonder", once you know the reason.|他是北京人，难怪普通话这么好。|tā shì Běijīng rén, nánguài pǔtōnghuà zhème hǎo.|He's from Beijing, no wonder his Mandarin is so good.|L174
+办理 + procedure|Getting something done|办理 goes with 手续, 业务 or 入住 for official tasks.|我去银行办理一下手续。|wǒ qù yínháng bànlǐ yíxià shǒuxù.|I'm going to the bank to sort out the paperwork.|L175
+在 … 上签字|Signing on|在 + document + 上签字 means to sign it.|请在合同上签字。|qǐng zài hétong shang qiān zì.|Please sign the contract.|L175
+善于 + verb|Good at|善于 + verb means to be good at doing it.|她善于表达自己的想法。|tā shànyú biǎodá zìjǐ de xiǎngfǎ.|She's good at expressing her ideas.|L176
+为 … 做贡献|Contributing to|为 + cause + 做贡献 means to contribute to it.|我想为社会做一点儿贡献。|wǒ xiǎng wèi shèhuì zuò yìdiǎnr gòngxiàn.|I want to contribute something to society.|L176
+何必 … 呢|Why bother|何必 + verb + 呢 asks why bother doing it.|一点儿小事，何必生气呢？|yìdiǎnr xiǎo shì, hébì shēng qì ne?|It's a small thing, why get angry?|L177
+难道 … 吗|Surely not|难道 … 吗 is a rhetorical question showing surprise.|难道你不知道吗？|nándào nǐ bù zhīdào ma?|Don't tell me you didn't know?|L177
+何况 …|Let alone|何况 adds an even stronger case: "let alone".|大人都觉得难，何况孩子呢？|dàrén dōu juéde nán, hékuàng háizi ne?|Even adults find it hard, let alone children.|L178
+… ，从而 …|And thus|从而 links a cause to the result it leads to. It's formal.|他每天练习，从而提高了水平。|tā měitiān liànxí, cóng'ér tígāo le shuǐpíng.|He practised every day and so improved.|L178
+千万 + 别 / 要|Be sure to|千万 before 别 or 要 makes a warning very strong.|千万别忘了带护照！|qiānwàn bié wàng le dài hùzhào!|Whatever you do, don't forget your passport!|L179
+一旦 … 就 …|Once|一旦 + event + 就 + result means once that happens, this follows.|一旦生病，就要马上去医院。|yídàn shēng bìng, jiù yào mǎshàng qù yīyuàn.|Once you get ill, go to the hospital right away.|L179
+verb + 住|Holding it|住 after a verb means firmly: 抓住, 拦住, 记住.|我一把扶住了老人。|wǒ yì bǎ fú zhù le lǎorén.|I quickly caught hold of the old man.|L180
+把 … 递给 + person|Handing over|把 + thing + 递给 + person means to hand it to them.|他把杯子递给了我。|tā bǎ bēizi dì gěi le wǒ.|He handed me the cup.|L180
+假装 + verb|Pretending|假装 + verb means to pretend to do it.|他假装在看书。|tā jiǎzhuāng zài kàn shū.|He pretended to be reading.|L181
+仿佛 … 似的|As if|仿佛 + description + 似的 means "as if" or "it seemed like".|他仿佛什么都知道似的。|tā fǎngfú shénme dōu zhīdào shìde.|He acts as if he knows everything.|L181
+verb + 下去|Keep going|下去 after a verb means to carry on doing it.|别停，说下去。|bié tíng, shuō xiàqu.|Don't stop, keep talking.|L182
+被 … 录取|Getting in|被 + school + 录取 means to be accepted by it.|她被北京大学录取了。|tā bèi Běijīng Dàxué lùqǔ le.|She got into Peking University.|L182
+说不定 …|Maybe|说不定 means "maybe" or "who knows".|说不定明天会下雨。|shuōbudìng míngtiān huì xià yǔ.|It might rain tomorrow.|L183
+干脆 + verb|Just do it|干脆 says "let's just" do the simple thing.|太晚了，干脆打车吧。|tài wǎn le, gāncuì dǎ chē ba.|It's too late, let's just get a taxi.|L183
+总算 …|Finally|总算 means something finally happened after a long wait.|等了一个小时，车总算来了。|děng le yí ge xiǎoshí, chē zǒngsuàn lái le.|After an hour's wait, the bus finally came.|L184
+丝毫 + 不 / 没|Not at all|丝毫 with 不 or 没 means "not in the slightest".|他丝毫没有感到紧张。|tā sīháo méiyǒu gǎndào jǐnzhāng.|He wasn't nervous in the slightest.|L184
+分别 + verb|Each separately|分别 before a verb means each one does it separately.|我们分别给他们打了电话。|wǒmen fēnbié gěi tāmen dǎ le diànhuà.|We called each of them separately.|L185
+… ，却 …|But|却 goes before the verb to show a contrast.|他很有钱，却不快乐。|tā hěn yǒu qián, què bú kuàilè.|He's rich, but he isn't happy.|L185
+充满 + noun|Full of|充满 + a feeling or thing means full of it.|她的生活充满了希望。|tā de shēnghuó chōngmǎn le xīwàng.|Her life is full of hope.|L186
+最初 … 后来 …|At first, later|最初 sets up how things began, 后来 how they changed.|最初我不喜欢，后来慢慢习惯了。|zuìchū wǒ bù xǐhuan, hòulái mànmàn xíguàn le.|At first I didn't like it, then I slowly got used to it.|L186
+瞎 + verb|Doing it blindly|瞎 before a verb means doing it without thinking: 瞎说, 瞎猜.|你别瞎猜了。|nǐ bié xiā cāi le.|Stop guessing wildly.|L187
+甲, 乙, 丙, 丁|A, B, C, D|甲, 乙, 丙 and 丁 label items in order, like A, B, C and D.|甲队赢了乙队。|jiǎ duì yíng le yǐ duì.|Team A beat Team B.|L187

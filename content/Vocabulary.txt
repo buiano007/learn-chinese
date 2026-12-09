@@ -1926,3 +1926,333 @@ hanzi|pinyin|meaning|part_of_speech|lesson_id
 类|lèi|kind; type|noun|L165
 团|tuán|group; ball|noun|L165
 官|guān|official|noun|L165
+方式|fāngshì|way; method|noun|L168
+行动|xíngdòng|action; to act|noun|L168
+行为|xíngwéi|behaviour|noun|L168
+力量|lìliang|strength; power|noun|L168
+地位|dìwèi|position; status|noun|L168
+成分|chéngfèn|ingredient; component|noun|L168
+比例|bǐlì|proportion; ratio|noun|L168
+本质|běnzhì|essence; nature|noun|L168
+性质|xìngzhì|nature; character|noun|L168
+规律|guīlǜ|pattern; law (of nature)|noun|L168
+逻辑|luójí|logic|noun|L168
+趋势|qūshì|trend|noun|L168
+真理|zhēnlǐ|truth|noun|L168
+哲学|zhéxué|philosophy|noun|L168
+象征|xiàngzhēng|symbol; to symbolise|noun|L168
+差别|chābié|difference|noun|L168
+品种|pǐnzhǒng|variety; breed|noun|L168
+形状|xíngzhuàng|shape|noun|L169
+语气|yǔqì|tone (of voice)|noun|L169
+情景|qíngjǐng|scene; situation|noun|L169
+整体|zhěngtǐ|whole; as a whole|noun|L169
+组合|zǔhé|combination; to combine|noun|L169
+结合|jiéhé|to combine|verb|L169
+构成|gòuchéng|to make up; to form|verb|L169
+包含|bāohán|to contain|verb|L169
+分布|fēnbù|to be spread over|verb|L169
+重量|zhòngliàng|weight|noun|L169
+面积|miànjī|area (size)|noun|L169
+题目|tímù|title; question (exam)|noun|L169
+学术|xuéshù|academic; learning|noun|L169
+地理|dìlǐ|geography|noun|L169
+原料|yuánliào|raw material|noun|L169
+液体|yètǐ|liquid|noun|L169
+钢铁|gāngtiě|steel|noun|L169
+独立|dúlì|independent|adjective|L170
+一致|yízhì|unanimous; in agreement|adjective|L170
+完整|wánzhěng|complete; whole|adjective|L170
+单独|dāndú|alone; on your own|adverb|L170
+大型|dàxíng|large-scale|adjective|L170
+无数|wúshù|countless|adjective|L170
+必要|bìyào|necessary|adjective|L170
+不足|bùzú|not enough; shortcoming|adjective|L170
+必需|bìxū|essential|verb|L170
+多余|duōyú|unnecessary; extra|adjective|L170
+个别|gèbié|individual; a few|adjective|L170
+广泛|guǎngfàn|wide-ranging|adjective|L170
+综合|zōnghé|comprehensive; to combine|adjective|L170
+客观|kèguān|objective|adjective|L170
+必然|bìrán|inevitable|adjective|L170
+偶然|ǒurán|by chance|adjective|L170
+舒适|shūshì|comfortable|adjective|L171
+陌生|mòshēng|unfamiliar; strange|adjective|L171
+单纯|dānchún|simple; innocent|adjective|L171
+天真|tiānzhēn|naive|adjective|L171
+活跃|huóyuè|active; lively|adjective|L171
+密切|mìqiè|close (relationship)|adjective|L171
+坚决|jiānjué|firm; resolute|adjective|L171
+谨慎|jǐnshèn|careful; cautious|adjective|L171
+灵活|línghuó|flexible; nimble|adjective|L171
+亲切|qīnqiè|warm; kind|adjective|L171
+糊涂|hútu|confused; muddled|adjective|L171
+恶劣|èliè|very bad; vile|adjective|L171
+高档|gāodàng|high-end|adjective|L171
+地道|dìdao|authentic; genuine|adjective|L171
+了不起|liǎobuqǐ|amazing; remarkable|adjective|L171
+宝贵|bǎoguì|precious|adjective|L171
+发达|fādá|developed|adjective|L171
+重|zhòng|heavy|adjective|L172
+直|zhí|straight|adjective|L172
+平|píng|flat; level|adjective|L172
+薄|báo|thin|adjective|L172
+浅|qiǎn|shallow; light (colour)|adjective|L172
+歪|wāi|crooked|adjective|L172
+弯|wān|bent; curved|adjective|L172
+横|héng|horizontal|adjective|L172
+淡|dàn|light; weak (taste)|adjective|L172
+浓|nóng|strong; thick|adjective|L172
+嫩|nèn|tender|adjective|L172
+紫|zǐ|purple|adjective|L172
+透明|tòumíng|transparent|adjective|L172
+模糊|móhu|blurry; vague|adjective|L172
+优美|yōuměi|graceful; beautiful|adjective|L172
+古老|gǔlǎo|ancient; old|adjective|L172
+烫|tàng|very hot; to burn|adjective|L172
+痒|yǎng|itchy|adjective|L172
+不安|bù'ān|uneasy|adjective|L173
+自豪|zìháo|proud|adjective|L173
+倒霉|dǎoméi|unlucky|adjective|L173
+疲劳|píláo|tired; fatigue|adjective|L173
+光明|guāngmíng|bright (future)|adjective|L173
+光荣|guāngróng|glorious; honour|adjective|L173
+热烈|rèliè|warm; enthusiastic|adjective|L173
+热爱|rè'ài|to love deeply|verb|L173
+尊敬|zūnjìng|to respect|verb|L173
+佩服|pèifu|to admire|verb|L173
+荣幸|róngxìng|honoured|adjective|L173
+鼓舞|gǔwǔ|to inspire|verb|L173
+赞美|zànměi|to praise|verb|L173
+讽刺|fěngcì|to mock; sarcastic|verb|L173
+刺激|cìjī|exciting; to stimulate|adjective|L173
+神经|shénjīng|nerve; crazy (slang)|noun|L173
+忍不住|rěn bu zhù|can't help (doing)|verb|L173
+朝|cháo|towards; facing|preposition|L174
+倒|dào|actually; on the contrary|adverb|L174
+分别|fēnbié|separately; to part|adverb|L174
+从而|cóng'ér|thus; thereby|conjunction|L174
+仿佛|fǎngfú|as if|adverb|L174
+干脆|gāncuì|simply; just; straightforward|adverb|L174
+说不定|shuōbudìng|maybe; perhaps|adverb|L174
+总算|zǒngsuàn|at last; finally|adverb|L174
+事先|shìxiān|beforehand|noun|L174
+从前|cóngqián|in the past|noun|L174
+难怪|nánguài|no wonder|adverb|L174
+丝毫|sīháo|(not) in the slightest|adjective|L174
+悄悄|qiāoqiāo|quietly|adverb|L174
+总共|zǒnggòng|in total|adverb|L174
+特意|tèyì|specially|adverb|L174
+何必|hébì|why bother|adverb|L174
+何况|hékuàng|let alone|conjunction|L174
+哪怕|nǎpà|even if|conjunction|L174
+总裁|zǒngcái|CEO; president (company)|noun|L175
+嘉宾|jiābīn|guest (honoured)|noun|L175
+工程师|gōngchéngshī|engineer|noun|L175
+实习|shíxí|to intern; internship|verb|L175
+待遇|dàiyù|pay and benefits; treatment|noun|L175
+失业|shī yè|to lose your job|verb|L175
+劳动|láodòng|work; labour|noun|L175
+业余|yèyú|spare time; amateur|adjective|L175
+名片|míngpiàn|business card|noun|L175
+营业|yíngyè|to be open (business)|verb|L175
+办理|bànlǐ|to handle; to process|verb|L175
+手续|shǒuxù|procedure; formalities|noun|L175
+证件|zhèngjiàn|ID; papers|noun|L175
+签字|qiān zì|to sign|verb|L175
+召开|zhàokāi|to hold (a meeting)|verb|L175
+发言|fāyán|to speak (at a meeting)|verb|L175
+论文|lùnwén|thesis; paper|noun|L175
+显得|xiǎnde|to seem; to look|verb|L176
+体现|tǐxiàn|to reflect; to show|verb|L176
+具备|jùbèi|to have; to possess|verb|L176
+善于|shànyú|to be good at|verb|L176
+应用|yìngyòng|to apply; application|verb|L176
+实践|shíjiàn|practice; to put into practice|noun|L176
+实行|shíxíng|to put into effect|verb|L176
+改进|gǎijìn|to improve|verb|L176
+完善|wánshàn|to perfect; complete|verb|L176
+促进|cùjìn|to promote; to boost|verb|L176
+推广|tuīguǎng|to spread; to promote|verb|L176
+建设|jiànshè|to build; construction|verb|L176
+改革|gǎigé|reform; to reform|noun|L176
+尽力|jìnlì|to do your best|verb|L176
+奋斗|fèndòu|to strive|verb|L176
+贡献|gòngxiàn|contribution; to contribute|noun|L176
+请求|qǐngqiú|request; to request|noun|L177
+询问|xúnwèn|to enquire|verb|L177
+提问|tíwèn|to ask a question|verb|L177
+疑问|yíwèn|question; doubt|noun|L177
+实话|shíhuà|the truth|noun|L177
+废话|fèihuà|nonsense|noun|L177
+借口|jièkǒu|excuse|noun|L177
+争论|zhēnglùn|to argue; dispute|verb|L177
+吵架|chǎo jià|to quarrel|verb|L177
+抗议|kàngyì|to protest|verb|L177
+否定|fǒudìng|to deny; to reject|verb|L177
+形容|xíngróng|to describe|verb|L177
+称呼|chēnghu|to call; form of address|verb|L177
+问候|wènhòu|to send regards|verb|L177
+告别|gàobié|to say goodbye|verb|L177
+服从|fúcóng|to obey|verb|L177
+应付|yìngfu|to cope with|verb|L177
+贸易|màoyì|trade|noun|L178
+消费|xiāofèi|to consume; spending|verb|L178
+进口|jìnkǒu|to import|verb|L178
+利息|lìxī|interest (money)|noun|L178
+罚款|fá kuǎn|fine; to fine|noun|L178
+破产|pòchǎn|to go bankrupt|verb|L178
+挣钱|zhèng qián|to earn money|verb|L178
+节省|jiéshěng|to save; to economise|verb|L178
+捐|juān|to donate|verb|L178
+收获|shōuhuò|gains; to harvest|noun|L178
+有利|yǒulì|favourable|adjective|L178
+开放|kāifàng|open; to open up|adjective|L178
+外交|wàijiāo|diplomacy|noun|L178
+统一|tǒngyī|to unify; unified|verb|L178
+统治|tǒngzhì|to rule|verb|L178
+侵略|qīnlüè|to invade; invasion|verb|L178
+解放|jiěfàng|to liberate|verb|L178
+集体|jítǐ|collective; group|noun|L179
+私人|sīrén|private; personal|adjective|L179
+移民|yímín|immigrant; to emigrate|noun|L179
+祖国|zǔguó|motherland|noun|L179
+家乡|jiāxiāng|hometown|noun|L179
+平等|píngděng|equal|adjective|L179
+自愿|zìyuàn|voluntary|verb|L179
+纪律|jìlǜ|discipline|noun|L179
+规矩|guīju|rules; manners|noun|L179
+平衡|pínghéng|balance|noun|L179
+危害|wēihài|to harm; harm|verb|L179
+预防|yùfáng|to prevent|verb|L179
+缓解|huǎnjiě|to ease; to relieve|verb|L179
+传染|chuánrǎn|to infect; contagious|verb|L179
+诊断|zhěnduàn|to diagnose|verb|L179
+失眠|shī mián|to have insomnia|verb|L179
+肺|fèi|lung|noun|L179
+脑袋|nǎodai|head|noun|L180
+胳膊|gēbo|arm|noun|L180
+舌头|shétou|tongue|noun|L180
+影子|yǐngzi|shadow|noun|L180
+姿势|zīshì|posture; pose|noun|L180
+点头|diǎn tóu|to nod|verb|L180
+睁|zhēng|to open (eyes)|verb|L180
+伸|shēn|to stretch out|verb|L180
+扶|fú|to support with your hand|verb|L180
+披|pī|to drape over your shoulders|verb|L180
+摘|zhāi|to pick; to take off|verb|L180
+撕|sī|to tear|verb|L180
+捡|jiǎn|to pick up|verb|L180
+递|dì|to hand over|verb|L180
+抄|chāo|to copy (by hand)|verb|L180
+拦|lán|to stop; to block|verb|L180
+歇|xiē|to rest|verb|L180
+派|pài|to send (someone)|verb|L181
+交换|jiāohuàn|to exchange|verb|L181
+重复|chóngfù|to repeat|verb|L181
+补充|bǔchōng|to add; to supplement|verb|L181
+吸收|xīshōu|to absorb|verb|L181
+迎接|yíngjiē|to welcome; to meet|verb|L181
+关闭|guānbì|to close|verb|L181
+闯|chuǎng|to charge; to rush in|verb|L181
+催|cuī|to hurry (someone)|verb|L181
+假装|jiǎzhuāng|to pretend|verb|L181
+模仿|mófǎng|to imitate|verb|L181
+逃避|táobì|to escape; to avoid|verb|L181
+企图|qǐtú|to attempt; attempt|verb|L181
+冒险|mào xiǎn|to take a risk|verb|L181
+消灭|xiāomiè|to wipe out|verb|L181
+燃烧|ránshāo|to burn|verb|L181
+射击|shèjī|to shoot; shooting|verb|L181
+漏|lòu|to leak|verb|L182
+飘|piāo|to float; to flutter|verb|L182
+洒|sǎ|to spill; to sprinkle|verb|L182
+降落|jiàngluò|to land|verb|L182
+延长|yáncháng|to extend|verb|L182
+缩小|suōxiǎo|to shrink|verb|L182
+传递|chuándì|to pass on|verb|L182
+录取|lùqǔ|to admit (to a school)|verb|L182
+录音|lùyīn|to record; recording|noun|L182
+复制|fùzhì|to copy|verb|L182
+删除|shānchú|to delete|verb|L182
+输入|shūrù|to input; to type|verb|L182
+数码|shùmǎ|digital|noun|L182
+电台|diàntái|radio station|noun|L182
+戏剧|xìjù|drama; theatre|noun|L182
+自动|zìdòng|automatic|adjective|L182
+屋子|wūzi|room|noun|L183
+厕所|cèsuǒ|toilet|noun|L183
+卫生间|wèishēngjiān|bathroom|noun|L183
+阳台|yángtái|balcony|noun|L183
+地毯|dìtǎn|carpet|noun|L183
+枕头|zhěntou|pillow|noun|L183
+盆|pén|basin; pot|noun|L183
+铃|líng|bell|noun|L183
+绳子|shéngzi|rope|noun|L183
+围巾|wéijīn|scarf|noun|L183
+手套|shǒutào|gloves|noun|L183
+项链|xiàngliàn|necklace|noun|L183
+戒指|jièzhi|ring|noun|L183
+包裹|bāoguǒ|parcel|noun|L183
+车厢|chēxiāng|carriage (train)|noun|L183
+摩托车|mótuōchē|motorbike|noun|L183
+卡车|kǎchē|lorry; truck|noun|L183
+汽油|qìyóu|petrol|noun|L183
+雾|wù|fog|noun|L184
+闪电|shǎndiàn|lightning|noun|L184
+沙漠|shāmò|desert|noun|L184
+沙滩|shātān|beach|noun|L184
+岸|àn|shore; bank|noun|L184
+兔子|tùzi|rabbit|noun|L184
+蝴蝶|húdié|butterfly|noun|L184
+翅膀|chìbǎng|wing|noun|L184
+尾巴|wěiba|tail|noun|L184
+桃|táo|peach|noun|L184
+土豆|tǔdòu|potato|noun|L184
+花生|huāshēng|peanut|noun|L184
+棉花|miánhua|cotton|noun|L184
+粮食|liángshi|grain; food|noun|L184
+农业|nóngyè|agriculture|noun|L184
+煎|jiān|to pan-fry|verb|L184
+消化|xiāohuà|to digest|verb|L184
+小偷|xiǎotōu|thief|noun|L185
+罪犯|zuìfàn|criminal|noun|L185
+皇后|huánghòu|empress; queen|noun|L185
+总理|zǒnglǐ|prime minister|noun|L185
+青春|qīngchūn|youth|noun|L185
+幼儿园|yòu'éryuán|kindergarten|noun|L185
+学期|xuéqī|term; semester|noun|L185
+爱心|àixīn|kindness; love|noun|L185
+宴会|yànhuì|banquet|noun|L185
+预订|yùdìng|to book|verb|L185
+接待|jiēdài|to receive (guests)|verb|L185
+等候|děnghòu|to wait|verb|L185
+奇迹|qíjì|miracle|noun|L185
+前途|qiántú|future; prospects|noun|L185
+气氛|qìfēn|atmosphere|noun|L185
+对比|duìbǐ|to compare; contrast|verb|L185
+平常|píngcháng|usually; ordinary|adjective|L186
+日常|rìcháng|daily; everyday|adjective|L186
+最初|zuìchū|at first|noun|L186
+其余|qíyú|the rest|pronoun|L186
+反复|fǎnfù|repeatedly|adverb|L186
+效率|xiàolǜ|efficiency|noun|L186
+参考|cānkǎo|to refer to; reference|verb|L186
+协调|xiétiáo|to coordinate|verb|L186
+手工|shǒugōng|handmade; handicraft|noun|L186
+围绕|wéirào|to revolve around|verb|L186
+高速|gāosù|high-speed|adjective|L186
+充满|chōngmǎn|full of|verb|L186
+缺乏|quēfá|to lack|verb|L187
+教训|jiàoxùn|lesson (learned)|noun|L187
+落后|luòhòu|to fall behind; backward|adjective|L187
+毛病|máobìng|fault; bad habit|noun|L187
+忽视|hūshì|to ignore|verb|L187
+妨碍|fáng'ài|to get in the way of|verb|L187
+艰苦|jiānkǔ|hard; tough|adjective|L187
+瞎|xiā|blind; aimlessly|adverb|L187
+逗|dòu|to tease; funny|verb|L187
+粒|lì|grain; (for small grains)|measure word|L187
+铜|tóng|copper; bronze|noun|L187
+甲|jiǎ|A (first in a list)|noun|L187
+丁|dīng|D (fourth in a list); cube (of food)|noun|L187

@@ -215,3 +215,19 @@ L167|Where should I go?|5|Friend|them|那你一定要去故宫，那里的建筑
 L167|Where should I go?|6|You|me|人会不会很多？|rén huì bu huì hěn duō?|Will it be crowded?
 L167|Where should I go?|7|Friend|them|周末人肯定多，最好提前在网上买票。|zhōumò rén kěndìng duō, zuìhǎo tíqián zài wǎngshang mǎi piào.|It'll be busy at the weekend for sure. Best to buy tickets online in advance.
 L167|Where should I go?|8|You|me|好主意，我现在就买。|hǎo zhǔyi, wǒ xiànzài jiù mǎi.|Good idea, I'll buy them now.
+L188|A job interview|1|Manager|them|请先简单介绍一下你自己。|qǐng xiān jiǎndān jièshào yíxià nǐ zìjǐ.|Please start by briefly introducing yourself.
+L188|A job interview|2|You|me|我叫李明，去年大学毕业，学的是计算机。|wǒ jiào Lǐ Míng, qùnián dàxué bìyè, xué de shì jìsuànjī.|I'm Li Ming. I graduated last year in computer science.
+L188|A job interview|3|Manager|them|你以前有工作经验吗？|nǐ yǐqián yǒu gōngzuò jīngyàn ma?|Do you have any work experience?
+L188|A job interview|4|You|me|我在一家公司实习过半年。|wǒ zài yì jiā gōngsī shíxí guo bàn nián.|I interned at a company for six months.
+L188|A job interview|5|Manager|them|你觉得自己有什么优点？|nǐ juéde zìjǐ yǒu shénme yōudiǎn?|What do you think your strengths are?
+L188|A job interview|6|You|me|我善于沟通，而且学东西很快。|wǒ shànyú gōutōng, érqiě xué dōngxi hěn kuài.|I'm good at communicating, and I learn fast.
+L188|A job interview|7|Manager|them|很好。你对待遇有什么要求？|hěn hǎo. nǐ duì dàiyù yǒu shénme yāoqiú?|Good. What are your expectations for pay?
+L188|A job interview|8|You|me|我更看重发展机会，工资按公司规定就行。|wǒ gèng kànzhòng fāzhǎn jīhuì, gōngzī àn gōngsī guīdìng jiù xíng.|I care more about chances to grow. The standard salary is fine.
+L189|Booking a hotel|1|Receptionist|them|您好，这里是阳光酒店。|nín hǎo, zhèlǐ shì Yángguāng Jiǔdiàn.|Hello, Sunshine Hotel.
+L189|Booking a hotel|2|You|me|你好，我想预订一个房间，下周五入住。|nǐ hǎo, wǒ xiǎng yùdìng yí ge fángjiān, xià zhōuwǔ rùzhù.|Hi, I'd like to book a room, checking in next Friday.
+L189|Booking a hotel|3|Receptionist|them|住几个晚上？要大床房还是双人房？|zhù jǐ ge wǎnshang? yào dàchuángfáng háishi shuāngrénfáng?|How many nights? A double bed or a twin room?
+L189|Booking a hotel|4|You|me|两个晚上，大床房。房价包括早餐吗？|liǎng ge wǎnshang, dàchuángfáng. fángjià bāokuò zǎocān ma?|Two nights, a double. Does the price include breakfast?
+L189|Booking a hotel|5|Receptionist|them|包括，每晚四百八十块。|bāokuò, měi wǎn sìbǎi bāshí kuài.|Yes, it's 480 yuan a night.
+L189|Booking a hotel|6|You|me|房间有阳台吗？我想安静一点儿的。|fángjiān yǒu yángtái ma? wǒ xiǎng ānjìng yìdiǎnr de.|Does the room have a balcony? I'd like a quiet one.
+L189|Booking a hotel|7|Receptionist|them|有的，我给您安排一个高层的房间。|yǒu de, wǒ gěi nín ānpái yí ge gāocéng de fángjiān.|Yes, I'll give you a room on a high floor.
+L189|Booking a hotel|8|You|me|太好了，到时候我带护照来办理入住。|tài hǎo le, dào shíhou wǒ dài hùzhào lái bànlǐ rùzhù.|Great, I'll bring my passport to check in.

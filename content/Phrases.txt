@@ -368,3 +368,63 @@ hanzi|pinyin|meaning|situation|note|lesson_id
 我想买一套房子。|wǒ xiǎng mǎi yí tào fángzi.|I want to buy a flat.|HSK 5||L165
 给我两片面包。|gěi wǒ liǎng piàn miànbāo.|Give me two slices of bread.|HSK 5||L165
 你是哪个系的？|nǐ shì nǎge xì de?|Which department are you in?|HSK 5||L165
+这是最好的方式。|zhè shì zuì hǎo de fāngshì.|This is the best way.|HSK 5||L168
+你这么说没有逻辑。|nǐ zhème shuō méiyǒu luójí.|What you're saying isn't logical.|HSK 5||L168
+有什么差别？|yǒu shénme chābié?|What's the difference?|HSK 5||L168
+这个房间的面积有多大？|zhège fángjiān de miànjī yǒu duō dà?|How big is this room?|HSK 5||L169
+这道题目太难了。|zhè dào tímù tài nán le.|This question is too hard.|HSK 5||L169
+从整体来看，还不错。|cóng zhěngtǐ lái kàn, hái búcuò.|Overall, it's not bad.|HSK 5||L169
+我想单独跟你谈谈。|wǒ xiǎng dāndú gēn nǐ tántan.|I'd like to talk to you alone.|HSK 5||L170
+没有必要这样做。|méiyǒu bìyào zhèyàng zuò.|There's no need to do that.|HSK 5||L170
+我们的意见很一致。|wǒmen de yìjiàn hěn yízhì.|We're in full agreement.|HSK 5||L170
+这家的菜很地道。|zhè jiā de cài hěn dìdao.|The food here is really authentic.|HSK 5||L171
+你真了不起！|nǐ zhēn liǎobuqǐ!|You're amazing!|HSK 5||L171
+我对这儿还很陌生。|wǒ duì zhèr hái hěn mòshēng.|I'm still new here.|HSK 5||L171
+小心，很烫！|xiǎoxīn, hěn tàng!|Careful, it's hot!|HSK 5||L172
+我身上很痒。|wǒ shēn shang hěn yǎng.|I'm itchy all over.|HSK 5||L172
+咖啡太浓了。|kāfēi tài nóng le.|The coffee is too strong.|HSK 5||L172
+真倒霉！|zhēn dǎoméi!|Just my luck!|HSK 5||L173
+我真佩服你。|wǒ zhēn pèifu nǐ.|I really admire you.|HSK 5||L173
+我忍不住笑了。|wǒ rěn bu zhù xiào le.|I couldn't help laughing.|HSK 5||L173
+总算到家了！|zǒngsuàn dào jiā le!|Home at last!|HSK 5||L174
+说不定他忘了。|shuōbudìng tā wàng le.|Maybe he forgot.|HSK 5||L174
+何必呢？|hébì ne?|Why bother?|HSK 5||L174
+这是我的名片。|zhè shì wǒ de míngpiàn.|Here's my business card.|HSK 5||L175
+请在这儿签字。|qǐng zài zhèr qiān zì.|Please sign here.|HSK 5||L175
+需要办什么手续？|xūyào bàn shénme shǒuxù?|What paperwork do I need?|HSK 5||L175
+我会尽力的。|wǒ huì jìnlì de.|I'll do my best.|HSK 5||L176
+他很善于交朋友。|tā hěn shànyú jiāo péngyou.|He's good at making friends.|HSK 5||L176
+还有很多需要改进的地方。|hái yǒu hěn duō xūyào gǎijìn de dìfang.|There's still a lot to improve.|HSK 5||L176
+说实话，我不太喜欢。|shuō shíhuà, wǒ bú tài xǐhuan.|To be honest, I don't really like it.|HSK 5||L177
+别说废话了。|bié shuō fèihuà le.|Stop talking nonsense.|HSK 5||L177
+有疑问可以随时问我。|yǒu yíwèn kěyǐ suíshí wèn wǒ.|If you have questions, ask me any time.|HSK 5||L177
+我想节省一点儿钱。|wǒ xiǎng jiéshěng yìdiǎnr qián.|I want to save a bit of money.|HSK 5||L178
+这次旅行收获很大。|zhè cì lǚxíng shōuhuò hěn dà.|I got a lot out of this trip.|HSK 5||L178
+挣钱不容易。|zhèng qián bù róngyì.|Making money isn't easy.|HSK 5||L178
+我很想念我的家乡。|wǒ hěn xiǎngniàn wǒ de jiāxiāng.|I really miss my hometown.|HSK 5||L179
+我最近总是失眠。|wǒ zuìjìn zǒngshì shī mián.|I keep having trouble sleeping lately.|HSK 5||L179
+这是我的私人问题。|zhè shì wǒ de sīrén wèntí.|That's my private business.|HSK 5||L179
+别伸手！|bié shēn shǒu!|Hands off!|HSK 5||L180
+歇一会儿吧。|xiē yíhuìr ba.|Let's take a short break.|HSK 5||L180
+请把盐递给我。|qǐng bǎ yán dì gěi wǒ.|Please pass me the salt.|HSK 5||L180
+别催我！|bié cuī wǒ!|Don't rush me!|HSK 5||L181
+你能再重复一遍吗？|nǐ néng zài chóngfù yí biàn ma?|Could you repeat that?|HSK 5||L181
+他假装没看见我。|tā jiǎzhuāng méi kànjiàn wǒ.|He pretended not to see me.|HSK 5||L181
+飞机马上就要降落了。|fēijī mǎshàng jiù yào jiàngluò le.|The plane is about to land.|HSK 5||L182
+我把照片删除了。|wǒ bǎ zhàopiàn shānchú le.|I deleted the photos.|HSK 5||L182
+请输入密码。|qǐng shūrù mìmǎ.|Please enter your password.|HSK 5||L182
+卫生间在哪儿？|wèishēngjiān zài nǎr?|Where's the bathroom?|HSK 5||L183
+我有一个包裹要寄。|wǒ yǒu yí ge bāoguǒ yào jì.|I have a parcel to send.|HSK 5||L183
+外面很冷，戴上手套吧。|wàimiàn hěn lěng, dài shang shǒutào ba.|It's cold out, put your gloves on.|HSK 5||L183
+今天雾很大。|jīntiān wù hěn dà.|It's very foggy today.|HSK 5||L184
+我想吃煎土豆。|wǒ xiǎng chī jiān tǔdòu.|I'd like some fried potatoes.|HSK 5||L184
+我们去沙滩玩儿吧。|wǒmen qù shātān wánr ba.|Let's go to the beach.|HSK 5||L184
+我已经预订了房间。|wǒ yǐjīng yùdìng le fángjiān.|I've already booked a room.|HSK 5||L185
+小心小偷！|xiǎoxīn xiǎotōu!|Watch out for pickpockets!|HSK 5||L185
+晚会的气氛很好。|wǎnhuì de qìfēn hěn hǎo.|The party had a great atmosphere.|HSK 5||L185
+这是我的日常生活。|zhè shì wǒ de rìcháng shēnghuó.|This is my everyday life.|HSK 5||L186
+最初我不太习惯。|zuìchū wǒ bú tài xíguàn.|At first I wasn't used to it.|HSK 5||L186
+这样效率更高。|zhèyàng xiàolǜ gèng gāo.|This way is more efficient.|HSK 5||L186
+别瞎说！|bié xiā shuō!|Don't talk rubbish!|HSK 5||L187
+你又在逗我吧？|nǐ yòu zài dòu wǒ ba?|You're teasing me again, aren't you?|HSK 5||L187
+这是一个很好的教训。|zhè shì yí ge hěn hǎo de jiàoxùn.|That was a good lesson.|HSK 5||L187

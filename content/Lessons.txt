@@ -166,3 +166,25 @@ L164|40|HSK 5 · The Physical World|164|Body actions|Fall, squat, wave, chop and
 L165|40|HSK 5 · The Physical World|165|Measure words and more|Sets, slices, grams and kinds|vocab
 L166|41|HSK 5 · More Conversations|166|At the bank|Open an account and set up mobile banking|dialogue
 L167|41|HSK 5 · More Conversations|167|Where should I go?|Ask a friend for a recommendation|dialogue
+L168|42|HSK 5 · Ideas and Qualities|168|How things work|Ways, roles, nature, logic and trends|vocab
+L169|42|HSK 5 · Ideas and Qualities|169|Form and makeup|Shapes, parts, weight, area and materials|vocab
+L170|42|HSK 5 · Ideas and Qualities|170|How much and how many|Complete, separate, countless, necessary and extra|vocab
+L171|42|HSK 5 · Ideas and Qualities|171|What people are like|Comfortable, naive, cautious, flexible and amazing|vocab
+L172|43|HSK 5 · Senses and Feelings|172|Look and feel|Heavy, thin, crooked, strong, tender and hot|vocab
+L173|43|HSK 5 · Senses and Feelings|173|Pride and passion|Proud, unlucky, tired, admire and can't help it|vocab
+L174|43|HSK 5 · Senses and Feelings|174|Little words, big meaning|Even if, no wonder, as if, maybe and at last|vocab
+L175|43|HSK 5 · Senses and Feelings|175|Office life|Interns, CEOs, paperwork and signatures|vocab
+L176|44|HSK 5 · Getting Ahead|176|Doing it well|Be good at, improve, reform and contribute|vocab
+L177|44|HSK 5 · Getting Ahead|177|Talking it out|Ask, argue, protest, excuses and nonsense|vocab
+L178|44|HSK 5 · Getting Ahead|178|Trade and power|Trade, spending, interest, bankruptcy and rule|vocab
+L179|44|HSK 5 · Getting Ahead|179|Society and health|Equality, discipline, prevention and infection|vocab
+L180|45|HSK 5 · Actions and Objects|180|Hands and body|Head, arms, tongue, nod, stretch and pick up|vocab
+L181|45|HSK 5 · Actions and Objects|181|Bold moves|Exchange, welcome, pretend, imitate and escape|vocab
+L182|45|HSK 5 · Actions and Objects|182|Digital and moving|Copy, delete, type, record, float and land|vocab
+L183|45|HSK 5 · Actions and Objects|183|Things around you|Rooms, pillows, gloves, rings and trucks|vocab
+L184|46|HSK 5 · The World Around Us|184|Nature and farm|Fog, lightning, desert, butterflies and grain|vocab
+L185|46|HSK 5 · The World Around Us|185|People and occasions|Thieves, queens, youth, banquets and bookings|vocab
+L186|46|HSK 5 · The World Around Us|186|Everyday and routine|Usual, daily, at first, repeated and efficient|vocab
+L187|46|HSK 5 · The World Around Us|187|Problems and small words|Lacking, lessons, faults, A and D|vocab
+L188|47|HSK 5 · Real-Life Conversations|188|A job interview|Talk about your strengths and the pay|dialogue
+L189|47|HSK 5 · Real-Life Conversations|189|Booking a hotel|Book a room and ask about the details|dialogue
