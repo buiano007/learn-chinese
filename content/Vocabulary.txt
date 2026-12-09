@@ -280,3 +280,98 @@ hanzi|pinyin|meaning|part_of_speech|lesson_id
 所以|suǒyǐ|so; therefore|conjunction|L36
 但是|dànshì|but|conjunction|L36
 虽然|suīrán|although|conjunction|L36
+还没|hái méi|not yet|adverb|L42
+刚|gāng|just (a moment ago)|adverb|L42
+下课|xià kè|class is over|verb|L42
+吃饭|chī fàn|to eat a meal|verb|L42
+见面|jiàn miàn|to meet up|verb|L42
+正在|zhèngzài|in the middle of (doing)|adverb|L43
+做饭|zuò fàn|to cook|verb|L43
+洗衣服|xǐ yīfu|to do the laundry|verb|L43
+开车|kāi chē|to drive|verb|L43
+外面|wàimiàn|outside|noun|L43
+可以|kěyǐ|can; may|verb|L44
+中文|Zhōngwén|Chinese (language)|noun|L44
+当然|dāngrán|of course|adverb|L44
+抽烟|chōu yān|to smoke|verb|L44
+帮忙|bāng máng|to help out|verb|L44
+张|zhāng|(for flat things: tickets, paper, tables)|measure word|L45
+件|jiàn|(for clothes and matters)|measure word|L45
+只|zhī|(for animals; one of a pair)|measure word|L45
+条|tiáo|(for long thin things: roads, fish, trousers)|measure word|L45
+杯|bēi|a cup of|measure word|L45
+瓶|píng|a bottle of|measure word|L45
+双|shuāng|a pair of|measure word|L45
+位|wèi|(polite, for people)|measure word|L45
+还是|háishi|or (in questions)|conjunction|L46
+或者|huòzhě|or (in statements)|conjunction|L46
+吧|ba|(makes a suggestion; checks a guess)|particle|L46
+对|duì|right; correct|adjective|L46
+为什么|wèishénme|why|question|L46
+颜色|yánsè|colour|noun|L51
+红色|hóngsè|red|noun|L51
+黑色|hēisè|black|noun|L51
+白色|báisè|white|noun|L51
+蓝色|lánsè|blue|noun|L51
+绿色|lǜsè|green|noun|L51
+黄色|huángsè|yellow|noun|L51
+裤子|kùzi|trousers|noun|L51
+裙子|qúnzi|skirt; dress|noun|L51
+鞋|xié|shoe|noun|L51
+帽子|màozi|hat|noun|L51
+外套|wàitào|coat; jacket|noun|L51
+穿|chuān|to wear; to put on|verb|L51
+试|shì|to try (on)|verb|L51
+大小|dàxiǎo|size|noun|L51
+房子|fángzi|house; flat|noun|L52
+客厅|kètīng|living room|noun|L52
+卧室|wòshì|bedroom|noun|L52
+厨房|chúfáng|kitchen|noun|L52
+洗手间|xǐshǒujiān|toilet; bathroom|noun|L52
+窗户|chuānghu|window|noun|L52
+床|chuáng|bed|noun|L52
+沙发|shāfā|sofa|noun|L52
+冰箱|bīngxiāng|fridge|noun|L52
+灯|dēng|light; lamp|noun|L52
+楼|lóu|building; floor|noun|L52
+搬家|bān jiā|to move house|verb|L52
+爱好|àihào|hobby|noun|L53
+唱歌|chàng gē|to sing|verb|L53
+跳舞|tiào wǔ|to dance|verb|L53
+游泳|yóuyǒng|to swim|verb|L53
+踢足球|tī zúqiú|to play football|verb|L53
+打篮球|dǎ lánqiú|to play basketball|verb|L53
+画画|huà huà|to draw; to paint|verb|L53
+音乐|yīnyuè|music|noun|L53
+玩|wán|to play; to have fun|verb|L53
+游戏|yóuxì|game|noun|L53
+拍照|pāi zhào|to take photos|verb|L53
+爬山|pá shān|to go hiking|verb|L53
+一起|yìqǐ|together|adverb|L53
+开心|kāixīn|happy|adjective|L54
+难过|nánguò|sad|adjective|L54
+生气|shēngqì|angry|adjective|L54
+担心|dānxīn|to worry|verb|L54
+害怕|hàipà|to be afraid|verb|L54
+紧张|jǐnzhāng|nervous|adjective|L54
+无聊|wúliáo|bored; boring|adjective|L54
+有意思|yǒu yìsi|interesting|adjective|L54
+饿|è|hungry|adjective|L54
+渴|kě|thirsty|adjective|L54
+困|kùn|sleepy|adjective|L54
+放心|fàngxīn|to stop worrying; relax|verb|L54
+有点儿|yǒudiǎnr|a bit|adverb|L54
+别|bié|don't|adverb|L54
+微信|Wēixìn|WeChat|noun|L55
+上网|shàng wǎng|to go online|verb|L55
+无线网|wúxiànwǎng|Wi-Fi|noun|L55
+密码|mìmǎ|password|noun|L55
+充电|chōng diàn|to charge (a phone)|verb|L55
+扫码|sǎo mǎ|to scan a QR code|verb|L55
+发|fā|to send|verb|L55
+信息|xìnxī|message|noun|L55
+照片|zhàopiàn|photo|noun|L55
+号码|hàomǎ|number|noun|L55
+下载|xiàzài|to download|verb|L55
+视频|shìpín|video|noun|L55
+用|yòng|to use|verb|L55

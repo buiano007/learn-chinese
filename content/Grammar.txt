@@ -29,3 +29,26 @@ verb + 完|Finished doing|Put 完 after a verb to say the action is finished.|�
 body part + 疼|Saying what hurts|Name the body part, then 疼.|我头疼。|wǒ tóu téng.|I have a headache.|L35
 verb + 过|Things you have done|Put 过 after a verb to say you have done it before. Use 没 + verb + 过 for never.|我去过中国。|wǒ qù guo Zhōngguó.|I have been to China.|L36
 因为 … 所以 …|Because … so …|Give the reason with 因为 and the result with 所以.|因为下雨，所以我不去。|yīnwèi xià yǔ, suǒyǐ wǒ bú qù.|Because it's raining, I'm not going.|L36
+verb + 了|Finished actions|Put 了 after a verb to show the action is done.|我喝了两杯茶。|wǒ hē le liǎng bēi chá.|I drank two cups of tea.|L42
+没 + verb|Didn't happen|To say something didn't happen, put 没 before the verb and leave out 了.|他今天没来。|tā jīntiān méi lái.|He didn't come today.|L42
+sentence + 了|Something has changed|了 at the end of a sentence shows a new situation.|我累了。|wǒ lèi le.|I'm tired now.|L42
+在 + verb|Happening now|Put 在 before a verb to say it is happening right now.|我在看书。|wǒ zài kàn shū.|I'm reading.|L43
+正在 + verb + 呢|Right in the middle of it|正在 is stronger than 在. Adding 呢 at the end sounds natural.|他正在吃饭呢。|tā zhèngzài chī fàn ne.|He's eating right now.|L43
+会 + verb|Knowing how|会 is for skills you have learned, like a language or driving.|我会游泳。|wǒ huì yóuyǒng.|I can swim.|L44
+能 + verb|Being able to|能 is for being able to, because of time, health or the situation.|我今天不能来。|wǒ jīntiān bù néng lái.|I can't come today.|L44
+可以 + verb|Being allowed to|可以 asks for or gives permission.|我可以用你的手机吗？|wǒ kěyǐ yòng nǐ de shǒujī ma?|May I use your phone?|L44
+这 / 那 + measure word + noun|This one, that one|Between 这 or 那 and a noun you also need a measure word.|这件衣服很漂亮。|zhè jiàn yīfu hěn piàoliang.|This top is pretty.|L45
+几 + measure word|How many?|Ask with 几 followed by the right measure word.|你要几瓶水？|nǐ yào jǐ píng shuǐ?|How many bottles of water do you want?|L45
+verb + 不 + verb|Yes-or-no without 吗|Say the verb, then 不, then the verb again.|你喜欢不喜欢？|nǐ xǐhuan bu xǐhuan?|Do you like it or not?|L46
+A 还是 B？|This or that?|Use 还是 to offer a choice in a question. In a statement, use 或者.|你要红的还是黑的？|nǐ yào hóng de háishi hēi de?|Do you want the red one or the black one?|L46
+… 吧|Let's … / … right?|吧 at the end makes a suggestion, or checks a guess.|我们吃饭吧。|wǒmen chī fàn ba.|Let's eat.|L46
+verb + verb|Trying something|Say a verb twice to make it light and casual, like "have a go".|我可以试试吗？|wǒ kěyǐ shìshi ma?|Can I try it on?|L51
+adjective + 的|The … one|Leave out the noun: adjective + 的 means "the … one".|我要红的。|wǒ yào hóng de.|I'll take the red one.|L51
+place + 有 + thing|There is …|Start with the place, then 有 and the thing.|客厅里有一个沙发。|kètīng lǐ yǒu yí ge shāfā.|There's a sofa in the living room.|L52
+在 + place + verb|Where you do it|Put 在 and the place before the verb.|我在厨房做饭。|wǒ zài chúfáng zuò fàn.|I cook in the kitchen.|L52
+喜欢 + verb|Saying what you like doing|Put the activity straight after 喜欢.|我喜欢唱歌。|wǒ xǐhuan chàng gē.|I like singing.|L53
+一起 + verb|Doing it together|Put 一起 before the verb.|我们一起去爬山吧。|wǒmen yìqǐ qù pá shān ba.|Let's go hiking together.|L53
+有点儿 + adjective|A bit (too) …|有点儿 before an adjective means "a bit", usually about something you don't like.|我有点儿累。|wǒ yǒudiǎnr lèi.|I'm a bit tired.|L54
+别 + verb|Don't …|别 before a verb tells someone not to do it.|别担心。|bié dānxīn.|Don't worry.|L54
+用 + thing + verb|Using something|Put 用 and the thing you use before the action.|我用手机付钱。|wǒ yòng shǒujī fù qián.|I pay with my phone.|L55
+给 + person + verb|Doing it for someone|Put 给 and the person before the verb.|我给你发微信。|wǒ gěi nǐ fā Wēixìn.|I'll send you a WeChat message.|L55

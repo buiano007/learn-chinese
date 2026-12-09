@@ -71,3 +71,43 @@ L41|On the phone|5|You|me|我生病了，明天不能去上课。|wǒ shēngbìn
 L41|On the phone|6|Teacher Wang|them|没关系，好好休息。|méi guānxi, hǎohǎo xiūxi.|That's fine. Get some good rest.
 L41|On the phone|7|You|me|谢谢老师，再见！|xièxie lǎoshī, zàijiàn!|Thank you, goodbye!
 L41|On the phone|8|Teacher Wang|them|再见！|zàijiàn!|Bye!
+L56|Bubble tea|1|Server|them|你好，喝点儿什么？|nǐ hǎo, hē diǎnr shénme?|Hi, what would you like to drink?
+L56|Bubble tea|2|You|me|我要一杯奶茶。|wǒ yào yì bēi nǎichá.|I'd like a milk tea.
+L56|Bubble tea|3|Server|them|大杯还是中杯？|dà bēi háishi zhōng bēi?|Large or medium?
+L56|Bubble tea|4|You|me|大杯。|dà bēi.|Large.
+L56|Bubble tea|5|Server|them|要冰的还是热的？|yào bīng de háishi rè de?|Iced or hot?
+L56|Bubble tea|6|You|me|冰的，少糖。|bīng de, shǎo táng.|Iced, with less sugar.
+L56|Bubble tea|7|Server|them|好的，十八块。请扫这里。|hǎo de, shíbā kuài. qǐng sǎo zhèlǐ.|OK, 18 yuan. Please scan here.
+L56|Bubble tea|8|You|me|好了。谢谢！|hǎo le. xièxie!|Done. Thanks!
+L57|Train tickets|1|You|me|你好，我要一张去上海的票。|nǐ hǎo, wǒ yào yì zhāng qù Shànghǎi de piào.|Hello, I'd like a ticket to Shanghai.
+L57|Train tickets|2|Clerk|them|哪天的？|nǎ tiān de?|For which day?
+L57|Train tickets|3|You|me|明天上午的。|míngtiān shàngwǔ de.|Tomorrow morning.
+L57|Train tickets|4|Clerk|them|九点的高铁可以吗？|jiǔ diǎn de gāotiě kěyǐ ma?|Is the nine o'clock fast train OK?
+L57|Train tickets|5|You|me|可以。多少钱？|kěyǐ. duōshao qián?|Yes. How much is it?
+L57|Train tickets|6|Clerk|them|五百五十三块。请给我你的护照。|wǔbǎi wǔshísān kuài. qǐng gěi wǒ nǐ de hùzhào.|553 yuan. Please give me your passport.
+L57|Train tickets|7|You|me|这是我的护照。|zhè shì wǒ de hùzhào.|Here is my passport.
+L57|Train tickets|8|Clerk|them|好了，这是你的票。|hǎo le, zhè shì nǐ de piào.|All done. Here's your ticket.
+L58|Buying clothes|1|Assistant|them|欢迎光临！你想买什么？|huānyíng guānglín! nǐ xiǎng mǎi shénme?|Welcome! What would you like to buy?
+L58|Buying clothes|2|You|me|我想看看这件衣服。|wǒ xiǎng kànkan zhè jiàn yīfu.|I'd like to look at this top.
+L58|Buying clothes|3|Assistant|them|你穿多大的？|nǐ chuān duō dà de?|What size do you wear?
+L58|Buying clothes|4|You|me|中号。我可以试试吗？|zhōng hào. wǒ kěyǐ shìshi ma?|Medium. Can I try it on?
+L58|Buying clothes|5|Assistant|them|当然可以。试衣间在那儿。|dāngrán kěyǐ. shìyījiān zài nàr.|Of course. The fitting room is over there.
+L58|Buying clothes|6|You|me|有点儿大。有小号吗？|yǒudiǎnr dà. yǒu xiǎo hào ma?|It's a bit big. Do you have a small?
+L58|Buying clothes|7|Assistant|them|有，红的和黑的。|yǒu, hóng de hé hēi de.|Yes, in red and in black.
+L58|Buying clothes|8|You|me|我要黑的。|wǒ yào hēi de.|I'll take the black one.
+L59|Making friends|1|Li Na|them|你好！你也喜欢爬山吗？|nǐ hǎo! nǐ yě xǐhuan pá shān ma?|Hi! Do you like hiking too?
+L59|Making friends|2|You|me|是啊，我每个周末都去。|shì a, wǒ měi ge zhōumò dōu qù.|Yes, I go every weekend.
+L59|Making friends|3|Li Na|them|太好了！你在中国多久了？|tài hǎo le! nǐ zài Zhōngguó duō jiǔ le?|Great! How long have you been in China?
+L59|Making friends|4|You|me|三个月了。|sān ge yuè le.|Three months now.
+L59|Making friends|5|Li Na|them|你的中文很好！|nǐ de Zhōngwén hěn hǎo!|Your Chinese is very good!
+L59|Making friends|6|You|me|哪里哪里，我还在学。|nǎlǐ nǎlǐ, wǒ hái zài xué.|Oh, not really. I'm still learning.
+L59|Making friends|7|Li Na|them|我们加个微信吧！|wǒmen jiā ge Wēixìn ba!|Let's add each other on WeChat!
+L59|Making friends|8|You|me|好啊，我扫你。|hǎo a, wǒ sǎo nǐ.|Sure, I'll scan your code.
+L60|At the supermarket|1|Cashier|them|一共六十八块五。|yígòng liùshíbā kuài wǔ.|That's 68.50 altogether.
+L60|At the supermarket|2|You|me|可以用微信付钱吗？|kěyǐ yòng Wēixìn fù qián ma?|Can I pay with WeChat?
+L60|At the supermarket|3|Cashier|them|可以。要袋子吗？|kěyǐ. yào dàizi ma?|Yes. Do you need a bag?
+L60|At the supermarket|4|You|me|要一个。|yào yí ge.|One, please.
+L60|At the supermarket|5|Cashier|them|袋子三毛，一共六十八块八。|dàizi sān máo, yígòng liùshíbā kuài bā.|The bag is 30 fen, so 68.80 altogether.
+L60|At the supermarket|6|You|me|我扫你还是你扫我？|wǒ sǎo nǐ háishi nǐ sǎo wǒ?|Do I scan your code, or do you scan mine?
+L60|At the supermarket|7|Cashier|them|我扫你。请打开付款码。|wǒ sǎo nǐ. qǐng dǎkāi fùkuǎnmǎ.|I'll scan yours. Please open your payment code.
+L60|At the supermarket|8|You|me|好的，给你。|hǎo de, gěi nǐ.|OK, here you go.

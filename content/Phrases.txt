@@ -59,3 +59,42 @@ hanzi|pinyin|meaning|situation|note|lesson_id
 三点半|sān diǎn bàn|half past three|Time||L26
 今天几号？|jīntiān jǐ hào?|What's the date today?|Time||L26
 今天星期几？|jīntiān xīngqī jǐ?|What day is it today?|Time||L26
+我吃了。|wǒ chī le.|I've eaten.|Everyday talk||L42
+你吃饭了吗？|nǐ chī fàn le ma?|Have you eaten?|Everyday talk|A friendly greeting. It isn't always an invitation to eat.|L42
+我还没吃。|wǒ hái méi chī.|I haven't eaten yet.|Everyday talk||L42
+他来了。|tā lái le.|He's here.|Everyday talk||L42
+我买了一本书。|wǒ mǎi le yì běn shū.|I bought a book.|Everyday talk||L42
+下雨了。|xià yǔ le.|It's started raining.|Everyday talk||L42
+我昨天没去。|wǒ zuótiān méi qù.|I didn't go yesterday.|Everyday talk||L42
+我刚下课。|wǒ gāng xià kè.|My class just finished.|Everyday talk||L42
+你在做什么？|nǐ zài zuò shénme?|What are you doing?|Everyday talk||L43
+我在做饭。|wǒ zài zuò fàn.|I'm cooking.|Everyday talk||L43
+他在睡觉呢。|tā zài shuìjiào ne.|He's sleeping.|Everyday talk||L43
+我正在开车。|wǒ zhèngzài kāi chē.|I'm driving right now.|Everyday talk||L43
+妈妈在打电话。|māma zài dǎ diànhuà.|Mum is on the phone.|Everyday talk||L43
+外面在下雨。|wàimiàn zài xià yǔ.|It's raining outside.|Everyday talk||L43
+我在等你。|wǒ zài děng nǐ.|I'm waiting for you.|Everyday talk||L43
+你会说中文吗？|nǐ huì shuō Zhōngwén ma?|Can you speak Chinese?|Everyday talk||L44
+我会说一点儿。|wǒ huì shuō yìdiǎnr.|I can speak a little.|Everyday talk||L44
+我不会开车。|wǒ bú huì kāi chē.|I can't drive.|Everyday talk||L44
+这里可以抽烟吗？|zhèlǐ kěyǐ chōu yān ma?|Can I smoke here?|Everyday talk||L44
+我可以进来吗？|wǒ kěyǐ jìnlái ma?|May I come in?|Everyday talk||L44
+当然可以。|dāngrán kěyǐ.|Of course.|Everyday talk||L44
+你明天能来吗？|nǐ míngtiān néng lái ma?|Can you come tomorrow?|Everyday talk||L44
+你能帮忙吗？|nǐ néng bāng máng ma?|Can you help?|Everyday talk||L44
+一张票|yì zhāng piào|one ticket|Everyday talk||L45
+两件衣服|liǎng jiàn yīfu|two pieces of clothing|Everyday talk||L45
+三只猫|sān zhī māo|three cats|Everyday talk||L45
+一条鱼|yì tiáo yú|a fish|Everyday talk||L45
+一杯咖啡|yì bēi kāfēi|a cup of coffee|Everyday talk||L45
+两瓶水|liǎng píng shuǐ|two bottles of water|Everyday talk||L45
+一双鞋|yì shuāng xié|a pair of shoes|Everyday talk||L45
+几位？|jǐ wèi?|How many of you? (in a restaurant)|Everyday talk|Waiters ask this as you walk in.|L45
+你去不去？|nǐ qù bu qù?|Are you going or not?|Everyday talk||L46
+好不好？|hǎo bu hǎo?|Is that OK?|Everyday talk||L46
+你喝茶还是咖啡？|nǐ hē chá háishi kāfēi?|Do you drink tea or coffee?|Everyday talk||L46
+我们走吧。|wǒmen zǒu ba.|Let's go.|Everyday talk||L46
+你是老师吧？|nǐ shì lǎoshī ba?|You're a teacher, right?|Everyday talk||L46
+对不对？|duì bu duì?|Right?|Everyday talk||L46
+你为什么学中文？|nǐ wèishénme xué Zhōngwén?|Why are you learning Chinese?|Everyday talk||L46
+今天或者明天都可以。|jīntiān huòzhě míngtiān dōu kěyǐ.|Today or tomorrow, either is fine.|Everyday talk||L46

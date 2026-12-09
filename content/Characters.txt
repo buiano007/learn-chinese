@@ -101,3 +101,35 @@ char|pinyin|meaning|radical|strokes|kind|memory_tip|example_word|example_pinyin|
 卖|mài|to sell|十|8|compound|买 (buy) with 十 on top: you sell what others buy. Fourth tone.|卖家|màijiā|seller|L30
 开|kāi|to open|一|4|picture|Two hands lifting the bar of a gate.|开门|kāi mén|open the door|L30
 关|guān|to close|八|6|compound|The bar put back across the gate.|关门|guān mén|close the door|L30
+饭|fàn|cooked rice; meal|饣|7|compound|The food radical 饣 with 反 for the sound: a meal.|吃饭|chī fàn|to eat a meal|L47
+菜|cài|vegetable; dish|艹|11|compound|Grass 艹 over a hand picking plants 采: greens you pick and cook.|点菜|diǎn cài|to order dishes|L47
+肉|ròu|meat|肉|6|picture|A slice of meat showing the lines of the grain.|牛肉|niúròu|beef|L47
+鸡|jī|chicken|鸟|7|compound|A bird 鸟 with 又 beside it.|鸡肉|jīròu|chicken (meat)|L47
+蛋|dàn|egg|虫|11|compound|疋 on top of 虫: the egg a small creature hatches from.|鸡蛋|jīdàn|egg|L47
+面|miàn|noodles; face|面|9|picture|A face seen from the front inside its outline.|面条|miàntiáo|noodles|L47
+果|guǒ|fruit|木|8|picture|Fruit 田 hanging at the top of a tree 木.|水果|shuǐguǒ|fruit|L47
+酒|jiǔ|alcohol|氵|10|compound|Liquid 氵 next to a jar 酉: a drink kept in a jar.|啤酒|píjiǔ|beer|L47
+年|nián|year|丿|6|picture|A person carrying the harvest: one harvest, one year.|新年|xīnnián|New Year|L48
+时|shí|time; hour|日|7|compound|The sun 日 with 寸 (a little bit): the sun moving bit by bit tells the time.|时间|shíjiān|time|L48
+早|zǎo|early; morning|日|6|compound|The sun 日 coming up over a plant 十.|早上|zǎoshang|morning|L48
+晚|wǎn|late; evening|日|11|compound|The sun 日 with 免 for the sound: late in the day.|晚上|wǎnshang|evening|L48
+春|chūn|spring|日|9|compound|The sun 日 under plants pushing up: spring.|春节|Chūnjié|Spring Festival|L48
+夏|xià|summer|夂|10|picture|Once a drawing of a whole person, head to feet, out in the summer heat.|夏天|xiàtiān|summer|L48
+秋|qiū|autumn|禾|9|compound|Grain 禾 next to fire 火: crops drying in the autumn sun.|秋天|qiūtiān|autumn|L48
+冬|dōng|winter|夂|5|compound|Two drops of ice at the bottom: the frozen end of the year.|冬天|dōngtiān|winter|L48
+东|dōng|east|一|5|picture|The sun rising behind a tree: the east.|东边|dōngbian|the east side|L49
+西|xī|west|西|6|picture|A bird settling on its nest as the sun sets in the west.|西边|xībian|the west side|L49
+南|nán|south|十|9|symbol|Remember it from 南京 Nánjīng, the southern capital.|南方|nánfāng|the south|L49
+北|běi|north|匕|5|picture|Two people sitting back to back, turning away from the cold north.|北京|Běijīng|Beijing|L49
+路|lù|road|足|13|compound|The foot radical 足 with 各 (each): the way each foot goes.|马路|mǎlù|road; street|L49
+店|diàn|shop|广|8|compound|A roof 广 over a stall 占: a shop.|商店|shāngdiàn|shop|L49
+站|zhàn|to stand; station|立|10|compound|Stand 立 with 占 for the sound: where you stand and wait.|车站|chēzhàn|station; bus stop|L49
+城|chéng|city; city wall|土|9|compound|Earth 土 piled up to make 成 a wall around a city.|长城|Chángchéng|the Great Wall|L49
+红|hóng|red|纟|6|compound|Silk 纟 with 工 for the sound: red-dyed silk.|红色|hóngsè|red|L50
+黑|hēi|black|黑|12|picture|A chimney over a fire 灬, black with soot.|黑色|hēisè|black|L50
+绿|lǜ|green|纟|11|compound|Silk 纟 dyed green, with 录 for the sound.|绿色|lǜsè|green|L50
+蓝|lán|blue|艹|13|compound|Grass 艹 over 监: the indigo plant used to dye cloth blue.|蓝色|lánsè|blue|L50
+色|sè|colour|色|6|symbol|In 红色, 黑色 and every other colour word, 色 means colour.|颜色|yánsè|colour|L50
+快|kuài|fast; happy|忄|7|compound|Heart 忄 with 夬: a quick, light heart.|快乐|kuàilè|happy|L50
+乐|lè|happy|丿|5|symbol|Once a drawing of a musical instrument: music makes you happy.|生日快乐|shēngrì kuàilè|happy birthday|L50
+怕|pà|to fear|忄|8|compound|Heart 忄 turning white 白 with fear.|害怕|hàipà|to be afraid|L50

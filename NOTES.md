@@ -17,13 +17,14 @@ Open `index.html` through any static server, e.g. `python3 -m http.server`.
 | `data/course.json` | Bundled copy of the lessons, built from `content/*.txt` |
 | `content/*.txt` | Source of the lessons, one pipe-separated file per sheet tab |
 | `scripts/build_course.py` | Rebuilds `data/course.json` from `content/` |
+| `scripts/pull_sheet.py` | Pulls the live sheet into `data/course.json` and `content/*.txt` (run after editing the sheet) |
 | `backend/Code.gs` | Google Apps Script: serves the sheet as JSON, saves progress to the Progress tab |
 | `sw.js` | Offline cache. Bump `CACHE` after changing files |
 
 ## Data
 Google Sheet "chinese db": https://docs.google.com/spreadsheets/d/1pdFvSHBSFHWkCjANgxx-QCF1h6aqtUNcNUAIF9KxVEU
 Tabs: Lessons, Tones, Pinyin, Characters, Vocabulary, Phrases, Grammar, Dialogues, Progress.
-Every content row has a `lesson_id` (L01…L22) that ties it to a lesson. A lesson's `kind`
+Every content row has a `lesson_id` (L01…L60) that ties it to a lesson. A lesson's `kind`
 (tones, initials, finals, tone_drill, characters, phrases, vocab, dialogue) decides which steps the player builds.
 
 The app starts from `data/course.json`, then, if `API_URL` is set, fetches the sheet in the

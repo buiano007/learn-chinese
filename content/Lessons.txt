@@ -40,3 +40,22 @@ L38|9|Out and About|38|At the doctor|Explain what is wrong|dialogue
 L39|9|Out and About|39|Asking the way|Find your way to a place|dialogue
 L40|9|Out and About|40|Making plans|Invite a friend and agree a time|dialogue
 L41|9|Out and About|41|On the phone|Make a short phone call|dialogue
+L42|10|Grammar in Action|42|Done with 了|Say what you did and what has changed|phrases
+L43|10|Grammar in Action|43|Happening now|Say what you are doing right now|phrases
+L44|10|Grammar in Action|44|Can and may|会, 能 and 可以: skills, ability and permission|phrases
+L45|10|Grammar in Action|45|Measure words|Count tickets, cups, shoes and more|phrases
+L46|10|Grammar in Action|46|Asking questions|Choices, suggestions and asking why|phrases
+L47|11|Characters You'll See|47|Food|Characters on every menu|characters
+L48|11|Characters You'll See|48|Time and seasons|Year, morning, evening and the four seasons|characters
+L49|11|Characters You'll See|49|Directions and the city|North, south, east, west, roads and shops|characters
+L50|11|Characters You'll See|50|Colours and feelings|Red, black, green, blue, happy and afraid|characters
+L51|12|Everyday Words 3|51|Clothes and colours|Talk about what you wear|vocab
+L52|12|Everyday Words 3|52|Home|Rooms and things in your home|vocab
+L53|12|Everyday Words 3|53|Hobbies|Say what you like doing|vocab
+L54|12|Everyday Words 3|54|Feelings|Say how you feel|vocab
+L55|12|Everyday Words 3|55|Phones and the internet|WeChat, Wi-Fi and photos|vocab
+L56|13|Life in China|56|Bubble tea|Order a drink just how you like it|dialogue
+L57|13|Life in China|57|Train tickets|Buy a ticket for the fast train|dialogue
+L58|13|Life in China|58|Buying clothes|Ask for a size and try things on|dialogue
+L59|13|Life in China|59|Making friends|Chat with someone new and swap WeChat|dialogue
+L60|13|Life in China|60|At the supermarket|Pay with your phone|dialogue
