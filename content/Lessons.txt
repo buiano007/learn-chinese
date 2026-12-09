@@ -82,3 +82,22 @@ L80|18|HSK 3 · Real Conversations|80|Moving house|Help a friend move, using 把
 L81|18|HSK 3 · Real Conversations|81|The lost phone|Say what happened, using 被|dialogue
 L82|18|HSK 3 · Real Conversations|82|At the bank|Change money|dialogue
 L83|18|HSK 3 · Real Conversations|83|A birthday party|Give a present and good wishes|dialogue
+L84|19|HSK 4 · Getting Around|84|Travel and transport|Flights, visas, traffic jams and distances|vocab
+L85|19|HSK 4 · Getting Around|85|Sightseeing|Scenery, famous places and finding your way|vocab
+L86|19|HSK 4 · Getting Around|86|Shopping and money|Discounts, prices, cards and pay|vocab
+L87|19|HSK 4 · Getting Around|87|Food and flavours|Spicy, sour, salty and dumplings|vocab
+L88|20|HSK 4 · Home and Health|88|Home and chores|Keys, towels, tidying and cleaning|vocab
+L89|20|HSK 4 · Home and Health|89|Clothes and looks|What people wear and look like|vocab
+L90|20|HSK 4 · Home and Health|90|Health|Doctors, coughs and feeling unwell|vocab
+L91|20|HSK 4 · Home and Health|91|Weather and nature|Climate, temperature, plants and animals|vocab
+L92|21|HSK 4 · Work and Study|92|Jobs|Careers, business trips and days off|vocab
+L93|21|HSK 4 · Work and Study|93|At the office|Printing, forms, contacting and planning|vocab
+L94|21|HSK 4 · Work and Study|94|Studying|Degrees, majors and translating|vocab
+L95|21|HSK 4 · Work and Study|95|Tests and reading|Answers, winning, losing and articles|vocab
+L96|22|HSK 4 · People and Feelings|96|Fun and free time|Shows, sports, chatting and dates|vocab
+L97|22|HSK 4 · People and Feelings|97|Family and friends|Relatives, invitations and treating friends|vocab
+L98|22|HSK 4 · People and Feelings|98|Personality|Describe what people are like|vocab
+L99|22|HSK 4 · People and Feelings|99|Feelings|Excited, moved, disappointed and lonely|vocab
+L100|23|HSK 4 · Real Conversations|100|The delayed flight|Find out what's happening and change plans|dialogue
+L101|23|HSK 4 · Real Conversations|101|A job interview|Introduce yourself and answer questions|dialogue
+L102|23|HSK 4 · Real Conversations|102|Changing shoes|Swap something that doesn't fit|dialogue

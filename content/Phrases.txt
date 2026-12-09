@@ -143,3 +143,51 @@ hanzi|pinyin|meaning|situation|note|lesson_id
 祝你一路顺风！|zhù nǐ yí lù shùn fēng!|Have a good trip!|HSK 3||L79
 你家有几口人？|nǐ jiā yǒu jǐ kǒu rén?|How many people are in your family?|HSK 3||L79
 这种水果叫什么？|zhè zhǒng shuǐguǒ jiào shénme?|What is this kind of fruit called?|HSK 3||L79
+路上堵车了。|lù shang dǔ chē le.|There's a traffic jam on the way.|HSK 4||L84
+飞机几点起飞？|fēijī jǐ diǎn qǐfēi?|What time does the plane take off?|HSK 4||L84
+我要去大使馆办签证。|wǒ yào qù dàshǐguǎn bàn qiānzhèng.|I need to go to the embassy for a visa.|HSK 4||L84
+银行就在对面。|yínháng jiù zài duìmiàn.|The bank is just opposite.|HSK 4||L85
+这里的风景太美了！|zhèlǐ de fēngjǐng tài měi le!|The scenery here is beautiful!|HSK 4||L85
+请告诉我你的地址。|qǐng gàosu wǒ nǐ de dìzhǐ.|Please tell me your address.|HSK 4||L85
+可以刷信用卡吗？|kěyǐ shuā xìnyòngkǎ ma?|Can I pay by credit card?|HSK 4||L86
+周末我喜欢去逛街。|zhōumò wǒ xǐhuan qù guàng jiē.|At weekends I like to go shopping.|HSK 4||L86
+这个价格太贵了。|zhège jiàgé tài guì le.|This price is too high.|HSK 4||L86
+你尝尝这个汤。|nǐ chángchang zhège tāng.|Try this soup.|HSK 4||L87
+我不能吃太辣的。|wǒ bù néng chī tài là de.|I can't eat anything too spicy.|HSK 4||L87
+饺子真香！|jiǎozi zhēn xiāng!|The dumplings smell great!|HSK 4||L87
+我的钥匙不见了。|wǒ de yàoshi bú jiàn le.|My keys are missing.|HSK 4||L88
+房间太乱了，快收拾一下。|fángjiān tài luàn le, kuài shōushi yíxià.|The room is a mess. Tidy it up.|HSK 4||L88
+垃圾桶在门后面。|lājītǒng zài mén hòumiàn.|The bin is behind the door.|HSK 4||L88
+进门要脱鞋。|jìn mén yào tuō xié.|Take your shoes off when you come in.|HSK 4||L89
+他个子很高。|tā gèzi hěn gāo.|He's tall.|HSK 4||L89
+你今天打扮得真漂亮！|nǐ jīntiān dǎban de zhēn piàoliang!|You look really nice today!|HSK 4||L89
+我肚子疼。|wǒ dùzi téng.|I have a stomach ache.|HSK 4||L90
+他一直咳嗽。|tā yìzhí késou.|He keeps coughing.|HSK 4||L90
+吃完饭我们去散步吧。|chī wán fàn wǒmen qù sàn bù ba.|Let's go for a walk after dinner.|HSK 4||L90
+北京的气候比较干燥。|Běijīng de qìhòu bǐjiào gānzào.|Beijing's climate is quite dry.|HSK 4||L91
+今天空气不太好。|jīntiān kōngqì bú tài hǎo.|The air isn't very good today.|HSK 4||L91
+外面多少度？|wàimiàn duōshao dù?|What's the temperature outside?|HSK 4||L91
+师傅，去火车站。|shīfu, qù huǒchēzhàn.|Driver, to the train station please.|HSK 4||L92
+下个星期我要出差。|xià ge xīngqī wǒ yào chū chāi.|I'm going on a business trip next week.|HSK 4||L92
+我想请一天假。|wǒ xiǎng qǐng yì tiān jià.|I'd like a day off.|HSK 4||L92
+请帮我打印一下。|qǐng bāng wǒ dǎyìn yíxià.|Please print this for me.|HSK 4||L93
+有事请联系我。|yǒu shì qǐng liánxì wǒ.|Contact me if anything comes up.|HSK 4||L93
+我们再商量一下。|wǒmen zài shāngliang yíxià.|Let's talk it over again.|HSK 4||L93
+你是什么专业的？|nǐ shì shénme zhuānyè de?|What's your major?|HSK 4||L94
+我想去中国留学。|wǒ xiǎng qù Zhōngguó liú xué.|I want to study in China.|HSK 4||L94
+这个字我要查词典。|zhège zì wǒ yào chá cídiǎn.|I need to look this character up in the dictionary.|HSK 4||L94
+这次考试我合格了。|zhè cì kǎoshì wǒ hégé le.|I passed the exam this time.|HSK 4||L95
+请翻到第十页。|qǐng fān dào dì shí yè.|Please turn to page 10.|HSK 4||L95
+我每天写日记。|wǒ měitiān xiě rìjì.|I write in my diary every day.|HSK 4||L95
+昨天的演出非常精彩。|zuótiān de yǎnchū fēicháng jīngcǎi.|Yesterday's show was brilliant.|HSK 4||L96
+我们一起聊聊天吧。|wǒmen yìqǐ liáoliao tiān ba.|Let's have a chat.|HSK 4||L96
+你在开玩笑吧？|nǐ zài kāi wánxiào ba?|You're joking, right?|HSK 4||L96
+今天我请客！|jīntiān wǒ qǐng kè!|It's my treat today!|HSK 4||L97
+祝贺你毕业了！|zhùhè nǐ bì yè le!|Congratulations on graduating!|HSK 4||L97
+我陪你去医院。|wǒ péi nǐ qù yīyuàn.|I'll go to the hospital with you.|HSK 4||L97
+他的脾气很好。|tā de píqi hěn hǎo.|He's very good-tempered.|HSK 4||L98
+别太粗心了。|bié tài cūxīn le.|Don't be so careless.|HSK 4||L98
+她又幽默又活泼。|tā yòu yōumò yòu huópō.|She's funny and lively.|HSK 4||L98
+今天我心情很好。|jīntiān wǒ xīnqíng hěn hǎo.|I'm in a good mood today.|HSK 4||L99
+祝你生活愉快！|zhù nǐ shēnghuó yúkuài!|Wishing you a happy life!|HSK 4||L99
+我真羡慕你。|wǒ zhēn xiànmù nǐ.|I really envy you.|HSK 4||L99

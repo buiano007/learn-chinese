@@ -143,3 +143,27 @@ L83|A birthday party|5|Xiao Mei|them|谢谢！你太客气了。|xièxie! nǐ t�
 L83|A birthday party|6|You|me|祝你越来越漂亮！|zhù nǐ yuè lái yuè piàoliang!|Wishing you more beauty every year!
 L83|A birthday party|7|Xiao Mei|them|哈哈，谢谢！快来吃蛋糕吧。|hāhā, xièxie! kuài lái chī dàngāo ba.|Ha ha, thanks! Come and have some cake.
 L83|A birthday party|8|You|me|这个蛋糕又好看又好吃！|zhège dàngāo yòu hǎokàn yòu hǎochī!|This cake looks great and tastes great!
+L100|The delayed flight|1|Staff|them|各位乘客，您的航班推迟了。|gèwèi chéngkè, nín de hángbān tuīchí le.|Attention passengers, your flight has been delayed.
+L100|The delayed flight|2|You|me|请问，推迟到几点？|qǐngwèn, tuīchí dào jǐ diǎn?|Excuse me, until what time?
+L100|The delayed flight|3|Staff|them|大概晚上九点起飞。|dàgài wǎnshang jiǔ diǎn qǐfēi.|It should take off at about 9 p.m.
+L100|The delayed flight|4|You|me|为什么推迟了？|wèishénme tuīchí le?|Why is it delayed?
+L100|The delayed flight|5|Staff|them|因为天气不好。真抱歉。|yīnwèi tiānqì bù hǎo. zhēn bàoqiàn.|Because of bad weather. We're very sorry.
+L100|The delayed flight|6|You|me|那我来不及参加明天早上的会议了。|nà wǒ láibují cānjiā míngtiān zǎoshang de huìyì le.|Then I won't make tomorrow morning's meeting.
+L100|The delayed flight|7|Staff|them|您可以先去休息室休息，饮料是免费的。|nín kěyǐ xiān qù xiūxishì xiūxi, yǐnliào shì miǎnfèi de.|You can wait in the lounge. Drinks are free.
+L100|The delayed flight|8|You|me|好吧，谢谢。我先给公司打个电话。|hǎo ba, xièxie. wǒ xiān gěi gōngsī dǎ ge diànhuà.|OK, thanks. I'll call my company first.
+L101|A job interview|1|Manager|them|请简单介绍一下你自己。|qǐng jiǎndān jièshào yíxià nǐ zìjǐ.|Please briefly introduce yourself.
+L101|A job interview|2|You|me|我叫大卫，去年大学毕业，专业是经济。|wǒ jiào Dàwèi, qùnián dàxué bì yè, zhuānyè shì jīngjì.|I'm David. I graduated last year, and my major was economics.
+L101|A job interview|3|Manager|them|你为什么申请这个工作？|nǐ wèishénme shēnqǐng zhège gōngzuò?|Why did you apply for this job?
+L101|A job interview|4|You|me|我对你们公司很有兴趣，而且我会说中文和英语。|wǒ duì nǐmen gōngsī hěn yǒu xìngqù, érqiě wǒ huì shuō Zhōngwén hé Yīngyǔ.|I'm very interested in your company, and I speak Chinese and English.
+L101|A job interview|5|Manager|them|你能接受加班吗？|nǐ néng jiēshòu jiā bān ma?|Are you OK with working overtime?
+L101|A job interview|6|You|me|如果工作需要，我可以加班。|rúguǒ gōngzuò xūyào, wǒ kěyǐ jiā bān.|If the work needs it, I can work overtime.
+L101|A job interview|7|Manager|them|好的，下个星期我们会通知你。|hǎo de, xià ge xīngqī wǒmen huì tōngzhī nǐ.|OK. We'll let you know next week.
+L101|A job interview|8|You|me|谢谢您给我这个机会！|xièxie nín gěi wǒ zhège jīhuì!|Thank you for this opportunity!
+L102|Changing shoes|1|Assistant|them|您好，有什么可以帮您？|nín hǎo, yǒu shénme kěyǐ bāng nín?|Hello, how can I help?
+L102|Changing shoes|2|You|me|我昨天在这儿买了这双鞋，可是太小了。|wǒ zuótiān zài zhèr mǎi le zhè shuāng xié, kěshì tài xiǎo le.|I bought these shoes here yesterday, but they're too small.
+L102|Changing shoes|3|Assistant|them|您想换一双大一点儿的吗？|nín xiǎng huàn yì shuāng dà yìdiǎnr de ma?|Would you like to swap them for a bigger pair?
+L102|Changing shoes|4|You|me|好啊。有四十二号的吗？|hǎo a. yǒu sìshí'èr hào de ma?|Sure. Do you have a size 42?
+L102|Changing shoes|5|Assistant|them|有，您试试。|yǒu, nín shìshi.|Yes, try these.
+L102|Changing shoes|6|You|me|这双正合适。|zhè shuāng zhèng héshì.|This pair fits perfectly.
+L102|Changing shoes|7|Assistant|them|请把小票给我。|qǐng bǎ xiǎopiào gěi wǒ.|Please give me the receipt.
+L102|Changing shoes|8|You|me|给您。你们的服务真好！|gěi nín. nǐmen de fúwù zhēn hǎo!|Here you go. Your service is great!

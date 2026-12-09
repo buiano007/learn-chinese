@@ -676,3 +676,247 @@ hanzi|pinyin|meaning|part_of_speech|lesson_id
 祝|zhù|to wish|verb|L79
 经过|jīngguò|to pass by; to go through|verb|L79
 像|xiàng|to look like; to be like|verb|L79
+乘坐|chéngzuò|to ride; to travel by|verb|L84
+出发|chūfā|to set off|verb|L84
+导游|dǎoyóu|tour guide|noun|L84
+堵车|dǔ chē|to be in a traffic jam|verb|L84
+航班|hángbān|flight|noun|L84
+起飞|qǐfēi|to take off|verb|L84
+签证|qiānzhèng|visa|noun|L84
+大使馆|dàshǐguǎn|embassy|noun|L84
+加油站|jiāyóuzhàn|petrol station|noun|L84
+距离|jùlí|distance|noun|L84
+公里|gōnglǐ|kilometre|measure word|L84
+趟|tàng|(for trips)|measure word|L84
+入口|rùkǒu|entrance|noun|L84
+座位|zuòwèi|seat|noun|L84
+交通|jiāotōng|traffic; transport|noun|L84
+参观|cānguān|to visit (a place)|verb|L85
+风景|fēngjǐng|scenery|noun|L85
+长城|Chángchéng|the Great Wall|noun|L85
+长江|Cháng Jiāng|the Yangtze River|noun|L85
+森林|sēnlín|forest|noun|L85
+海洋|hǎiyáng|ocean|noun|L85
+桥|qiáo|bridge|noun|L85
+首都|shǒudū|capital city|noun|L85
+农村|nóngcūn|countryside|noun|L85
+当地|dāngdì|local|noun|L85
+到处|dàochù|everywhere|adverb|L85
+周围|zhōuwéi|around; surroundings|noun|L85
+对面|duìmiàn|opposite|noun|L85
+方向|fāngxiàng|direction|noun|L85
+地址|dìzhǐ|address|noun|L85
+购物|gòuwù|to go shopping|verb|L86
+逛|guàng|to stroll; to browse (shops)|verb|L86
+打折|dǎ zhé|to give a discount|verb|L86
+价格|jiàgé|price|noun|L86
+免费|miǎnfèi|free (of charge)|adjective|L86
+信用卡|xìnyòngkǎ|credit card|noun|L86
+人民币|Rénmínbì|renminbi (Chinese money)|noun|L86
+售货员|shòuhuòyuán|shop assistant|noun|L86
+顾客|gùkè|customer|noun|L86
+质量|zhìliàng|quality|noun|L86
+塑料袋|sùliàodài|plastic bag|noun|L86
+赚|zhuàn|to earn (money)|verb|L86
+收入|shōurù|income|noun|L86
+工资|gōngzī|salary; wages|noun|L86
+奖金|jiǎngjīn|bonus|noun|L86
+饺子|jiǎozi|dumplings|noun|L87
+汤|tāng|soup|noun|L87
+西红柿|xīhóngshì|tomato|noun|L87
+巧克力|qiǎokèlì|chocolate|noun|L87
+饼干|bǐnggān|biscuit|noun|L87
+饮料|yǐnliào|drink|noun|L87
+盐|yán|salt|noun|L87
+辣|là|spicy|adjective|L87
+酸|suān|sour|adjective|L87
+咸|xián|salty|adjective|L87
+香|xiāng|fragrant; smells good|adjective|L87
+苦|kǔ|bitter; hard (life)|adjective|L87
+尝|cháng|to taste|verb|L87
+味道|wèidao|taste; flavour|noun|L87
+食品|shípǐn|food (products)|noun|L87
+家具|jiājù|furniture|noun|L88
+洗衣机|xǐyījī|washing machine|noun|L88
+毛巾|máojīn|towel|noun|L88
+牙膏|yágāo|toothpaste|noun|L88
+钥匙|yàoshi|key|noun|L88
+镜子|jìngzi|mirror|noun|L88
+垃圾桶|lājītǒng|rubbish bin|noun|L88
+瓶子|píngzi|bottle|noun|L88
+盒子|hézi|box|noun|L88
+墙|qiáng|wall|noun|L88
+收拾|shōushi|to tidy up|verb|L88
+整理|zhěnglǐ|to sort out; to organise|verb|L88
+擦|cā|to wipe|verb|L88
+脏|zāng|dirty|adjective|L88
+乱|luàn|messy|adjective|L88
+袜子|wàzi|socks|noun|L89
+戴|dài|to wear (a hat, glasses, a watch)|verb|L89
+脱|tuō|to take off|verb|L89
+打扮|dǎban|to dress up|verb|L89
+理发|lǐ fà|to get a haircut|verb|L89
+帅|shuài|handsome|adjective|L89
+美丽|měilì|beautiful|adjective|L89
+个子|gèzi|height; build|noun|L89
+皮肤|pífū|skin|noun|L89
+样子|yàngzi|appearance; look|noun|L89
+厚|hòu|thick|adjective|L89
+软|ruǎn|soft|adjective|L89
+硬|yìng|hard|adjective|L89
+宽|kuān|wide|adjective|L89
+窄|zhǎi|narrow|adjective|L89
+好像|hǎoxiàng|to seem; to look like|verb|L89
+大夫|dàifu|doctor|noun|L90
+护士|hùshi|nurse|noun|L90
+打针|dǎ zhēn|to have an injection|verb|L90
+咳嗽|késou|to cough|verb|L90
+肚子|dùzi|belly; stomach|noun|L90
+嘴|zuǐ|mouth|noun|L90
+血|xuè|blood|noun|L90
+汗|hàn|sweat|noun|L90
+难受|nánshòu|to feel unwell; uncomfortable|adjective|L90
+减肥|jiǎn féi|to lose weight|verb|L90
+散步|sàn bù|to go for a walk|verb|L90
+躺|tǎng|to lie down|verb|L90
+醒|xǐng|to wake up|verb|L90
+死|sǐ|to die|verb|L90
+生命|shēngmìng|life|noun|L90
+气候|qìhòu|climate|noun|L91
+温度|wēndù|temperature|noun|L91
+凉快|liángkuai|pleasantly cool|adjective|L91
+暖和|nuǎnhuo|warm|adjective|L91
+干燥|gānzào|dry|adjective|L91
+湿润|shīrùn|humid; moist|adjective|L91
+阳光|yángguāng|sunshine|noun|L91
+空气|kōngqì|air|noun|L91
+污染|wūrǎn|pollution; to pollute|noun|L91
+叶子|yèzi|leaf|noun|L91
+植物|zhíwù|plant|noun|L91
+猴子|hóuzi|monkey|noun|L91
+狮子|shīzi|lion|noun|L91
+猪|zhū|pig|noun|L91
+棵|kē|(for trees)|measure word|L91
+朵|duǒ|(for flowers and clouds)|measure word|L91
+职业|zhíyè|occupation|noun|L92
+招聘|zhāopìn|to recruit; to hire|verb|L92
+申请|shēnqǐng|to apply|verb|L92
+律师|lǜshī|lawyer|noun|L92
+警察|jǐngchá|police officer|noun|L92
+记者|jìzhě|journalist|noun|L92
+师傅|shīfu|master; (polite for a driver or worker)|noun|L92
+演员|yǎnyuán|actor|noun|L92
+教授|jiàoshòu|professor|noun|L92
+加班|jiā bān|to work overtime|verb|L92
+出差|chū chāi|to go on a business trip|verb|L92
+请假|qǐng jià|to ask for time off|verb|L92
+负责|fùzé|to be in charge of|verb|L92
+任务|rènwu|task|noun|L92
+不得不|bùdébù|to have no choice but|adverb|L92
+打印|dǎyìn|to print|verb|L93
+复印|fùyìn|to photocopy|verb|L93
+传真|chuánzhēn|fax|noun|L93
+表格|biǎogé|form; table|noun|L93
+材料|cáiliào|materials; documents|noun|L93
+通知|tōngzhī|to notify; notice|verb|L93
+联系|liánxì|to contact|verb|L93
+网站|wǎngzhàn|website|noun|L93
+讨论|tǎolùn|to discuss|verb|L93
+商量|shāngliang|to talk over|verb|L93
+提前|tíqián|to do earlier; in advance|verb|L93
+推迟|tuīchí|to postpone|verb|L93
+准时|zhǔnshí|on time|adjective|L93
+按时|ànshí|on schedule|adverb|L93
+计划|jìhuà|plan|noun|L93
+安排|ānpái|to arrange; arrangement|verb|L93
+毕业|bì yè|to graduate|verb|L94
+博士|bóshì|doctorate; PhD|noun|L94
+硕士|shuòshì|master's degree|noun|L94
+研究生|yánjiūshēng|postgraduate student|noun|L94
+留学|liú xué|to study abroad|verb|L94
+专业|zhuānyè|major; subject|noun|L94
+教育|jiàoyù|education|noun|L94
+知识|zhīshi|knowledge|noun|L94
+语法|yǔfǎ|grammar|noun|L94
+语言|yǔyán|language|noun|L94
+预习|yùxí|to prepare (a lesson)|verb|L94
+阅读|yuèdú|to read; reading|verb|L94
+翻译|fānyì|to translate; translator|verb|L94
+词典|cídiǎn|dictionary|noun|L94
+笔记本|bǐjìběn|notebook; laptop|noun|L94
+答案|dá'àn|answer|noun|L95
+填空|tián kòng|to fill in the blanks|verb|L95
+合格|hégé|up to standard; to pass|adjective|L95
+标准|biāozhǔn|standard|noun|L95
+成功|chénggōng|success; to succeed|verb|L95
+失败|shībài|to fail; failure|verb|L95
+输|shū|to lose (a game)|verb|L95
+赢|yíng|to win|verb|L95
+竞争|jìngzhēng|to compete; competition|verb|L95
+页|yè|page|measure word|L95
+篇|piān|(for articles and essays)|measure word|L95
+文章|wénzhāng|article; essay|noun|L95
+小说|xiǎoshuō|novel|noun|L95
+杂志|zázhì|magazine|noun|L95
+日记|rìjì|diary|noun|L95
+不管|bùguǎn|no matter|conjunction|L95
+京剧|jīngjù|Peking opera|noun|L96
+演出|yǎnchū|performance; to perform|noun|L96
+观众|guānzhòng|audience|noun|L96
+精彩|jīngcǎi|brilliant; exciting|adjective|L96
+鼓掌|gǔ zhǎng|to applaud|verb|L96
+乒乓球|pīngpāngqiú|table tennis|noun|L96
+羽毛球|yǔmáoqiú|badminton|noun|L96
+网球|wǎngqiú|tennis|noun|L96
+弹|tán|to play (piano, guitar)|verb|L96
+聊天|liáo tiān|to chat|verb|L96
+开玩笑|kāi wánxiào|to joke|verb|L96
+笑话|xiàohua|joke|noun|L96
+约会|yuēhuì|date; appointment|noun|L96
+浪漫|làngmàn|romantic|adjective|L96
+爱情|àiqíng|love (romantic)|noun|L96
+父亲|fùqīn|father|noun|L97
+母亲|mǔqīn|mother|noun|L97
+亲戚|qīnqi|relative|noun|L97
+孙子|sūnzi|grandson|noun|L97
+儿童|értóng|children|noun|L97
+俩|liǎ|two (people)|number|L97
+咱们|zánmen|we (including you)|pronoun|L97
+友谊|yǒuyì|friendship|noun|L97
+友好|yǒuhǎo|friendly|adjective|L97
+互相|hùxiāng|each other|adverb|L97
+陪|péi|to keep someone company|verb|L97
+邀请|yāoqǐng|to invite|verb|L97
+请客|qǐng kè|to treat (pay for others)|verb|L97
+祝贺|zhùhè|to congratulate|verb|L97
+握手|wò shǒu|to shake hands|verb|L97
+性格|xìnggé|personality|noun|L98
+脾气|píqi|temper|noun|L98
+活泼|huópō|lively|adjective|L98
+幽默|yōumò|humorous|adjective|L98
+耐心|nàixīn|patient; patience|adjective|L98
+诚实|chéngshí|honest|adjective|L98
+勇敢|yǒnggǎn|brave|adjective|L98
+骄傲|jiāo'ào|proud; arrogant|adjective|L98
+懒|lǎn|lazy|adjective|L98
+笨|bèn|stupid; clumsy|adjective|L98
+粗心|cūxīn|careless|adjective|L98
+马虎|mǎhu|sloppy|adjective|L98
+害羞|hàixiū|shy|adjective|L98
+礼貌|lǐmào|polite; manners|adjective|L98
+优秀|yōuxiù|excellent|adjective|L98
+心情|xīnqíng|mood|noun|L99
+激动|jīdòng|excited; moved|adjective|L99
+兴奋|xīngfèn|excited|adjective|L99
+感动|gǎndòng|moved; touched|adjective|L99
+幸福|xìngfú|happy (life); happiness|adjective|L99
+愉快|yúkuài|pleasant; cheerful|adjective|L99
+伤心|shāngxīn|sad; heartbroken|adjective|L99
+失望|shīwàng|disappointed|adjective|L99
+烦恼|fánnǎo|worried; troubles|adjective|L99
+吃惊|chī jīng|surprised|adjective|L99
+后悔|hòuhuǐ|to regret|verb|L99
+孤单|gūdān|lonely|adjective|L99
+可怜|kělián|poor; pitiful|adjective|L99
+羡慕|xiànmù|to envy|verb|L99
+讨厌|tǎoyàn|to hate; annoying|verb|L99

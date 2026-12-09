@@ -93,3 +93,35 @@ adjective + 地 + verb|How you do it|Put 地 after a word to describe how an act
 不但 … 而且 …|Not only … but also|不但 gives the first point, 而且 adds a bigger one.|她不但聪明，而且很努力。|tā búdàn cōngming, érqiě hěn nǔlì.|She's not only clever but also hard-working.|L78
 祝 + person + wish|Good wishes|Start with 祝, then the person and your wish.|祝你生日快乐！|zhù nǐ shēngrì kuàilè!|Happy birthday!|L79
 像|Looking like|像 means to look like or to be like.|他长得像他爸爸。|tā zhǎng de xiàng tā bàba.|He looks like his dad.|L79
+一 … 就 …|As soon as|Put 一 before the first action and 就 before what happens right after.|我一到北京就给你打电话。|wǒ yí dào Běijīng jiù gěi nǐ dǎ diànhuà.|I'll call you as soon as I get to Beijing.|L84
+来得及 / 来不及|Enough time, or too late|来得及 means there's still time. 来不及 means it's too late.|快走吧，还来得及。|kuài zǒu ba, hái láidejí.|Let's go quickly, we can still make it.|L84
+到处都 …|Everywhere|到处 with 都 means something is everywhere.|节日的时候，到处都是人。|jiérì de shíhou, dàochù dōu shì rén.|During holidays there are people everywhere.|L85
+对 … 来说|For someone|对 + person + 来说 means "for that person".|对我来说，长城最有意思。|duì wǒ lái shuō, Chángchéng zuì yǒu yìsi.|For me, the Great Wall is the most interesting.|L85
+打 … 折|Discounts|打八折 means you pay 80% of the price, so 20% off.|这件衣服打八折。|zhè jiàn yīfu dǎ bā zhé.|This top is 20% off.|L86
+A 比 B + adjective + 多了|Much more|Add 多了 after the adjective for "much more".|这家店比那家便宜多了。|zhè jiā diàn bǐ nà jiā piányi duō le.|This shop is much cheaper than that one.|L86
+verb + 起来|How it seems|看起来, 听起来 and 吃起来 say how something seems when you look, listen or eat.|这个菜吃起来有点儿辣。|zhège cài chī qǐlái yǒudiǎnr là.|This dish tastes a bit spicy.|L87
+question word + 都|Any at all|A question word with 都 means "any" or "every".|我什么菜都喜欢吃。|wǒ shénme cài dōu xǐhuan chī.|I like every kind of dish.|L87
+把 + thing + verb + 在 + place|Putting something somewhere|Use 把 to say where you put something.|请把钥匙放在桌子上。|qǐng bǎ yàoshi fàng zài zhuōzi shang.|Please put the keys on the table.|L88
+verb + 干净|Getting it clean|Add 干净 after a verb to say it ends up clean.|我把桌子擦干净了。|wǒ bǎ zhuōzi cā gānjìng le.|I wiped the table clean.|L88
+穿 and 戴|Wearing things|穿 is for clothes and shoes. 戴 is for hats, glasses, watches and jewellery.|他戴着眼镜，穿着黑衬衫。|tā dài zhe yǎnjìng, chuān zhe hēi chènshān.|He's wearing glasses and a black shirt.|L89
+好像 …|It seems …|好像 before a statement means "it seems" or "it looks like".|你好像瘦了。|nǐ hǎoxiàng shòu le.|You seem to have lost weight.|L89
+一点儿也不 + adjective|Not at all|一点儿也不 or 一点儿都不 before an adjective means "not at all".|我一点儿也不累。|wǒ yìdiǎnr yě bú lèi.|I'm not tired at all.|L90
+verb + 下来|Settling down|躺下来 means to lie down. 坐下来 means to sit down.|你先躺下来休息一会儿。|nǐ xiān tǎng xiàlái xiūxi yíhuìr.|Lie down and rest for a while first.|L90
+A 比 B + adjective + 一点儿|A bit more|Add 一点儿 after the adjective for "a bit more".|今天比昨天暖和一点儿。|jīntiān bǐ zuótiān nuǎnhuo yìdiǎnr.|Today is a bit warmer than yesterday.|L91
+从 … 开始|Starting from|从 + time + 开始 means "starting from".|从十月开始，天气越来越冷。|cóng shí yuè kāishǐ, tiānqì yuè lái yuè lěng.|From October on, it gets colder and colder.|L91
+不得不 + verb|Having no choice|不得不 means you have to, even though you don't want to.|今天我不得不加班。|jīntiān wǒ bùdébù jiā bān.|I have to work overtime today.|L92
+负责 + task|Being in charge|负责 + something means you are responsible for it.|我负责这个任务。|wǒ fùzé zhège rènwu.|I'm in charge of this task.|L92
+把 … 推迟到 …|Moving a time|Use 把 + thing + 推迟到 or 提前到 + the new time.|我们把会议推迟到明天。|wǒmen bǎ huìyì tuīchí dào míngtiān.|We've moved the meeting to tomorrow.|L93
+先 … 再 …|First, and then|先 for what comes first, 再 for what you do after.|你先填表格，再交给我。|nǐ xiān tián biǎogé, zài jiāo gěi wǒ.|Fill in the form first, then give it to me.|L93
+只有 … 才 …|Only if|只有 gives the only condition, 才 gives the result.|只有多练习，才能说得流利。|zhǐyǒu duō liànxí, cái néng shuō de liúlì.|Only by practising a lot can you speak fluently.|L94
+把 A 翻译成 B|Translating|Use 把 + the text + 翻译成 + the language.|请把这句话翻译成中文。|qǐng bǎ zhè jù huà fānyì chéng Zhōngwén.|Please translate this sentence into Chinese.|L94
+不管 … 都 …|No matter|不管 + a question or choice, then 都 + what stays true.|不管输赢，我们都很高兴。|bùguǎn shū yíng, wǒmen dōu hěn gāoxìng.|Win or lose, we're happy.|L95
+verb + 错 / 对|Getting it wrong or right|写错 means to write it wrong. 做对 means to do it right.|这个字你写错了。|zhège zì nǐ xiě cuò le.|You wrote this character wrong.|L95
+打, 踢 and 弹|Which verb for which game|打 for games played with hands or bats, 踢 for football, 弹 for piano and guitar.|他会弹钢琴，也会打网球。|tā huì tán gāngqín, yě huì dǎ wǎngqiú.|He can play the piano and tennis.|L96
+别 … 了|Stop it|别 + verb + 了 tells someone to stop.|别开玩笑了！|bié kāi wánxiào le!|Stop joking!|L96
+互相 + verb|Each other|Put 互相 before the verb.|我们互相帮助。|wǒmen hùxiāng bāngzhù.|We help each other.|L97
+咱们 and 我们|"We" with or without you|咱们 always includes the person you're talking to. 我们 may not.|咱们一起去吧！|zánmen yìqǐ qù ba!|Let's go together!|L97
+对 + person + adjective|How you treat someone|Use 对 + person + adjective to say how you treat them.|老师对学生很有耐心。|lǎoshī duì xuésheng hěn yǒu nàixīn.|The teacher is very patient with the students.|L98
+不太 + adjective|Not very|不太 makes a negative softer.|他不太爱说话。|tā bú tài ài shuō huà.|He doesn't talk much.|L98
+让 + person + feeling|Making someone feel|让 + person + a feeling word says something makes them feel that way.|这个消息让我很吃惊。|zhège xiāoxi ràng wǒ hěn chī jīng.|This news surprised me.|L99
+让人 + feeling|Makes you feel|让人 + a feeling word means "makes you feel".|这部电影真让人感动。|zhè bù diànyǐng zhēn ràng rén gǎndòng.|This film is really moving.|L99
