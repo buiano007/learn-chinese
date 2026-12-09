@@ -485,3 +485,57 @@ hanzi|pinyin|meaning|situation|note|lesson_id
 这个房子有多少平方？|zhège fángzi yǒu duōshao píngfāng?|How many square metres is this flat?|HSK 5||L208
 你的国籍是什么？|nǐ de guójí shì shénme?|What's your nationality?|HSK 5||L208
 说说你的感想吧。|shuōshuo nǐ de gǎnxiǎng ba.|Tell us what you thought.|HSK 5||L208
+算了，别说了。|suàn le, bié shuō le.|Forget it, let's drop it.|HSK 6||L211
+我才不在乎呢！|wǒ cái bú zàihu ne!|I couldn't care less!|HSK 6||L211
+哇，太漂亮啦！|wā, tài piàoliang la!|Wow, that's gorgeous!|HSK 6||L211
+我们现在在现场直播。|wǒmen xiànzài zài xiànchǎng zhíbō.|We're broadcasting live from the scene.|HSK 6||L212
+你在网上搜索一下吧。|nǐ zài wǎngshang sōusuǒ yíxià ba.|Search for it online.|HSK 6||L212
+官方还没有发布消息。|guānfāng hái méiyǒu fābù xiāoxi.|There's no official announcement yet.|HSK 6||L212
+欢迎加入我们的协会！|huānyíng jiārù wǒmen de xiéhuì!|Welcome to our association!|HSK 6||L213
+他是我们队伍里最年轻的成员。|tā shì wǒmen duìwu lǐ zuì niánqīng de chéngyuán.|He's the youngest member of our team.|HSK 6||L213
+我们社区有很多活动。|wǒmen shèqū yǒu hěn duō huódòng.|There's a lot going on in our community.|HSK 6||L213
+这笔交易成交了。|zhè bǐ jiāoyì chéngjiāo le.|The deal is done.|HSK 6||L214
+我们的预算不够。|wǒmen de yùsuàn bú gòu.|Our budget isn't big enough.|HSK 6||L214
+客户永远是对的。|kèhù yǒngyuǎn shì duì de.|The customer is always right.|HSK 6||L214
+有事请找我的助理。|yǒu shì qǐng zhǎo wǒ de zhùlǐ.|If you need anything, ask my assistant.|HSK 6||L215
+下周公司有新员工培训。|xià zhōu gōngsī yǒu xīn yuángōng péixùn.|There's training for new staff next week.|HSK 6||L215
+这次活动是谁策划的？|zhè cì huódòng shì shéi cèhuà de?|Who organised this event?|HSK 6||L215
+我的钱包被贼偷了。|wǒ de qiánbāo bèi zéi tōu le.|A thief stole my wallet.|HSK 6||L216
+警察已经找到了线索。|jǐngchá yǐjīng zhǎo dào le xiànsuǒ.|The police have found a lead.|HSK 6||L216
+这里的治安很好。|zhèlǐ de zhì'ān hěn hǎo.|It's very safe around here.|HSK 6||L216
+进攻是最好的防守。|jìngōng shì zuì hǎo de fángshǒu.|Attack is the best defence.|HSK 6||L217
+我爷爷以前在军队里。|wǒ yéye yǐqián zài jūnduì lǐ.|My grandpa used to be in the army.|HSK 6||L217
+他们为国家牺牲了很多。|tāmen wèi guójiā xīshēng le hěn duō.|They sacrificed a lot for their country.|HSK 6||L217
+火箭发射成功了！|huǒjiàn fāshè chénggōng le!|The rocket launch was a success!|HSK 6||L218
+你可以在设置里改一下。|nǐ kěyǐ zài shèzhì lǐ gǎi yíxià.|You can change it in the settings.|HSK 6||L218
+这台机器运行得很好。|zhè tái jīqì yùnxíng de hěn hǎo.|This machine is running well.|HSK 6||L218
+你有什么症状？|nǐ yǒu shénme zhèngzhuàng?|What symptoms do you have?|HSK 6||L219
+我有点儿恶心。|wǒ yǒudiǎnr ěxin.|I feel a bit sick.|HSK 6||L219
+我太太怀孕了！|wǒ tàitai huáiyùn le!|My wife is pregnant!|HSK 6||L219
+气氛有点儿尴尬。|qìfēn yǒudiǎnr gāngà.|It's a bit awkward.|HSK 6||L220
+别抱怨了，想想办法吧。|bié bàoyuàn le, xiǎngxiang bànfǎ ba.|Stop complaining and think of a solution.|HSK 6||L220
+一个人在国外有时很孤独。|yí ge rén zài guówài yǒushí hěn gūdú.|Living abroad alone can be lonely.|HSK 6||L220
+我们分手了。|wǒmen fēn shǒu le.|We've broken up.|HSK 6||L221
+你答应过我的承诺呢？|nǐ dāying guo wǒ de chéngnuò ne?|What about the promise you made me?|HSK 6||L221
+早知今日，何必当初？|zǎo zhī jīnrì, hébì dāngchū?|If you'd known it would end like this, why do it?|HSK 6||L221
+真相终于大白了。|zhēnxiàng zhōngyú dàbái le.|The truth has finally come out.|HSK 6||L222
+这个电影的结局太感人了。|zhège diànyǐng de jiéjú tài gǎnrén le.|The ending of this film is so moving.|HSK 6||L222
+现在不是好时机。|xiànzài bú shì hǎo shíjī.|Now isn't a good time.|HSK 6||L222
+请确保门已经锁好了。|qǐng quèbǎo mén yǐjīng suǒ hǎo le.|Please make sure the door is locked.|HSK 6||L223
+我们终于达成了协议。|wǒmen zhōngyú dáchéng le xiéyì.|We finally reached an agreement.|HSK 6||L223
+检查完毕，一切正常。|jiǎnchá wánbì, yíqiè zhèngcháng.|Check complete, everything's normal.|HSK 6||L223
+我把事情搞砸了。|wǒ bǎ shìqing gǎo zá le.|I've messed things up.|HSK 6||L224
+别一直盯着我看！|bié yìzhí dīng zhe wǒ kàn!|Stop staring at me!|HSK 6||L224
+这件衣服打八折。|zhè jiàn yīfu dǎ bā zhé.|This is 20% off.|HSK 6||L224
+请大家投票决定。|qǐng dàjiā tóu piào juédìng.|Let's put it to a vote.|HSK 6||L225
+他在电影里扮演一个警察。|tā zài diànyǐng lǐ bànyǎn yí ge jǐngchá.|He plays a policeman in the film.|HSK 6||L225
+我给你一个提示。|wǒ gěi nǐ yí ge tíshì.|I'll give you a hint.|HSK 6||L225
+这对你来说是一个考验。|zhè duì nǐ lái shuō shì yí ge kǎoyàn.|This is a test for you.|HSK 6||L226
+我想尝试一下新的方法。|wǒ xiǎng chángshì yíxià xīn de fāngfǎ.|I'd like to try a new approach.|HSK 6||L226
+这孩子很有潜力。|zhè háizi hěn yǒu qiánlì.|This kid has real potential.|HSK 6||L226
+请尽快回复我。|qǐng jǐnkuài huífù wǒ.|Please reply as soon as you can.|HSK 6||L227
+随意坐吧，别客气。|suíyì zuò ba, bié kèqi.|Sit wherever you like, make yourself at home.|HSK 6||L227
+我们大概十点左右到。|wǒmen dàgài shí diǎn zuǒyòu dào.|We'll arrive around ten.|HSK 6||L227
+酒店位于市中心。|jiǔdiàn wèiyú shì zhōngxīn.|The hotel is in the city centre.|HSK 6||L228
+今天是我们结婚十周年。|jīntiān shì wǒmen jiéhūn shí zhōunián.|Today is our tenth wedding anniversary.|HSK 6||L228
+他一直工作到凌晨三点。|tā yìzhí gōngzuò dào língchén sān diǎn.|He worked until three in the morning.|HSK 6||L228

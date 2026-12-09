@@ -209,3 +209,23 @@ L207|52|HSK 5 · Final Steps|207|Getting it right|Take turns, practise, focus an
 L208|52|HSK 5 · Final Steps|208|Sizes and parts|Uses, steps, parts, square metres and centimetres|vocab
 L209|53|HSK 5 · Final Conversations|209|Renting a flat|Talk to a landlord about a flat|dialogue
 L210|53|HSK 5 · Final Conversations|210|Spring Festival|Make plans for Chinese New Year|dialogue
+L211|54|HSK 6 · Talk and News|211|Spoken Chinese|Wow, hmm, forget it and at least|vocab
+L212|54|HSK 6 · Talk and News|212|News and media|Live broadcasts, statements, searches and series|vocab
+L213|54|HSK 6 · Talk and News|213|Groups and people|Members, associations, communities and citizens|vocab
+L214|55|HSK 6 · Money and Law|214|Business and finance|Deals, clients, funds, budgets and assets|vocab
+L215|55|HSK 6 · Money and Law|215|Roles at work|Managers, advisers, assistants and training|vocab
+L216|55|HSK 6 · Money and Law|216|Law and crime|Cases, trials, arrests and clues|vocab
+L217|56|HSK 6 · Science and Society|217|Army and conflict|Attack, defend, strategy and sacrifice|vocab
+L218|56|HSK 6 · Science and Society|218|Science and technology|Cells, genes, rockets and satellites|vocab
+L219|56|HSK 6 · Science and Society|219|Health and safety|Symptoms, patients, injections and accidents|vocab
+L220|57|HSK 6 · Feelings and Situations|220|Deep feelings|Lonely, awkward, jealous and longing|vocab
+L221|57|HSK 6 · Feelings and Situations|221|Relationships|Break up, promise, rely on and make up for|vocab
+L222|57|HSK 6 · Feelings and Situations|222|Crises and turning points|Crisis, chaos, the truth and breakthroughs|vocab
+L223|58|HSK 6 · Getting Things Done|223|Checking and making sure|Ensure, confirm, assess and prevent|vocab
+L224|58|HSK 6 · Getting Things Done|224|Hands-on verbs|Smash, stare, fold, carry and track|vocab
+L225|58|HSK 6 · Getting Things Done|225|Showing and leading|Display, perform, guide and support|vocab
+L226|59|HSK 6 · Ideas and Places|226|Thinking and ability|Awareness, patterns, potential and trying|vocab
+L227|59|HSK 6 · Ideas and Places|227|Formal linking words|Perhaps, even if, not at all and as soon as possible|vocab
+L228|59|HSK 6 · Ideas and Places|228|Places and measure words|Regions, ceremonies, ships, coins and buildings|vocab
+L229|60|HSK 6 · Conversations|229|A job interview|Answer questions in an interview|dialogue
+L230|60|HSK 6 · Conversations|230|Seeing a doctor|Describe your symptoms to a doctor|dialogue

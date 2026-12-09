@@ -247,3 +247,19 @@ L210|Spring Festival|5|Friend|them|一点儿也不麻烦，人多才热闹。|y�
 L210|Spring Festival|6|You|me|那我带点儿水果和礼物过去。|nà wǒ dài diǎnr shuǐguǒ hé lǐwù guòqu.|Then I'll bring some fruit and presents.
 L210|Spring Festival|7|Friend|them|好啊，晚上我们还可以一起看春晚。|hǎo a, wǎnshang wǒmen hái kěyǐ yìqǐ kàn Chūnwǎn.|Great, and in the evening we can watch the Spring Festival Gala.
 L210|Spring Festival|8|You|me|太好了，提前祝你新年快乐！|tài hǎo le, tíqián zhù nǐ xīnnián kuàilè!|Wonderful, Happy New Year in advance!
+L229|A job interview|1|Manager|them|请你先简单介绍一下自己。|qǐng nǐ xiān jiǎndān jièshào yíxià zìjǐ.|Please start by briefly introducing yourself.
+L229|A job interview|2|You|me|我叫李明，做过三年的市场助理。|wǒ jiào Lǐ Míng, zuò guo sān nián de shìchǎng zhùlǐ.|I'm Li Ming, and I've worked as a marketing assistant for three years.
+L229|A job interview|3|Manager|them|你为什么想来我们公司？|nǐ wèishénme xiǎng lái wǒmen gōngsī?|Why do you want to join our company?
+L229|A job interview|4|You|me|贵公司发展很快，我觉得在这里很有潜力。|guì gōngsī fāzhǎn hěn kuài, wǒ juéde zài zhèlǐ hěn yǒu qiánlì.|Your company is growing fast, and I think I'd have real potential here.
+L229|A job interview|5|Manager|them|你最大的缺点是什么？|nǐ zuì dà de quēdiǎn shì shénme?|What's your biggest weakness?
+L229|A job interview|6|You|me|我有时候对自己要求太高，不过我正在改。|wǒ yǒushíhou duì zìjǐ yāoqiú tài gāo, búguò wǒ zhèngzài gǎi.|Sometimes I expect too much of myself, but I'm working on it.
+L229|A job interview|7|Manager|them|好的，我们会尽快通知你结果。|hǎo de, wǒmen huì jǐnkuài tōngzhī nǐ jiéguǒ.|All right, we'll let you know the result as soon as we can.
+L229|A job interview|8|You|me|非常感谢您给我这次机会！|fēicháng gǎnxiè nín gěi wǒ zhè cì jīhuì!|Thank you so much for this opportunity!
+L230|Seeing a doctor|1|Doctor|them|你哪儿不舒服？|nǐ nǎr bù shūfu?|What seems to be the problem?
+L230|Seeing a doctor|2|You|me|我头疼，还有点儿恶心。|wǒ tóu téng, hái yǒudiǎnr ěxin.|I have a headache, and I feel a bit sick.
+L230|Seeing a doctor|3|Doctor|them|这些症状多长时间了？|zhèxiē zhèngzhuàng duō cháng shíjiān le?|How long have you had these symptoms?
+L230|Seeing a doctor|4|You|me|从前天晚上开始的。|cóng qiántiān wǎnshang kāishǐ de.|Since the night before last.
+L230|Seeing a doctor|5|Doctor|them|你可能是病毒感染，需要打一针。|nǐ kěnéng shì bìngdú gǎnrǎn, xūyào dǎ yì zhēn.|It could be a viral infection. You'll need an injection.
+L230|Seeing a doctor|6|You|me|严重吗？要住院吗？|yánzhòng ma? yào zhù yuàn ma?|Is it serious? Do I need to stay in hospital?
+L230|Seeing a doctor|7|Doctor|them|不用担心，多喝水，好好休息几天就好了。|búyòng dānxīn, duō hē shuǐ, hǎohāo xiūxi jǐ tiān jiù hǎo le.|Don't worry. Drink plenty of water and rest for a few days.
+L230|Seeing a doctor|8|You|me|好的，太谢谢您了，医生。|hǎo de, tài xièxie nín le, yīshēng.|OK, thank you so much, doctor.

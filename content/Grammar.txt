@@ -321,3 +321,39 @@ adjective + 而 + adjective|And yet|而 links two adjectives in formal speech.|�
 使劲儿 + verb|With all your might|使劲儿 + verb means doing it hard.|他使劲儿推门。|tā shǐ jìnr tuī mén.|He pushed the door hard.|L207
 长 / 宽 / 高 + number + 厘米|Measurements|长, 宽 or 高 + number + 厘米 gives a size.|这张桌子长一百二十厘米。|zhè zhāng zhuōzi cháng yìbǎi èrshí límǐ.|This table is 120 centimetres long.|L208
 number + 平方米|Square metres|number + 平方米 gives an area.|我的公寓有六十平方米。|wǒ de gōngyù yǒu liùshí píngfāngmǐ.|My flat is sixty square metres.|L208
+… 而已|Only, that's all|而已 at the end of a sentence plays something down: "that's all".|我只是开个玩笑而已。|wǒ zhǐshì kāi ge wánxiào éryǐ.|I was only joking, that's all.|L211
+明明 … 却 / 还 …|Obviously, yet|明明 says something is plainly true, then 却 or 还 shows a contradiction.|他明明知道，却不告诉我。|tā míngmíng zhīdào, què bú gàosu wǒ.|He clearly knew, but he didn't tell me.|L211
+据 + source + 报道|According to reports|据 + source + 报道 gives where news came from.|据媒体报道，事故没有人死亡。|jù méitǐ bàodào, shìgù méiyǒu rén sǐwáng.|According to media reports, nobody died in the accident.|L212
+一系列 + noun|A series of|一系列 + noun means a whole series of things.|公司发布了一系列新产品。|gōngsī fābù le yíxìliè xīn chǎnpǐn.|The company released a series of new products.|L212
+由 + people + 组成|Made up of|由 A 组成 says what a group consists of.|这个团体由二十个人组成。|zhège tuántǐ yóu èrshí ge rén zǔchéng.|This group is made up of twenty people.|L213
+作为 + noun, …|In the role of|作为 + role says in what role you do something.|作为公民，我们应该投票。|zuòwéi gōngmín, wǒmen yīnggāi tóu piào.|As citizens, we should vote.|L213
+以 … 为代价|At the cost of|以 + thing + 为代价 says what you paid for something.|他以健康为代价换来了财富。|tā yǐ jiànkāng wéi dàijià huàn lái le cáifù.|He gained wealth at the cost of his health.|L214
+拥有 + noun|Owning|拥有 is a formal "to have" for important things.|这家公司拥有很多资产。|zhè jiā gōngsī yōngyǒu hěn duō zīchǎn.|This company owns a lot of assets.|L214
+由 + person + 负责|In charge of|由 + person + 负责 says who is responsible.|这个项目由王经理负责。|zhège xiàngmù yóu Wáng jīnglǐ fùzé.|Manager Wang is in charge of this project.|L215
+对 + person + 进行 + verb|Carrying out|进行 + two-syllable verb is a formal way to say you do it.|公司对新员工进行培训。|gōngsī duì xīn yuángōng jìnxíng péixùn.|The company trains new employees.|L215
+被 + verb + 了|Passive|被 shows something was done to the subject.|那个贼被警察逮捕了。|nàge zéi bèi jǐngchá dàibǔ le.|The thief was arrested by the police.|L216
+因 … 而 …|Because of … so|因 A 而 B is a formal way to say B happened because of A.|他因抢劫而进了监狱。|tā yīn qiǎngjié ér jìn le jiānyù.|He went to prison for robbery.|L216
+遭到 + verb|Suffering|遭到 + verb says something bad happened to someone.|基地遭到了袭击。|jīdì zāo dào le xíjī.|The base came under attack.|L217
+为 + cause + 而 + verb|For the sake of|为 A 而 B says you do B for A.|他为国家而牺牲。|tā wèi guójiā ér xīshēng.|He gave his life for his country.|L217
+将 + verb|Will (formal)|将 before a verb is a formal "will".|火箭将在明天发射。|huǒjiàn jiāng zài míngtiān fāshè.|The rocket will launch tomorrow.|L218
+把 A 和 B 混合在一起|Mixing together|把 A 和 B 混合在一起 means to mix them.|把面粉和水混合在一起。|bǎ miànfěn hé shuǐ hùnhé zài yìqǐ.|Mix the flour and water together.|L218
+感到 + feeling|Feeling|感到 + feeling says how you feel.|我感到有点儿恶心。|wǒ gǎndào yǒudiǎnr ěxin.|I'm feeling a little sick.|L219
+为了避免 + bad thing|To avoid|为了避免 + thing says what you are trying to avoid.|为了避免感染，要多洗手。|wèile bìmiǎn gǎnrǎn, yào duō xǐ shǒu.|Wash your hands often to avoid infection.|L219
+令 + person + feeling|Making someone feel|令 + person + feeling is a formal way to say something makes you feel that way.|这个消息令人震惊。|zhège xiāoxi lìng rén zhènjīng.|This news is shocking.|L220
+对 + thing + 充满 + feeling|Full of|对 + thing + 充满 + feeling says you are full of it.|她对未来充满期望。|tā duì wèilái chōngmǎn qīwàng.|She's full of hope for the future.|L220
+跟 + person + 交往|Seeing someone|跟 + person + 交往 means to go out with them or deal with them.|他跟她交往了三年。|tā gēn tā jiāowǎng le sān nián.|He went out with her for three years.|L221
+靠 / 依靠 + person|Relying on|依靠 + person or thing means to rely on it.|我们要依靠自己。|wǒmen yào yīkào zìjǐ.|We have to rely on ourselves.|L221
+陷入 + bad situation|Falling into|陷入 + situation means to get caught in it.|公司陷入了危机。|gōngsī xiànrù le wēijī.|The company fell into crisis.|L222
+取得 + 进展 / 突破|Making progress|取得 + 进展 or 突破 means to make progress or a breakthrough.|研究取得了很大的进展。|yánjiū qǔdé le hěn dà de jìnzhǎn.|The research has made great progress.|L222
+确保 + clause|Making sure|确保 + clause means to make sure it happens.|请确保大家都安全。|qǐng quèbǎo dàjiā dōu ānquán.|Please make sure everyone is safe.|L223
+防止 + bad thing + 发生|Preventing|防止 + thing + 发生 means to stop it from happening.|我们要防止事故发生。|wǒmen yào fángzhǐ shìgù fāshēng.|We must prevent accidents.|L223
+把 … 搞 + result|Messing up|搞 + result is a casual verb for doing something with that result.|我把电脑搞坏了。|wǒ bǎ diànnǎo gǎo huài le.|I broke the computer.|L224
+打 + number + 折|Discounts|打八折 means you pay 80%, so it's 20% off.|所有衣服打七折。|suǒyǒu yīfu dǎ qī zhé.|All clothes are 30% off.|L224
+在 … 中 + 扮演 + role|Playing a part|在 … 中扮演 + role means to play that part in something.|他在这件事中扮演了重要的角色。|tā zài zhè jiàn shì zhōng bànyǎn le zhòngyào de juésè.|He played an important part in this.|L225
+给予 + person + noun|Giving (formal)|给予 + person + support or help is a formal "to give".|政府给予了他们很多支持。|zhèngfǔ jǐyǔ le tāmen hěn duō zhīchí.|The government gave them a lot of support.|L225
+意味着 + clause|Means that|意味着 says what something implies.|涨价意味着我们要多花钱。|zhǎng jià yìwèizhe wǒmen yào duō huā qián.|A price rise means we'll spend more.|L226
+试图 + verb|Trying to|试图 + verb is a formal "try to", often without success.|他试图说服我，但没成功。|tā shìtú shuōfú wǒ, dàn méi chénggōng.|He tried to persuade me, but failed.|L226
+即便 … 也 …|Even if|即便 A 也 B means "even if A, still B".|即便下雨，我们也要去。|jíbiàn xià yǔ, wǒmen yě yào qù.|Even if it rains, we're still going.|L227
+毫无 + noun|Not at all|毫无 + noun means there is none at all.|这件事毫无意义。|zhè jiàn shì háowú yìyì.|This is completely meaningless.|L227
+位于 + place|Located in|位于 + place says where something is.|这个城市位于中国南部。|zhège chéngshì wèiyú Zhōngguó nánbù.|This city is in southern China.|L228
+一 + measure word + noun|Measure words|艘 for ships, 枚 for coins and medals, 栋 for buildings.|他得了一枚金牌。|tā dé le yì méi jīnpái.|He won a gold medal.|L228

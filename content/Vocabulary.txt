@@ -2550,3 +2550,315 @@ hanzi|pinyin|meaning|part_of_speech|lesson_id
 感想|gǎnxiǎng|thoughts; impressions|noun|L208
 国籍|guójí|nationality|noun|L208
 广大|guǎngdà|vast; broad|adjective|L208
+哦|ò|oh (I see)|particle|L211
+啦|la|(particle: excitement or a finished action)|particle|L211
+嘛|ma|(particle: it's obvious)|particle|L211
+哇|wā|wow|particle|L211
+啥|shá|what (spoken)|pronoun|L211
+嗯|ng|mm; uh-huh|particle|L211
+嗨|hāi|hi; hey|particle|L211
+嘿|hēi|hey|particle|L211
+哼|hēng|hmph; to hum|particle|L211
+而已|éryǐ|that's all; only|particle|L211
+算了|suàn le|forget it; never mind|verb|L211
+明明|míngmíng|obviously; clearly (but)|adverb|L211
+起码|qǐmǎ|at least|adverb|L211
+家伙|jiāhuo|guy; fellow|noun|L211
+人家|rénjia|others; (playful) I, me|pronoun|L211
+在乎|zàihu|to care about|verb|L211
+娃娃|wáwa|baby; doll|noun|L211
+现场|xiànchǎng|the scene; on the spot; live|noun|L212
+媒体|méitǐ|media|noun|L212
+网络|wǎngluò|internet; network|noun|L212
+事件|shìjiàn|event; incident|noun|L212
+发布|fābù|to release; to announce|verb|L212
+声明|shēngmíng|statement; to declare|noun|L212
+直播|zhíbō|live broadcast|verb|L212
+播放|bōfàng|to broadcast; to play (a video)|verb|L212
+镜头|jìngtóu|camera lens; shot|noun|L212
+评论|pínglùn|comment; to comment on|verb|L212
+官方|guānfāng|official|noun|L212
+情报|qíngbào|information; intelligence|noun|L212
+搜索|sōusuǒ|to search|verb|L212
+系列|xìliè|series|noun|L212
+主题|zhǔtí|theme; subject|noun|L212
+年度|niándù|year; annual|noun|L212
+发行|fāxíng|to publish; to release|verb|L212
+组|zǔ|group; to form|noun|L213
+机构|jīgòu|organisation; institution|noun|L213
+成员|chéngyuán|member|noun|L213
+协会|xiéhuì|association; society|noun|L213
+集团|jítuán|group (company); bloc|noun|L213
+联盟|liánméng|alliance; league|noun|L213
+团体|tuántǐ|group; organisation|noun|L213
+社区|shèqū|community; neighbourhood|noun|L213
+人士|rénshì|person; figure|noun|L213
+群众|qúnzhòng|the masses; the public|noun|L213
+公民|gōngmín|citizen|noun|L213
+同志|tóngzhì|comrade|noun|L213
+队伍|duìwu|team; ranks|noun|L213
+领袖|lǐngxiù|leader|noun|L213
+机关|jīguān|government office; mechanism|noun|L213
+中央|zhōngyāng|central; central government|noun|L213
+党|dǎng|(political) party|noun|L213
+交易|jiāoyì|deal; to trade|noun|L214
+客户|kèhù|client; customer|noun|L214
+基金|jījīn|fund|noun|L214
+成交|chéngjiāo|to close a deal|verb|L214
+资产|zīchǎn|assets; property|noun|L214
+财富|cáifù|wealth|noun|L214
+财务|cáiwù|finance (of a company)|noun|L214
+财政|cáizhèng|public finance|noun|L214
+金融|jīnróng|finance; banking|noun|L214
+预算|yùsuàn|budget|noun|L214
+产业|chǎnyè|industry|noun|L214
+需求|xūqiú|demand; need|noun|L214
+石油|shíyóu|oil; petroleum|noun|L214
+回报|huíbào|return; to repay|noun|L214
+代价|dàijià|price; cost|noun|L214
+事业|shìyè|career; undertaking|noun|L214
+拥有|yōngyǒu|to own; to have|verb|L214
+主管|zhǔguǎn|person in charge; manager|noun|L215
+顾问|gùwèn|adviser; consultant|noun|L215
+助理|zhùlǐ|assistant|noun|L215
+代理|dàilǐ|to act for; agent|verb|L215
+副|fù|deputy; vice-|adjective|L215
+本人|běnrén|I myself; the person in question|pronoun|L215
+当事人|dāngshìrén|the person involved; party|noun|L215
+夫人|fūrén|Mrs; madam; wife|noun|L215
+夫妇|fūfù|married couple|noun|L215
+选手|xuǎnshǒu|contestant; player|noun|L215
+培训|péixùn|to train; training|verb|L215
+奖励|jiǎnglì|to reward; reward|verb|L215
+演讲|yǎnjiǎng|speech; to give a speech|noun|L215
+策划|cèhuà|to plan; to organise|verb|L215
+规划|guīhuà|plan; to map out|noun|L215
+行政|xíngzhèng|administration|noun|L215
+操作|cāozuò|to operate|verb|L215
+案件|ànjiàn|(legal) case|noun|L216
+非法|fēifǎ|illegal|adjective|L216
+诉讼|sùsòng|lawsuit|noun|L216
+判决|pànjué|verdict; to rule|noun|L216
+被告|bèigào|defendant|noun|L216
+审判|shěnpàn|trial; to try (a case)|verb|L216
+司法|sīfǎ|judicial; justice|noun|L216
+逮捕|dàibǔ|to arrest|verb|L216
+监狱|jiānyù|prison|noun|L216
+抢劫|qiǎngjié|to rob; robbery|verb|L216
+绑架|bǎngjià|to kidnap|verb|L216
+贼|zéi|thief|noun|L216
+毒品|dúpǐn|drugs|noun|L216
+治安|zhì'ān|public order|noun|L216
+失踪|shīzōng|to go missing|verb|L216
+尸体|shītǐ|dead body|noun|L216
+线索|xiànsuǒ|clue; lead|noun|L216
+档案|dàng'àn|file; record|noun|L216
+军队|jūnduì|army; armed forces|noun|L217
+战斗|zhàndòu|battle; to fight|noun|L217
+基地|jīdì|base|noun|L217
+攻击|gōngjī|to attack|verb|L217
+袭击|xíjī|to raid; surprise attack|verb|L217
+进攻|jìngōng|to attack; to go on the offensive|verb|L217
+防守|fángshǒu|to defend|verb|L217
+打击|dǎjī|to strike; blow|verb|L217
+将军|jiāngjūn|general|noun|L217
+武装|wǔzhuāng|armed; arms|noun|L217
+装备|zhuāngbèi|equipment; to equip|noun|L217
+导弹|dǎodàn|missile|noun|L217
+战略|zhànlüè|strategy|noun|L217
+策略|cèlüè|tactics; strategy|noun|L217
+斗争|dòuzhēng|struggle; to fight|verb|L217
+牺牲|xīshēng|to sacrifice|verb|L217
+对抗|duìkàng|to resist; to confront|verb|L217
+爆炸|bàozhà|to explode; explosion|verb|L217
+生物|shēngwù|living thing; biology|noun|L218
+细胞|xìbāo|cell|noun|L218
+基因|jīyīn|gene|noun|L218
+能量|néngliàng|energy|noun|L218
+试验|shìyàn|experiment; to test|noun|L218
+火箭|huǒjiàn|rocket|noun|L218
+卫星|wèixīng|satellite|noun|L218
+太空|tàikōng|outer space|noun|L218
+航空|hángkōng|aviation|noun|L218
+发射|fāshè|to launch; to fire|verb|L218
+机械|jīxiè|machinery; mechanical|noun|L218
+模型|móxíng|model|noun|L218
+设置|shèzhì|to set up; settings|verb|L218
+运行|yùnxíng|to run (of a system)|verb|L218
+先进|xiānjìn|advanced|adjective|L218
+超级|chāojí|super|adjective|L218
+动力|dònglì|power; motivation|noun|L218
+混合|hùnhé|to mix; mixed|verb|L218
+疾病|jíbìng|illness; disease|noun|L219
+症状|zhèngzhuàng|symptom|noun|L219
+患者|huànzhě|patient|noun|L219
+感染|gǎnrǎn|to infect; infection|verb|L219
+肿瘤|zhǒngliú|tumour|noun|L219
+注射|zhùshè|to inject; injection|verb|L219
+按摩|ànmó|massage|verb|L219
+婴儿|yīng'ér|baby|noun|L219
+怀孕|huáiyùn|to be pregnant|verb|L219
+死亡|sǐwáng|death; to die|verb|L219
+生存|shēngcún|to survive; existence|verb|L219
+恶心|ěxin|to feel sick; disgusting|adjective|L219
+清醒|qīngxǐng|awake; clear-headed|adjective|L219
+屁股|pìgu|bottom; bum|noun|L219
+消防|xiāofáng|firefighting|noun|L219
+事故|shìgù|accident|noun|L219
+孤独|gūdú|lonely|adjective|L220
+尴尬|gāngà|awkward; embarrassed|adjective|L220
+惊讶|jīngyà|surprised; amazed|adjective|L220
+恐惧|kǒngjù|fear; to be afraid|noun|L220
+震惊|zhènjīng|shocked; to shock|verb|L220
+嫉妒|jídù|jealous; to envy|verb|L220
+激情|jīqíng|passion|noun|L220
+欢乐|huānlè|joy; happy|adjective|L220
+冲动|chōngdòng|impulsive; impulse|adjective|L220
+渴望|kěwàng|to long for|verb|L220
+期望|qīwàng|expectation; to hope|noun|L220
+抱怨|bàoyuàn|to complain|verb|L220
+敏感|mǐngǎn|sensitive|adjective|L220
+眼神|yǎnshén|look in your eyes|noun|L220
+心灵|xīnlíng|heart; soul|noun|L220
+灵魂|línghún|soul|noun|L220
+梦想|mèngxiǎng|dream|noun|L220
+信仰|xìnyǎng|faith; belief|noun|L220
+分手|fēn shǒu|to break up|verb|L221
+交往|jiāowǎng|to go out with; to associate with|verb|L221
+承诺|chéngnuò|promise; to promise|noun|L221
+欺骗|qīpiàn|to deceive|verb|L221
+诱惑|yòuhuò|temptation; to tempt|noun|L221
+性感|xìnggǎn|sexy|adjective|L221
+依靠|yīkào|to rely on|verb|L221
+团结|tuánjié|to unite; unity|verb|L221
+和谐|héxié|harmonious|adjective|L221
+对付|duìfu|to deal with; to cope|verb|L221
+折磨|zhémó|to torment|verb|L221
+负担|fùdān|burden|noun|L221
+补偿|bǔcháng|to compensate|verb|L221
+公正|gōngzhèng|fair; just|adjective|L221
+时光|shíguāng|time; days|noun|L221
+当初|dāngchū|at first; back then|noun|L221
+危机|wēijī|crisis|noun|L222
+冲突|chōngtū|conflict; to clash|noun|L222
+混乱|hùnluàn|chaos; chaotic|adjective|L222
+暴力|bàolì|violence|noun|L222
+爆发|bàofā|to break out|verb|L222
+局面|júmiàn|situation|noun|L222
+情形|qíngxing|circumstances|noun|L222
+迹象|jìxiàng|sign; indication|noun|L222
+真相|zhēnxiàng|the truth|noun|L222
+结局|jiéjú|ending; outcome|noun|L222
+遭遇|zāoyù|to run into (trouble)|verb|L222
+陷入|xiànrù|to fall into; to get caught in|verb|L222
+障碍|zhàng'ài|obstacle|noun|L222
+环节|huánjié|link; stage (of a process)|noun|L222
+进展|jìnzhǎn|progress|noun|L222
+突破|tūpò|breakthrough; to break through|verb|L222
+时机|shíjī|right moment; timing|noun|L222
+确保|quèbǎo|to make sure|verb|L223
+保障|bǎozhàng|to guarantee; protection|verb|L223
+证实|zhèngshí|to confirm|verb|L223
+检验|jiǎnyàn|to inspect; to test|verb|L223
+评估|pínggū|to assess|verb|L223
+监督|jiāndū|to supervise|verb|L223
+统计|tǒngjì|statistics; to count|noun|L223
+排除|páichú|to rule out; to remove|verb|L223
+消除|xiāochú|to get rid of|verb|L223
+防止|fángzhǐ|to prevent|verb|L223
+维持|wéichí|to maintain|verb|L223
+清理|qīnglǐ|to clear up|verb|L223
+实施|shíshī|to carry out; to implement|verb|L223
+达成|dáchéng|to reach (an agreement)|verb|L223
+签署|qiānshǔ|to sign (officially)|verb|L223
+协议|xiéyì|agreement|noun|L223
+完毕|wánbì|to finish; to be over|verb|L223
+砸|zá|to smash; to mess up|verb|L224
+盯|dīng|to stare at; to keep an eye on|verb|L224
+搭|dā|to put up; to catch (a ride)|verb|L224
+刺|cì|thorn; to stab|noun|L224
+扎|zhā|to prick; to plunge into|verb|L224
+吼|hǒu|to roar; to shout|verb|L224
+耍|shuǎ|to play (tricks); to show off|verb|L224
+折|zhé|to fold; to break; discount|verb|L224
+端|duān|to carry (level); end|verb|L224
+蒙|méng|to cover; to be kept in the dark|verb|L224
+跟踪|gēnzōng|to follow; to track|verb|L224
+动手|dòng shǒu|to start work; to hit someone|verb|L224
+转移|zhuǎnyí|to move; to shift|verb|L224
+释放|shìfàng|to release|verb|L224
+淘汰|táotài|to knock out; to eliminate|verb|L224
+暴露|bàolù|to expose|verb|L224
+数|shǔ|to count|verb|L224
+摆脱|bǎituō|to get away from; to break free of|verb|L224
+展示|zhǎnshì|to show; to display|verb|L225
+展现|zhǎnxiàn|to show; to reveal|verb|L225
+呈现|chéngxiàn|to appear; to present|verb|L225
+扮演|bànyǎn|to play (a role)|verb|L225
+创作|chuàngzuò|to create (art); work|verb|L225
+舞蹈|wǔdǎo|dance|noun|L225
+造型|zàoxíng|look; style; shape|noun|L225
+收藏|shōucáng|to collect|verb|L225
+引导|yǐndǎo|to guide|verb|L225
+带领|dàilǐng|to lead|verb|L225
+指示|zhǐshì|instruction; to instruct|noun|L225
+提示|tíshì|hint; to remind|noun|L225
+协助|xiézhù|to assist|verb|L225
+支援|zhīyuán|to support; aid|verb|L225
+给予|jǐyǔ|to give (formal)|verb|L225
+发动|fādòng|to start; to launch|verb|L225
+投票|tóu piào|to vote|verb|L225
+意识|yìshí|awareness; to realise|noun|L226
+思维|sīwéi|thinking|noun|L226
+倾向|qīngxiàng|tendency; to lean towards|noun|L226
+模式|móshì|mode; pattern|noun|L226
+典型|diǎnxíng|typical; typical case|adjective|L226
+类似|lèisì|similar|adjective|L226
+本身|běnshēn|itself|pronoun|L226
+来源|láiyuán|source|noun|L226
+潜力|qiánlì|potential|noun|L226
+实力|shílì|strength|noun|L226
+活力|huólì|energy; vitality|noun|L226
+技巧|jìqiǎo|technique; skill|noun|L226
+考验|kǎoyàn|test; trial|noun|L226
+尝试|chángshì|to try|verb|L226
+试图|shìtú|to attempt|verb|L226
+探索|tànsuǒ|to explore|verb|L226
+涉及|shèjí|to involve|verb|L226
+意味着|yìwèizhe|to mean|verb|L226
+或许|huòxǔ|perhaps|adverb|L227
+即将|jíjiāng|about to|adverb|L227
+即便|jíbiàn|even if|conjunction|L227
+并非|bìngfēi|is not really|verb|L227
+毫无|háowú|not at all; without any|verb|L227
+显著|xiǎnzhù|marked; notable|adjective|L227
+异常|yìcháng|unusual; extremely|adjective|L227
+无比|wúbǐ|incomparably|adverb|L227
+不止|bùzhǐ|more than; not only|adverb|L227
+过度|guòdù|excessive|adjective|L227
+皆|jiē|all (formal)|adverb|L227
+亦|yì|also (formal)|adverb|L227
+以往|yǐwǎng|in the past|noun|L227
+尽快|jǐnkuài|as soon as possible|adverb|L227
+随意|suíyì|as you like; casual|adjective|L227
+左右|zuǒyòu|about; around|noun|L227
+神奇|shénqí|magical; amazing|adjective|L227
+艰难|jiānnán|hard; difficult|adjective|L227
+区域|qūyù|area; region|noun|L228
+欧洲|Ōuzhōu|Europe|noun|L228
+州|zhōu|state; prefecture|noun|L228
+位于|wèiyú|to be located in|verb|L228
+居住|jūzhù|to live; to reside|verb|L228
+天堂|tiāntáng|heaven; paradise|noun|L228
+坑|kēng|pit; hole|noun|L228
+井|jǐng|well|noun|L228
+凌晨|língchén|small hours; before dawn|noun|L228
+周年|zhōunián|anniversary|noun|L228
+仪式|yíshì|ceremony|noun|L228
+艘|sōu|(measure word for ships)|measure word|L228
+枚|méi|(measure word for coins, medals)|measure word|L228
+栋|dòng|(measure word for buildings)|measure word|L228
+犬|quǎn|dog (formal)|noun|L228
+领先|lǐngxiān|to lead; to be ahead|verb|L228
+合并|hébìng|to merge|verb|L228
+警告|jǐnggào|to warn; warning|verb|L228

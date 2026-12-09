@@ -1,6 +1,6 @@
 /* Zhú service worker: the app shell and lessons work offline.
    Bump CACHE when you change any file below so phones pick up the new version. */
-var CACHE = 'zhu-v13';
+var CACHE = 'zhu-v14';
 var SHELL = [
   './', 'index.html', 'manifest.webmanifest', 'icons/icon.svg',
   'css/app.css',
