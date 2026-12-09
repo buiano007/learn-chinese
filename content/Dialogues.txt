@@ -231,3 +231,19 @@ L189|Booking a hotel|5|Receptionist|them|包括，每晚四百八十块。|bāok
 L189|Booking a hotel|6|You|me|房间有阳台吗？我想安静一点儿的。|fángjiān yǒu yángtái ma? wǒ xiǎng ānjìng yìdiǎnr de.|Does the room have a balcony? I'd like a quiet one.
 L189|Booking a hotel|7|Receptionist|them|有的，我给您安排一个高层的房间。|yǒu de, wǒ gěi nín ānpái yí ge gāocéng de fángjiān.|Yes, I'll give you a room on a high floor.
 L189|Booking a hotel|8|You|me|太好了，到时候我带护照来办理入住。|tài hǎo le, dào shíhou wǒ dài hùzhào lái bànlǐ rùzhù.|Great, I'll bring my passport to check in.
+L209|Renting a flat|1|You|me|您好，我在网上看到您的房子要出租。|nín hǎo, wǒ zài wǎngshang kàn dào nín de fángzi yào chūzū.|Hello, I saw online that your flat is for rent.
+L209|Renting a flat|2|Landlord|them|对，两室一厅，八十平方米。|duì, liǎng shì yì tīng, bāshí píngfāngmǐ.|Yes, two bedrooms and a living room, eighty square metres.
+L209|Renting a flat|3|You|me|房租一个月多少钱？|fángzū yí ge yuè duōshao qián?|How much is the rent a month?
+L209|Renting a flat|4|Landlord|them|四千五，押一付三。|sìqiān wǔ, yā yī fù sān.|4,500. One month's deposit and three months upfront.
+L209|Renting a flat|5|You|me|家具和家电都有吗？|jiājù hé jiādiàn dōu yǒu ma?|Is it furnished, with appliances?
+L209|Renting a flat|6|Landlord|them|都有，拎包就能入住。|dōu yǒu, līn bāo jiù néng rùzhù.|Everything's there, you can just move in.
+L209|Renting a flat|7|You|me|我能今天下午去看看吗？|wǒ néng jīntiān xiàwǔ qù kànkan ma?|Could I come and see it this afternoon?
+L209|Renting a flat|8|Landlord|them|没问题，三点在小区门口见。|méi wèntí, sān diǎn zài xiǎoqū ménkǒu jiàn.|No problem, see you at the estate gate at three.
+L210|Spring Festival|1|Friend|them|快过年了，你回家吗？|kuài guò nián le, nǐ huí jiā ma?|It's nearly New Year, are you going home?
+L210|Spring Festival|2|You|me|今年不回了，机票太难买了。|jīnnián bù huí le, jīpiào tài nán mǎi le.|Not this year, flights are too hard to get.
+L210|Spring Festival|3|Friend|them|那除夕来我家吧，我们一起包饺子。|nà chúxī lái wǒ jiā ba, wǒmen yìqǐ bāo jiǎozi.|Then come to mine on New Year's Eve, we'll make dumplings together.
+L210|Spring Festival|4|You|me|真的吗？会不会太麻烦你们？|zhēn de ma? huì bu huì tài máfan nǐmen?|Really? Won't that be too much trouble?
+L210|Spring Festival|5|Friend|them|一点儿也不麻烦，人多才热闹。|yìdiǎnr yě bù máfan, rén duō cái rènao.|No trouble at all. The more the merrier.
+L210|Spring Festival|6|You|me|那我带点儿水果和礼物过去。|nà wǒ dài diǎnr shuǐguǒ hé lǐwù guòqu.|Then I'll bring some fruit and presents.
+L210|Spring Festival|7|Friend|them|好啊，晚上我们还可以一起看春晚。|hǎo a, wǎnshang wǒmen hái kěyǐ yìqǐ kàn Chūnwǎn.|Great, and in the evening we can watch the Spring Festival Gala.
+L210|Spring Festival|8|You|me|太好了，提前祝你新年快乐！|tài hǎo le, tíqián zhù nǐ xīnnián kuàilè!|Wonderful, Happy New Year in advance!

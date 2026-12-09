@@ -428,3 +428,60 @@ hanzi|pinyin|meaning|situation|note|lesson_id
 别瞎说！|bié xiā shuō!|Don't talk rubbish!|HSK 5||L187
 你又在逗我吧？|nǐ yòu zài dòu wǒ ba?|You're teasing me again, aren't you?|HSK 5||L187
 这是一个很好的教训。|zhè shì yí ge hěn hǎo de jiàoxùn.|That was a good lesson.|HSK 5||L187
+我考试及格了！|wǒ kǎoshì jí gé le!|I passed the exam!|HSK 5||L190
+这个讲座很有意思。|zhège jiǎngzuò hěn yǒu yìsi.|This lecture is really interesting.|HSK 5||L190
+这是一个常识问题。|zhè shì yí ge chángshí wèntí.|That's common sense.|HSK 5||L190
+你带充电器了吗？|nǐ dài chōngdiànqì le ma?|Did you bring a charger?|HSK 5||L191
+这部电影有中文字幕吗？|zhè bù diànyǐng yǒu Zhōngwén zìmù ma?|Does this film have Chinese subtitles?|HSK 5||L191
+能借我一把剪刀吗？|néng jiè wǒ yì bǎ jiǎndāo ma?|Can I borrow some scissors?|HSK 5||L191
+我们轮流做家务吧。|wǒmen lúnliú zuò jiāwù ba.|Let's take turns doing the housework.|HSK 5||L192
+把窗帘拉上吧。|bǎ chuānglián lā shang ba.|Close the curtains.|HSK 5||L192
+钥匙在抽屉里。|yàoshi zài chōuti lǐ.|The keys are in the drawer.|HSK 5||L192
+北京烤鸭非常有名。|Běijīng kǎoyā fēicháng yǒumíng.|Peking duck is very famous.|HSK 5||L193
+来一瓶矿泉水。|lái yì píng kuàngquánshuǐ.|A bottle of mineral water, please.|HSK 5||L193
+饺子要蘸醋吃。|jiǎozi yào zhàn cù chī.|Dip the dumplings in vinegar.|HSK 5||L193
+他对父母很孝顺。|tā duì fùmǔ hěn xiàoshùn.|He's very good to his parents.|HSK 5||L194
+我是通过中介找到房子的。|wǒ shì tōngguò zhōngjiè zhǎo dào fángzi de.|I found the flat through an agent.|HSK 5||L194
+别当胆小鬼！|bié dāng dǎnxiǎoguǐ!|Don't be a coward!|HSK 5||L194
+他这个人很大方。|tā zhège rén hěn dàfang.|He's very generous.|HSK 5||L195
+你太小气了！|nǐ tài xiǎoqi le!|You're so stingy!|HSK 5||L195
+她学习非常刻苦。|tā xuéxí fēicháng kèkǔ.|She studies really hard.|HSK 5||L195
+不要紧，慢慢来。|bú yàojǐn, mànmàn lái.|Never mind, take your time.|HSK 5||L196
+别灰心！|bié huī xīn!|Don't lose heart!|HSK 5||L196
+我舍不得离开这儿。|wǒ shěbude líkāi zhèr.|I can't bear to leave this place.|HSK 5||L196
+劳驾，让一下。|láojià, ràng yíxià.|Excuse me, could I get past?|HSK 5||L197
+请替我转告他。|qǐng tì wǒ zhuǎngào tā.|Please pass the message on to him.|HSK 5||L197
+别胡说！|bié húshuō!|Don't talk nonsense!|HSK 5||L197
+请把简历发给我。|qǐng bǎ jiǎnlì fā gěi wǒ.|Please send me your CV.|HSK 5||L198
+今天的汇率是多少？|jīntiān de huìlǜ shì duōshao?|What's today's exchange rate?|HSK 5||L198
+电话一直占线。|diànhuà yìzhí zhàn xiàn.|The line's been busy the whole time.|HSK 5||L198
+请出示您的登机牌。|qǐng chūshì nín de dēngjīpái.|Please show your boarding pass.|HSK 5||L199
+我想寄一张明信片。|wǒ xiǎng jì yì zhāng míngxìnpiàn.|I'd like to send a postcard.|HSK 5||L199
+附近有健身房吗？|fùjìn yǒu jiànshēnfáng ma?|Is there a gym nearby?|HSK 5||L199
+快看，彩虹！|kuài kàn, cǎihóng!|Look, a rainbow!|HSK 5||L200
+大熊猫喜欢吃竹子。|dàxióngmāo xǐhuan chī zhúzi.|Giant pandas love eating bamboo.|HSK 5||L200
+桌子上都是灰尘。|zhuōzi shang dōu shì huīchén.|The table is covered in dust.|HSK 5||L200
+我嗓子疼。|wǒ sǎngzi téng.|I have a sore throat.|HSK 5||L201
+快叫救护车！|kuài jiào jiùhùchē!|Call an ambulance!|HSK 5||L201
+多穿点儿，别着凉了。|duō chuān diǎnr, bié zháo liáng le.|Wrap up warm, don't catch a cold.|HSK 5||L201
+除夕我们一起吃饺子。|chúxī wǒmen yìqǐ chī jiǎozi.|We eat dumplings together on New Year's Eve.|HSK 5||L202
+你会下象棋吗？|nǐ huì xià xiàngqí ma?|Can you play Chinese chess?|HSK 5||L202
+我爷爷每天早上打太极拳。|wǒ yéye měitiān zǎoshang dǎ tàijíquán.|My grandpa does tai chi every morning.|HSK 5||L202
+客人陆续到了。|kèrén lùxù dào le.|The guests arrived one after another.|HSK 5||L203
+明天照常上班。|míngtiān zhàocháng shàng bān.|Work as usual tomorrow.|HSK 5||L203
+别这么匆忙。|bié zhème cōngmáng.|Don't be in such a rush.|HSK 5||L203
+多亏你帮忙！|duōkuī nǐ bāng máng!|Thanks to your help!|HSK 5||L204
+贵的未必好。|guì de wèibì hǎo.|Expensive isn't always better.|HSK 5||L204
+今天的月亮格外圆。|jīntiān de yuèliang géwài yuán.|The moon is especially round tonight.|HSK 5||L204
+你穿得真时髦！|nǐ chuān de zhēn shímáo!|You look really stylish!|HSK 5||L205
+中国有悠久的历史。|Zhōngguó yǒu yōujiǔ de lìshǐ.|China has a long history.|HSK 5||L205
+谢谢你想得这么周到。|xièxie nǐ xiǎng de zhème zhōudào.|Thanks for being so thoughtful.|HSK 5||L205
+对不起，耽误你时间了。|duìbuqǐ, dānwu nǐ shíjiān le.|Sorry for taking up your time.|HSK 5||L206
+在前面路口拐弯。|zài qiánmiàn lùkǒu guǎi wān.|Turn at the next junction.|HSK 5||L206
+我上当了！|wǒ shàng dàng le!|I've been had!|HSK 5||L206
+欢迎光临！|huānyíng guānglín!|Welcome!|HSK 5||L207
+我们来合个影吧。|wǒmen lái hé ge yǐng ba.|Let's take a group photo.|HSK 5||L207
+这牛奶过期了。|zhè niúnǎi guò qī le.|This milk is past its date.|HSK 5||L207
+这个房子有多少平方？|zhège fángzi yǒu duōshao píngfāng?|How many square metres is this flat?|HSK 5||L208
+你的国籍是什么？|nǐ de guójí shì shénme?|What's your nationality?|HSK 5||L208
+说说你的感想吧。|shuōshuo nǐ de gǎnxiǎng ba.|Tell us what you thought.|HSK 5||L208

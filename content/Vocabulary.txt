@@ -2256,3 +2256,297 @@ hanzi|pinyin|meaning|part_of_speech|lesson_id
 铜|tóng|copper; bronze|noun|L187
 甲|jiǎ|A (first in a list)|noun|L187
 丁|dīng|D (fourth in a list); cube (of food)|noun|L187
+辅导|fǔdǎo|to tutor; tutoring|verb|L190
+单元|dānyuán|unit (in a textbook)|noun|L190
+测验|cèyàn|test; quiz|noun|L190
+及格|jí gé|to pass (a test)|verb|L190
+作文|zuòwén|essay; composition|noun|L190
+试卷|shìjuàn|exam paper|noun|L190
+教材|jiàocái|teaching materials|noun|L190
+初级|chūjí|beginner; elementary|adjective|L190
+本科|běnkē|undergraduate|noun|L190
+班主任|bānzhǔrèn|head teacher (of a class)|noun|L190
+讲座|jiǎngzuò|lecture; talk|noun|L190
+学问|xuéwen|knowledge; learning|noun|L190
+常识|chángshí|common sense; general knowledge|noun|L190
+成语|chéngyǔ|idiom (four-character)|noun|L190
+声调|shēngdiào|tone (of a syllable)|noun|L190
+标点|biāodiǎn|punctuation|noun|L190
+提纲|tígāng|outline|noun|L190
+目录|mùlù|table of contents; catalogue|noun|L191
+键盘|jiànpán|keyboard|noun|L191
+鼠标|shǔbiāo|mouse (computer)|noun|L191
+充电器|chōngdiànqì|charger|noun|L191
+光盘|guāngpán|CD; disc|noun|L191
+磁带|cídài|cassette tape|noun|L191
+麦克风|màikèfēng|microphone|noun|L191
+字幕|zìmù|subtitles|noun|L191
+浏览|liúlǎn|to browse|verb|L191
+粘贴|zhāntiē|to paste; to stick|verb|L191
+橡皮|xiàngpí|eraser; rubber|noun|L191
+胶水|jiāoshuǐ|glue|noun|L191
+尺子|chǐzi|ruler|noun|L191
+文具|wénjù|stationery|noun|L191
+夹子|jiāzi|clip|noun|L191
+剪刀|jiǎndāo|scissors|noun|L191
+台阶|táijiē|step; steps|noun|L192
+窗帘|chuānglián|curtain|noun|L192
+抽屉|chōuti|drawer|noun|L192
+书架|shūjià|bookshelf|noun|L192
+被子|bèizi|quilt; duvet|noun|L192
+车库|chēkù|garage|noun|L192
+房东|fángdōng|landlord|noun|L192
+家务|jiāwù|housework|noun|L192
+肥皂|féizào|soap|noun|L192
+梳子|shūzi|comb|noun|L192
+勺子|sháozi|spoon|noun|L192
+叉子|chāzi|fork|noun|L192
+壶|hú|pot; kettle|noun|L192
+罐头|guàntou|tin; can|noun|L192
+管子|guǎnzi|tube; pipe|noun|L192
+扇子|shànzi|fan (hand-held)|noun|L192
+醋|cù|vinegar|noun|L193
+酱油|jiàngyóu|soy sauce|noun|L193
+梨|lí|pear|noun|L193
+桔子|júzi|tangerine|noun|L193
+黄瓜|huánggua|cucumber|noun|L193
+馒头|mántou|steamed bun (plain)|noun|L193
+烤鸭|kǎoyā|roast duck|noun|L193
+小麦|xiǎomài|wheat|noun|L193
+油炸|yóuzhá|deep-fried|verb|L193
+矿泉水|kuàngquánshuǐ|mineral water|noun|L193
+日用品|rìyòngpǐn|daily necessities|noun|L193
+蜡烛|làzhú|candle|noun|L193
+火柴|huǒchái|match (for fire)|noun|L193
+牛仔裤|niúzǎikù|jeans|noun|L193
+皮鞋|píxié|leather shoes|noun|L193
+丝绸|sīchóu|silk|noun|L193
+舅舅|jiùjiu|uncle (mother's brother)|noun|L194
+姑姑|gūgu|aunt (father's sister)|noun|L194
+姥姥|lǎolao|grandma (mother's mother)|noun|L194
+祖先|zǔxiān|ancestors|noun|L194
+老百姓|lǎobǎixìng|ordinary people|noun|L194
+行人|xíngrén|pedestrian|noun|L194
+胆小鬼|dǎnxiǎoguǐ|coward|noun|L194
+华裔|huáyì|person of Chinese descent|noun|L194
+解说员|jiěshuōyuán|commentator; guide|noun|L194
+中介|zhōngjiè|agent; agency|noun|L194
+人事|rénshì|personnel; HR|noun|L194
+孝顺|xiàoshùn|devoted to your parents|adjective|L194
+疼爱|téng'ài|to love dearly|verb|L194
+敬爱|jìng'ài|respected and loved|adjective|L194
+大方|dàfang|generous; natural|adjective|L195
+体贴|tǐtiē|considerate|adjective|L195
+热心|rèxīn|warm-hearted; keen|adjective|L195
+小气|xiǎoqi|stingy|adjective|L195
+调皮|tiáopí|naughty|adjective|L195
+狡猾|jiǎohuá|sly; cunning|adjective|L195
+能干|nénggàn|capable|adjective|L195
+勤劳|qínláo|hard-working|adjective|L195
+勤奋|qínfèn|diligent|adjective|L195
+刻苦|kèkǔ|hard-working (at study)|adjective|L195
+虚心|xūxīn|open-minded; modest|adjective|L195
+诚恳|chéngkěn|sincere|adjective|L195
+坦率|tǎnshuài|frank|adjective|L195
+朴素|pǔsù|plain; simple|adjective|L195
+英俊|yīngjùn|handsome|adjective|L195
+苗条|miáotiao|slim|adjective|L195
+惭愧|cánkuì|ashamed|adjective|L196
+慌张|huāngzhāng|flustered|adjective|L196
+发愁|fā chóu|to worry|verb|L196
+灰心|huī xīn|to lose heart|verb|L196
+不耐烦|bú nàifán|impatient|adjective|L196
+无奈|wúnài|helpless; have no choice|adjective|L196
+痛快|tòngkuai|delighted; to your heart's content|adjective|L196
+舍不得|shěbude|hate to part with; can't bear to|verb|L196
+盼望|pànwàng|to long for|verb|L196
+操心|cāo xīn|to worry about; to fuss|verb|L196
+怪不得|guàibude|no wonder|adverb|L196
+不得了|bùdéliǎo|extremely; terrible|adjective|L196
+不要紧|bú yàojǐn|it doesn't matter|adjective|L196
+打听|dǎting|to ask around|verb|L197
+打招呼|dǎ zhāohu|to say hello|verb|L197
+夸|kuā|to praise|verb|L197
+称赞|chēngzàn|to praise|verb|L197
+责备|zébèi|to blame|verb|L197
+嘱咐|zhǔfù|to tell (someone to do something)|verb|L197
+转告|zhuǎngào|to pass on (a message)|verb|L197
+叙述|xùshù|to narrate|verb|L197
+描写|miáoxiě|to describe (in writing)|verb|L197
+概括|gàikuò|to sum up|verb|L197
+议论|yìlùn|to discuss; to talk about|verb|L197
+辩论|biànlùn|to debate|verb|L197
+胡说|húshuō|to talk nonsense|verb|L197
+征求|zhēngqiú|to ask for (opinions)|verb|L197
+推辞|tuīcí|to decline (politely)|verb|L197
+劳驾|láojià|excuse me (could you)|verb|L197
+简历|jiǎnlì|CV; résumé|noun|L198
+应聘|yìngpìn|to apply for a job|verb|L198
+雇佣|gùyōng|to employ|verb|L198
+执照|zhízhào|licence|noun|L198
+支票|zhīpiào|cheque|noun|L198
+汇率|huìlǜ|exchange rate|noun|L198
+收据|shōujù|receipt|noun|L198
+硬币|yìngbì|coin|noun|L198
+招待|zhāodài|to entertain (guests)|verb|L198
+交际|jiāojì|to socialise|verb|L198
+打交道|dǎ jiāodao|to deal with|verb|L198
+关怀|guānhuái|care; to care for|verb|L198
+日程|rìchéng|schedule|noun|L198
+干活儿|gàn huór|to work (do a job)|verb|L198
+占线|zhàn xiàn|(phone) busy|verb|L198
+短信|duǎnxìn|text message|noun|L198
+海关|hǎiguān|customs|noun|L199
+登机牌|dēngjīpái|boarding pass|noun|L199
+往返|wǎngfǎn|to go there and back|verb|L199
+长途|chángtú|long-distance|adjective|L199
+游览|yóulǎn|to go sightseeing|verb|L199
+邮局|yóujú|post office|noun|L199
+明信片|míngxìnpiàn|postcard|noun|L199
+信封|xìnfēng|envelope|noun|L199
+柜台|guìtái|counter|noun|L199
+寺庙|sìmiào|temple|noun|L199
+健身房|jiànshēnfáng|gym|noun|L199
+操场|cāochǎng|playground; sports field|noun|L199
+池子|chízi|pool; pond|noun|L199
+田野|tiányě|fields|noun|L199
+陆地|lùdì|land (not sea)|noun|L199
+彩虹|cǎihóng|rainbow|noun|L200
+蜜蜂|mìfēng|bee|noun|L200
+鸽子|gēzi|pigeon; dove|noun|L200
+大象|dàxiàng|elephant|noun|L200
+竹子|zhúzi|bamboo|noun|L200
+木头|mùtou|wood|noun|L200
+果实|guǒshí|fruit (of a plant); results|noun|L200
+灰尘|huīchén|dust|noun|L200
+煤炭|méitàn|coal|noun|L200
+灾害|zāihài|disaster|noun|L200
+融化|rónghuà|to melt|verb|L200
+固体|gùtǐ|solid|noun|L200
+嗓子|sǎngzi|throat; voice|noun|L201
+眉毛|méimao|eyebrow|noun|L201
+胡须|húxū|beard|noun|L201
+打喷嚏|dǎ pēntì|to sneeze|verb|L201
+着凉|zháo liáng|to catch a cold|verb|L201
+发抖|fādǒu|to shiver|verb|L201
+救护车|jiùhùchē|ambulance|noun|L201
+内科|nèikē|internal medicine|noun|L201
+挂号|guà hào|to register (at a hospital)|verb|L201
+残疾|cánjí|disabled; disability|noun|L201
+寿命|shòumìng|life span|noun|L201
+戒烟|jiè yān|to quit smoking|verb|L201
+古典|gǔdiǎn|classical|adjective|L202
+美术|měishù|fine art|noun|L202
+动画片|dònghuàpiàn|cartoon|noun|L202
+连续剧|liánxùjù|TV series|noun|L202
+开幕式|kāimùshì|opening ceremony|noun|L202
+鞭炮|biānpào|firecrackers|noun|L202
+除夕|chúxī|New Year's Eve (Chinese)|noun|L202
+元旦|Yuándàn|New Year's Day|noun|L202
+国庆节|Guóqìngjié|National Day|noun|L202
+太极拳|tàijíquán|tai chi|noun|L202
+象棋|xiàngqí|Chinese chess|noun|L202
+排球|páiqiú|volleyball|noun|L202
+滑冰|huá bīng|to skate|verb|L202
+划船|huá chuán|to row a boat|verb|L202
+谜语|míyǔ|riddle|noun|L202
+风俗|fēngsú|custom|noun|L202
+礼拜天|lǐbàitiān|Sunday|noun|L202
+傍晚|bàngwǎn|dusk; early evening|noun|L203
+中旬|zhōngxún|middle of the month|noun|L203
+日历|rìlì|calendar|noun|L203
+公元|gōngyuán|AD (year)|noun|L203
+近代|jìndài|modern times|noun|L203
+当代|dāngdài|contemporary|noun|L203
+朝代|cháodài|dynasty|noun|L203
+陆续|lùxù|one after another|adverb|L203
+逐步|zhúbù|step by step|adverb|L203
+纷纷|fēnfēn|one after another; in large numbers|adverb|L203
+再三|zàisān|again and again|adverb|L203
+连忙|liánmáng|hurriedly|adverb|L203
+急忙|jímáng|in a hurry|adverb|L203
+匆忙|cōngmáng|hastily|adjective|L203
+照常|zhàocháng|as usual|adverb|L203
+宁可|nìngkě|would rather|adverb|L204
+与其|yǔqí|rather than|conjunction|L204
+因而|yīn'ér|therefore|conjunction|L204
+可见|kějiàn|it shows that|conjunction|L204
+凡是|fánshì|every; all|adverb|L204
+未必|wèibì|not necessarily|adverb|L204
+不见得|bújiànde|not necessarily|adverb|L204
+不免|bùmiǎn|can't help but|adverb|L204
+幸亏|xìngkuī|luckily|adverb|L204
+多亏|duōkuī|thanks to|verb|L204
+格外|géwài|especially|adverb|L204
+缘故|yuángù|reason|noun|L204
+促使|cùshǐ|to push (someone to)|verb|L204
+主观|zhǔguān|subjective|adjective|L204
+片面|piànmiàn|one-sided|adjective|L204
+次要|cìyào|less important|adjective|L204
+生动|shēngdòng|vivid; lively|adjective|L205
+巧妙|qiǎomiào|clever; ingenious|adjective|L205
+实用|shíyòng|practical|adjective|L205
+繁荣|fánróng|prosperous|adjective|L205
+光滑|guānghuá|smooth|adjective|L205
+结实|jiēshi|sturdy; strong|adjective|L205
+均匀|jūnyún|even|adjective|L205
+鲜艳|xiānyàn|bright (colour)|adjective|L205
+雄伟|xióngwěi|magnificent|adjective|L205
+悠久|yōujiǔ|long (history)|adjective|L205
+单调|dāndiào|dull; monotonous|adjective|L205
+抽象|chōuxiàng|abstract|adjective|L205
+尖锐|jiānruì|sharp|adjective|L205
+艰巨|jiānjù|arduous|adjective|L205
+迫切|pòqiè|urgent|adjective|L205
+时髦|shímáo|fashionable|adjective|L205
+讲究|jiǎngjiu|particular about; refined|adjective|L205
+周到|zhōudào|thoughtful; attentive|adjective|L205
+耽误|dānwu|to delay; to hold up|verb|L206
+钓|diào|to fish (with a rod)|verb|L206
+浇|jiāo|to water; to pour on|verb|L206
+斜|xié|slanting|adjective|L206
+拐弯|guǎi wān|to turn (a corner)|verb|L206
+躲藏|duǒcáng|to hide|verb|L206
+碰见|pèngjiàn|to bump into|verb|L206
+嚷|rǎng|to shout|verb|L206
+吃亏|chī kuī|to lose out|verb|L206
+上当|shàng dàng|to be fooled|verb|L206
+看不起|kànbuqǐ|to look down on|verb|L206
+轻视|qīngshì|to belittle|verb|L206
+爱护|àihù|to take good care of|verb|L206
+爱惜|àixī|to cherish; to not waste|verb|L206
+改正|gǎizhèng|to correct|verb|L206
+退步|tuìbù|to fall behind; to get worse|verb|L206
+缩短|suōduǎn|to shorten|verb|L206
+使劲儿|shǐ jìnr|to make an effort; hard|verb|L207
+系领带|jì lǐngdài|to tie a tie|verb|L207
+轮流|lúnliú|to take turns|verb|L207
+提倡|tíchàng|to encourage; to advocate|verb|L207
+启发|qǐfā|to inspire; inspiration|verb|L207
+流传|liúchuán|to be handed down|verb|L207
+振动|zhèndòng|to vibrate|verb|L207
+省略|shěnglüè|to leave out|verb|L207
+过期|guò qī|to expire|verb|L207
+熟练|shúliàn|skilled|adjective|L207
+专心|zhuānxīn|focused|adjective|L207
+自觉|zìjué|conscious; on your own initiative|adjective|L207
+合影|héyǐng|group photo|noun|L207
+光临|guānglín|to grace with your presence|verb|L207
+预报|yùbào|forecast|noun|L207
+空闲|kòngxián|free time; free|noun|L207
+用途|yòngtú|use; purpose|noun|L208
+步骤|bùzhòu|step (in a process)|noun|L208
+零件|língjiàn|part; component|noun|L208
+样式|yàngshì|style; type|noun|L208
+体积|tǐjī|volume (size)|noun|L208
+平方|píngfāng|square (metre)|noun|L208
+立方|lìfāng|cubic (metre)|noun|L208
+厘米|límǐ|centimetre|measure word|L208
+册|cè|volume; copy (of a book)|measure word|L208
+乙|yǐ|B (second in a list)|noun|L208
+丙|bǐng|C (third in a list)|noun|L208
+难看|nánkàn|ugly|adjective|L208
+本领|běnlǐng|skill; ability|noun|L208
+感想|gǎnxiǎng|thoughts; impressions|noun|L208
+国籍|guójí|nationality|noun|L208
+广大|guǎngdà|vast; broad|adjective|L208

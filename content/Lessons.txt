@@ -188,3 +188,24 @@ L186|46|HSK 5 · The World Around Us|186|Everyday and routine|Usual, daily, at f
 L187|46|HSK 5 · The World Around Us|187|Problems and small words|Lacking, lessons, faults, A and D|vocab
 L188|47|HSK 5 · Real-Life Conversations|188|A job interview|Talk about your strengths and the pay|dialogue
 L189|47|HSK 5 · Real-Life Conversations|189|Booking a hotel|Book a room and ask about the details|dialogue
+L190|48|HSK 5 · School and Home|190|School and study|Tests, essays, lectures and idioms|vocab
+L191|48|HSK 5 · School and Home|191|Desk and computer|Keyboard, mouse, charger, glue and scissors|vocab
+L192|48|HSK 5 · School and Home|192|Around the house|Curtains, drawers, chores and spoons|vocab
+L193|48|HSK 5 · School and Home|193|Food and shopping|Vinegar, pears, roast duck, jeans and silk|vocab
+L194|49|HSK 5 · People and Personality|194|Family and others|Uncles, aunts, ancestors and passers-by|vocab
+L195|49|HSK 5 · People and Personality|195|Character|Generous, considerate, naughty and hard-working|vocab
+L196|49|HSK 5 · People and Personality|196|Moods|Ashamed, flustered, impatient and can't bear to|vocab
+L197|49|HSK 5 · People and Personality|197|Talking about things|Ask around, praise, blame, describe and debate|vocab
+L198|50|HSK 5 · Work and Travel|198|Jobs and money|CVs, licences, cheques and exchange rates|vocab
+L199|50|HSK 5 · Work and Travel|199|Getting around|Customs, boarding passes, postcards and temples|vocab
+L200|50|HSK 5 · Work and Travel|200|Nature and the earth|Rainbows, bees, bamboo, dust and disasters|vocab
+L201|50|HSK 5 · Work and Travel|201|Health|Throat, sneezing, catching a cold and ambulances|vocab
+L202|51|HSK 5 · Culture and Time|202|Festivals and fun|New Year's Eve, firecrackers, tai chi and chess|vocab
+L203|51|HSK 5 · Culture and Time|203|When and how fast|Dusk, dynasties, gradually and in a hurry|vocab
+L204|51|HSK 5 · Culture and Time|204|Thinking words|Would rather, all, not necessarily, luckily|vocab
+L205|51|HSK 5 · Culture and Time|205|Describing in depth|Vivid, clever, prosperous, magnificent and dull|vocab
+L206|52|HSK 5 · Final Steps|206|Things people do|Delay, fish, hide, bump into and be fooled|vocab
+L207|52|HSK 5 · Final Steps|207|Getting it right|Take turns, practise, focus and expire|vocab
+L208|52|HSK 5 · Final Steps|208|Sizes and parts|Uses, steps, parts, square metres and centimetres|vocab
+L209|53|HSK 5 · Final Conversations|209|Renting a flat|Talk to a landlord about a flat|dialogue
+L210|53|HSK 5 · Final Conversations|210|Spring Festival|Make plans for Chinese New Year|dialogue

@@ -283,3 +283,41 @@ verb + 下去|Keep going|下去 after a verb means to carry on doing it.|别停�
 最初 … 后来 …|At first, later|最初 sets up how things began, 后来 how they changed.|最初我不喜欢，后来慢慢习惯了。|zuìchū wǒ bù xǐhuan, hòulái mànmàn xíguàn le.|At first I didn't like it, then I slowly got used to it.|L186
 瞎 + verb|Doing it blindly|瞎 before a verb means doing it without thinking: 瞎说, 瞎猜.|你别瞎猜了。|nǐ bié xiā cāi le.|Stop guessing wildly.|L187
 甲, 乙, 丙, 丁|A, B, C, D|甲, 乙, 丙 and 丁 label items in order, like A, B, C and D.|甲队赢了乙队。|jiǎ duì yíng le yǐ duì.|Team A beat Team B.|L187
+考了 + number + 分|Getting a score|考了 + number + 分 says what score you got.|我这次考了九十分。|wǒ zhè cì kǎo le jiǔshí fēn.|I got ninety this time.|L190
+把 + text + 背下来|Learning by heart|把 + text + 背下来 means to memorise it.|老师让我们把这篇课文背下来。|lǎoshī ràng wǒmen bǎ zhè piān kèwén bèi xiàlai.|The teacher told us to learn this text by heart.|L190
+把 A 粘贴到 B|Pasting into|把 + thing + 粘贴到 + place means to paste it there.|把这段话粘贴到文件里。|bǎ zhè duàn huà zhāntiē dào wénjiàn lǐ.|Paste this passage into the document.|L191
+在网上 + verb|Online|在网上 + verb says you do it online.|我常常在网上浏览新闻。|wǒ chángcháng zài wǎngshang liúlǎn xīnwén.|I often browse the news online.|L191
+帮 + person + verb|Helping out|帮 + person + verb means to do it for them.|我帮妈妈做家务。|wǒ bāng māma zuò jiāwù.|I help my mum with the housework.|L192
+把 … 收拾好|Tidying up|把 + place or things + 收拾好 means to tidy it up.|快把房间收拾好！|kuài bǎ fángjiān shōushi hǎo!|Tidy your room, quick!|L192
+verb + 一下|Just a bit|一下 after a verb makes a request softer and shorter.|你尝一下这个菜。|nǐ cháng yíxià zhège cài.|Have a taste of this dish.|L193
+加 + 点儿 + thing|Adding a bit|加点儿 + seasoning asks for a bit more of it.|面里再加点儿醋。|miàn lǐ zài jiā diǎnr cù.|Put a bit more vinegar in the noodles.|L193
+管 A 叫 B|Calling A B|管 + person + 叫 + name says what you call them.|我们管妈妈的哥哥叫舅舅。|wǒmen guǎn māma de gēge jiào jiùjiu.|We call mum's older brother 舅舅.|L194
+对 + person + 孝顺|Good to your parents|对 + parents + 孝顺 means to be devoted to them.|他对爷爷奶奶特别孝顺。|tā duì yéye nǎinai tèbié xiàoshùn.|He's especially good to his grandparents.|L194
+看起来 + adjective|Looks like|看起来 + adjective says how something seems.|他看起来很能干。|tā kàn qǐlai hěn nénggàn.|He looks very capable.|L195
+adjective + 得很|Very|得很 after an adjective means "very" in speech.|这孩子调皮得很。|zhè háizi tiáopí de hěn.|This kid is really naughty.|L195
+舍不得 + verb|Can't bear to|舍不得 + verb means you can't bear to do it, or hate to spend on it.|这件衣服太贵，我舍不得买。|zhè jiàn yīfu tài guì, wǒ shěbude mǎi.|This is too expensive, I can't bring myself to buy it.|L196
+怪不得 …|No wonder|怪不得 is a spoken way to say "no wonder".|下雪了，怪不得这么冷。|xià xuě le, guàibude zhème lěng.|It's snowing, no wonder it's so cold.|L196
+向 + person + 打听|Asking around|向 + person + 打听 + thing means to ask them about it.|我向邻居打听了一下。|wǒ xiàng línjū dǎting le yíxià.|I asked the neighbours about it.|L197
+替 + person + verb|On someone's behalf|替 + person + verb means to do it for them, in their place.|请替我向你父母问好。|qǐng tì wǒ xiàng nǐ fùmǔ wèn hǎo.|Please say hello to your parents for me.|L197
+跟 + person + 打交道|Dealing with people|跟 + person + 打交道 means to deal with them.|我的工作每天都要跟客户打交道。|wǒ de gōngzuò měitiān dōu yào gēn kèhù dǎ jiāodao.|My job means dealing with clients every day.|L198
+一 + verb + 就是 + time|For a long time|一 + verb + 就是 + time stresses how long it went on.|他在这儿一干就是十年。|tā zài zhèr yí gàn jiù shì shí nián.|He's worked here for ten whole years.|L198
+顺便 + verb|While you're at it|顺便 + verb means to do it on the way, at the same time.|去邮局的时候顺便帮我买个信封。|qù yóujú de shíhou shùnbiàn bāng wǒ mǎi ge xìnfēng.|While you're at the post office, buy me an envelope.|L199
+往返 A 和 B|Return trip|往返 + two places describes a round trip between them.|往返北京和上海的票多少钱？|wǎngfǎn Běijīng hé Shànghǎi de piào duōshao qián?|How much is a return ticket between Beijing and Shanghai?|L199
+由 A 变成 B|Turning into|由 A 变成 B says A turned into B.|冰由固体变成了液体。|bīng yóu gùtǐ biàn chéng le yètǐ.|The ice turned from a solid into a liquid.|L200
+… 化|-ise, -ify|化 after a word means to turn into that state: 现代化, 融化.|城市越来越现代化了。|chéngshì yuè lái yuè xiàndàihuà le.|The city is getting more and more modern.|L200
+着 + 凉 / 急|Catching|着 (zháo) with 凉 or 急 means to catch a cold or get anxious.|别着急，慢慢说。|bié zháo jí, mànmàn shuō.|Don't worry, take your time.|L201
+得了 + illness|Getting ill|得了 (dé le) + illness says someone caught it.|他得了重感冒。|tā dé le zhòng gǎnmào.|He's got a bad cold.|L201
+过 + festival|Celebrating|过 + festival means to celebrate or spend it.|你们怎么过春节？|nǐmen zěnme guò Chūnjié?|How do you celebrate Spring Festival?|L202
+每逢 + occasion|Every time|每逢 + festival or occasion means "every time it comes round".|每逢过年，大家都放鞭炮。|měi féng guò nián, dàjiā dōu fàng biānpào.|Every New Year, everyone sets off firecrackers.|L202
+再三 + verb|Again and again|再三 before a verb means repeatedly.|妈妈再三嘱咐我要注意安全。|māma zàisān zhǔfù wǒ yào zhùyì ānquán.|Mum kept telling me to be careful.|L203
+照常 + verb|As usual|照常 + verb means it goes on as normal.|下雨了，比赛照常进行。|xià yǔ le, bǐsài zhàocháng jìnxíng.|It's raining, but the match goes ahead as usual.|L203
+宁可 … 也不 …|Would rather|宁可 A 也不 B means you'd rather do A than B.|我宁可走路，也不坐他的车。|wǒ nìngkě zǒu lù, yě bú zuò tā de chē.|I'd rather walk than ride in his car.|L204
+凡是 … 都 …|All that|凡是 + group + 都 says everything in that group is the same.|凡是去过那儿的人都说好。|fánshì qù guo nàr de rén dōu shuō hǎo.|Everyone who's been there says it's great.|L204
+adjective + 而 + adjective|And yet|而 links two adjectives in formal speech.|这个设计简单而实用。|zhège shèjì jiǎndān ér shíyòng.|This design is simple and practical.|L205
+很有 + noun|Having a lot of|很有 + noun means to have plenty of that quality.|她的爷爷很有学问。|tā de yéye hěn yǒu xuéwen.|Her grandfather is very learned.|L205
+上 + person + 的当|Being fooled by|上了 + person + 的当 means you were fooled by them.|我上了他的当。|wǒ shàng le tā de dàng.|I fell for his trick.|L206
+看不起 + person|Looking down on|看不起 + person means to look down on them.|别看不起别人。|bié kànbuqǐ biérén.|Don't look down on other people.|L206
+轮流 + verb|Taking turns|轮流 + verb means people take turns doing it.|我们轮流开车。|wǒmen lúnliú kāi chē.|We take turns driving.|L207
+使劲儿 + verb|With all your might|使劲儿 + verb means doing it hard.|他使劲儿推门。|tā shǐ jìnr tuī mén.|He pushed the door hard.|L207
+长 / 宽 / 高 + number + 厘米|Measurements|长, 宽 or 高 + number + 厘米 gives a size.|这张桌子长一百二十厘米。|zhè zhāng zhuōzi cháng yìbǎi èrshí límǐ.|This table is 120 centimetres long.|L208
+number + 平方米|Square metres|number + 平方米 gives an area.|我的公寓有六十平方米。|wǒ de gōngyù yǒu liùshí píngfāngmǐ.|My flat is sixty square metres.|L208
