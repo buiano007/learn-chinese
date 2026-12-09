@@ -167,3 +167,19 @@ L102|Changing shoes|5|Assistant|them|有，您试试。|yǒu, nín shìshi.|Yes,
 L102|Changing shoes|6|You|me|这双正合适。|zhè shuāng zhèng héshì.|This pair fits perfectly.
 L102|Changing shoes|7|Assistant|them|请把小票给我。|qǐng bǎ xiǎopiào gěi wǒ.|Please give me the receipt.
 L102|Changing shoes|8|You|me|给您。你们的服务真好！|gěi nín. nǐmen de fúwù zhēn hǎo!|Here you go. Your service is great!
+L123|Renting a flat|1|Agent|them|这套房子怎么样？|zhè tào fángzi zěnmeyàng?|What do you think of this flat?
+L123|Renting a flat|2|You|me|挺好的。房租一个月多少钱？|tǐng hǎo de. fángzū yí ge yuè duōshao qián?|It's quite nice. How much is the rent a month?
+L123|Renting a flat|3|Agent|them|三千五，包括水电费。|sānqiān wǔ, bāokuò shuǐdiànfèi.|3,500, including water and electricity.
+L123|Renting a flat|4|You|me|周围安全吗？|zhōuwéi ānquán ma?|Is the area safe?
+L123|Renting a flat|5|Agent|them|很安全，附近还有超市和地铁站。|hěn ānquán, fùjìn hái yǒu chāoshì hé dìtiězhàn.|Very safe, and there's a supermarket and a metro station nearby.
+L123|Renting a flat|6|You|me|能不能便宜一点儿？|néng bu néng piányi yìdiǎnr?|Could it be a bit cheaper?
+L123|Renting a flat|7|Agent|them|如果你租一年，可以算你三千三。|rúguǒ nǐ zū yì nián, kěyǐ suàn nǐ sānqiān sān.|If you rent for a year, I can make it 3,300.
+L123|Renting a flat|8|You|me|好，我考虑一下，明天给你打电话。|hǎo, wǒ kǎolǜ yíxià, míngtiān gěi nǐ dǎ diànhuà.|OK, let me think it over. I'll call you tomorrow.
+L124|The lost phone|1|You|me|不好了，我的手机丢了！|bù hǎo le, wǒ de shǒujī diū le!|Oh no, I've lost my phone!
+L124|The lost phone|2|Friend|them|别着急。你最后一次用是在哪儿？|bié zháojí. nǐ zuìhòu yí cì yòng shì zài nǎr?|Don't panic. Where did you last use it?
+L124|The lost phone|3|You|me|在咖啡馆，我给妈妈打了个电话。|zài kāfēiguǎn, wǒ gěi māma dǎ le ge diànhuà.|At the café. I called my mum.
+L124|The lost phone|4|Friend|them|我们回去找找。也许留在桌子上了。|wǒmen huíqù zhǎozhao. yěxǔ liú zài zhuōzi shang le.|Let's go back and look. Maybe you left it on the table.
+L124|The lost phone|5|Waiter|them|你们是在找这个手机吗？|nǐmen shì zài zhǎo zhège shǒujī ma?|Are you looking for this phone?
+L124|The lost phone|6|You|me|对！原来在这儿！|duì! yuánlái zài zhèr!|Yes! So that's where it was!
+L124|The lost phone|7|Waiter|them|刚才有人交给我们的。|gāngcái yǒu rén jiāo gěi wǒmen de.|Someone just handed it in.
+L124|The lost phone|8|You|me|太感谢你们了！|tài gǎnxiè nǐmen le!|Thank you so much!

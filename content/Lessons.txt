@@ -101,3 +101,25 @@ L99|22|HSK 4 · People and Feelings|99|Feelings|Excited, moved, disappointed and
 L100|23|HSK 4 · Real Conversations|100|The delayed flight|Find out what's happening and change plans|dialogue
 L101|23|HSK 4 · Real Conversations|101|A job interview|Introduce yourself and answer questions|dialogue
 L102|23|HSK 4 · Real Conversations|102|Changing shoes|Swap something that doesn't fit|dialogue
+L103|24|HSK 4 · Linking Ideas|103|Not only, but, even|Add, contrast and list ideas|vocab
+L104|24|HSK 4 · Linking Ideas|104|If, since, so|Conditions, reasons and results|vocab
+L105|24|HSK 4 · Linking Ideas|105|How it turned out|At first, later, suddenly and sure enough|vocab
+L106|24|HSK 4 · Linking Ideas|106|How sure are you?|Probably, definitely, at least and quite|vocab
+L107|25|HSK 4 · Everyday Actions|107|Moving things|Push, pull, throw, drop and post|vocab
+L108|25|HSK 4 · Everyday Actions|108|Daily life|Renting, fixing, saving and enough|vocab
+L109|25|HSK 4 · Everyday Actions|109|Rules and safety|Safe, allowed, forbidden and more measure words|vocab
+L110|25|HSK 4 · Everyday Actions|110|Numbers and amounts|Fractions, all, each and going up or down|vocab
+L111|26|HSK 4 · Talking and Thinking|111|Saying things|Explain, report, remind and give your view|vocab
+L112|26|HSK 4 · Talking and Thinking|112|Sorry and thanks|Apologise, forgive, praise and refuse|vocab
+L113|26|HSK 4 · Talking and Thinking|113|Thinking it over|Consider, guess, doubt and trust|vocab
+L114|26|HSK 4 · Talking and Thinking|114|People and life|Age, attitude, stress and respect|vocab
+L115|27|HSK 4 · Work and Society|115|Getting things done|Carry on, give up, organise and provide|vocab
+L116|27|HSK 4 · Work and Society|116|Pros and cons|Benefits, weaknesses, methods and conditions|vocab
+L117|27|HSK 4 · Work and Society|117|Doing it right|Correct, strict, detailed and smooth|vocab
+L118|27|HSK 4 · Work and Society|118|Society and the world|Economy, law, science and business|vocab
+L119|28|HSK 4 · Getting Better|119|Learning and progress|Fluent, worth it, again and habits|vocab
+L120|28|HSK 4 · Getting Better|120|Time and plans|Future, holidays, signing up and wasting time|vocab
+L121|28|HSK 4 · Getting Better|121|Useful verbs|Include, protect, adapt and lack|vocab
+L122|28|HSK 4 · Getting Better|122|Handy words|Small words you'll hear every day|vocab
+L123|29|HSK 4 · More Conversations|123|Renting a flat|Ask about rent, safety and a better price|dialogue
+L124|29|HSK 4 · More Conversations|124|The lost phone|Retrace your steps and get it back|dialogue

@@ -920,3 +920,342 @@ hanzi|pinyin|meaning|part_of_speech|lesson_id
 可怜|kělián|poor; pitiful|adjective|L99
 羡慕|xiànmù|to envy|verb|L99
 讨厌|tǎoyàn|to hate; annoying|verb|L99
+不但|bùdàn|not only|conjunction|L103
+不仅|bùjǐn|not only|conjunction|L103
+并且|bìngqiě|and also|conjunction|L103
+而|ér|and; but (formal)|conjunction|L103
+不过|búguò|but; however|conjunction|L103
+可是|kěshì|but|conjunction|L103
+然而|rán'ér|however|conjunction|L103
+却|què|but; yet|adverb|L103
+甚至|shènzhì|even|adverb|L103
+另外|lìngwài|in addition; other|conjunction|L103
+首先|shǒuxiān|first of all|adverb|L103
+其次|qícì|secondly; next|pronoun|L103
+其中|qízhōng|among them|noun|L103
+例如|lìrú|for example|verb|L103
+尤其|yóuqí|especially|adverb|L103
+与|yǔ|and; with (formal)|conjunction|L103
+连|lián|even|preposition|L103
+否则|fǒuzé|otherwise|conjunction|L104
+即使|jíshǐ|even if|conjunction|L104
+既然|jìrán|since (it's the case)|conjunction|L104
+尽管|jǐnguǎn|even though|conjunction|L104
+无论|wúlùn|no matter|conjunction|L104
+只要|zhǐyào|as long as|conjunction|L104
+由于|yóuyú|because of|preposition|L104
+因此|yīncǐ|therefore|conjunction|L104
+于是|yúshì|so; then|conjunction|L104
+结果|jiéguǒ|result; as a result|noun|L104
+原因|yuányīn|reason|noun|L104
+目的|mùdì|aim; purpose|noun|L104
+来得及|láidejí|there's still time|verb|L104
+来不及|láibují|too late|verb|L104
+只好|zhǐhǎo|to have to; can only|adverb|L104
+千万|qiānwàn|be sure to|adverb|L104
+难道|nándào|surely … not? (in questions)|adverb|L104
+本来|běnlái|originally; at first|adverb|L105
+原来|yuánlái|so it turns out; original|adverb|L105
+后来|hòulái|later; afterwards|noun|L105
+当时|dāngshí|at that time|noun|L105
+果然|guǒrán|sure enough|adverb|L105
+竟然|jìngrán|unexpectedly; actually|adverb|L105
+到底|dàodǐ|after all; on earth|adverb|L105
+究竟|jiūjìng|actually; on earth|adverb|L105
+忽然|hūrán|suddenly|adverb|L105
+仍然|réngrán|still|adverb|L105
+从来|cónglái|always; ever (从来不 = never)|adverb|L105
+刚刚|gānggāng|just (now)|adverb|L105
+逐渐|zhújiàn|gradually|adverb|L105
+随着|suízhe|along with|preposition|L105
+往往|wǎngwǎng|often; usually|adverb|L105
+偶尔|ǒu'ěr|occasionally|adverb|L105
+平时|píngshí|usually; normally|noun|L105
+大概|dàgài|probably; about|adverb|L106
+大约|dàyuē|about; roughly|adverb|L106
+也许|yěxǔ|perhaps|adverb|L106
+恐怕|kǒngpà|I'm afraid; probably|adverb|L106
+估计|gūjì|to estimate; to reckon|verb|L106
+肯定|kěndìng|definitely|adverb|L106
+确实|quèshí|really; indeed|adverb|L106
+实在|shízài|really; honestly|adverb|L106
+差不多|chàbuduō|almost; about the same|adverb|L106
+至少|zhìshǎo|at least|adverb|L106
+完全|wánquán|completely|adverb|L106
+十分|shífēn|very|adverb|L106
+极其|jíqí|extremely|adverb|L106
+稍微|shāowēi|slightly|adverb|L106
+挺|tǐng|quite; rather|adverb|L106
+真正|zhēnzhèng|real; genuine|adjective|L106
+正好|zhènghǎo|just right; as it happens|adverb|L106
+抱|bào|to hold; to hug|verb|L107
+抬|tái|to lift|verb|L107
+拉|lā|to pull|verb|L107
+推|tuī|to push|verb|L107
+扔|rēng|to throw|verb|L107
+挂|guà|to hang|verb|L107
+掉|diào|to fall; to drop|verb|L107
+丢|diū|to lose|verb|L107
+敲|qiāo|to knock|verb|L107
+撞|zhuàng|to bump into|verb|L107
+取|qǔ|to take; to withdraw (money)|verb|L107
+寄|jì|to send by post|verb|L107
+交|jiāo|to hand in; to make (friends)|verb|L107
+收|shōu|to receive|verb|L107
+留|liú|to leave (behind); to stay|verb|L107
+剩|shèng|to be left over|verb|L107
+弄|nòng|to do; to make (casual)|verb|L107
+生活|shēnghuó|life; to live|noun|L108
+租|zū|to rent|verb|L108
+省|shěng|to save; province|verb|L108
+修|xiū|to repair|verb|L108
+干|gàn|to do (casual)|verb|L108
+算|suàn|to count; to count as|verb|L108
+够|gòu|enough|adjective|L108
+满|mǎn|full|adjective|L108
+破|pò|broken; torn|adjective|L108
+断|duàn|to break (snap)|verb|L108
+亮|liàng|bright|adjective|L108
+轻|qīng|light (not heavy)|adjective|L108
+深|shēn|deep; dark (colour)|adjective|L108
+圆|yuán|round|adjective|L108
+底|dǐ|bottom; end (of a month or year)|noun|L108
+刀|dāo|knife|noun|L108
+火|huǒ|fire|noun|L108
+安全|ānquán|safe; safety|adjective|L109
+危险|wēixiǎn|dangerous|adjective|L109
+热闹|rènao|lively; bustling|adjective|L109
+禁止|jìnzhǐ|to forbid|verb|L109
+允许|yǔnxǔ|to allow|verb|L109
+规定|guīdìng|rule; to set (a rule)|noun|L109
+限制|xiànzhì|to limit; limit|verb|L109
+排列|páiliè|to arrange in order|verb|L109
+顺序|shùnxù|order; sequence|noun|L109
+集合|jíhé|to gather; to meet up|verb|L109
+群|qún|group; crowd|measure word|L109
+座|zuò|(for buildings, mountains, bridges)|measure word|L109
+台|tái|(for machines)|measure word|L109
+场|chǎng|(for games, shows, rain)|measure word|L109
+顿|dùn|(for meals)|measure word|L109
+遍|biàn|time (from start to finish)|measure word|L109
+倍|bèi|times; -fold|measure word|L109
+数量|shùliàng|amount; quantity|noun|L110
+数字|shùzì|number; digit|noun|L110
+亿|yì|hundred million|number|L110
+分之|fēnzhī|(in fractions: 三分之一 = one third)|other|L110
+部分|bùfen|part|noun|L110
+全部|quánbù|all; whole|noun|L110
+所有|suǒyǒu|all|adjective|L110
+一切|yíqiè|everything|pronoun|L110
+各|gè|each; every|pronoun|L110
+任何|rènhé|any|pronoun|L110
+无|wú|without; no|verb|L110
+增加|zēngjiā|to increase|verb|L110
+增长|zēngzhǎng|to grow|verb|L110
+减少|jiǎnshǎo|to reduce|verb|L110
+降低|jiàngdī|to lower|verb|L110
+超过|chāoguò|to exceed|verb|L110
+扩大|kuòdà|to expand|verb|L110
+表达|biǎodá|to express|verb|L111
+解释|jiěshì|to explain|verb|L111
+说明|shuōmíng|to explain; to show|verb|L111
+谈|tán|to talk|verb|L111
+对话|duìhuà|dialogue; conversation|noun|L111
+交流|jiāoliú|to exchange; to communicate|verb|L111
+访问|fǎngwèn|to visit (formally); to interview|verb|L111
+报道|bàodào|to report; news report|verb|L111
+广播|guǎngbō|broadcast; radio|noun|L111
+广告|guǎnggào|advert|noun|L111
+消息|xiāoxi|news|noun|L111
+意见|yìjiàn|opinion; complaint|noun|L111
+看法|kànfǎ|view; opinion|noun|L111
+主意|zhǔyi|idea|noun|L111
+提醒|tíxǐng|to remind|verb|L111
+打扰|dǎrǎo|to disturb|verb|L111
+吵|chǎo|noisy; to quarrel|adjective|L111
+抱歉|bàoqiàn|sorry|adjective|L112
+道歉|dào qiàn|to apologise|verb|L112
+原谅|yuánliàng|to forgive|verb|L112
+误会|wùhuì|misunderstanding; to misunderstand|noun|L112
+感谢|gǎnxiè|to thank|verb|L112
+表扬|biǎoyáng|to praise|verb|L112
+批评|pīpíng|to criticise|verb|L112
+鼓励|gǔlì|to encourage|verb|L112
+拒绝|jùjué|to refuse|verb|L112
+接受|jiēshòu|to accept|verb|L112
+反对|fǎnduì|to oppose|verb|L112
+支持|zhīchí|to support|verb|L112
+骗|piàn|to deceive; to lie to|verb|L112
+故意|gùyì|on purpose|adverb|L112
+麻烦|máfan|trouble; to bother|adjective|L112
+干杯|gān bēi|cheers!|verb|L112
+受不了|shòubuliǎo|can't stand|verb|L112
+考虑|kǎolǜ|to consider|verb|L113
+判断|pànduàn|to judge|verb|L113
+理解|lǐjiě|to understand|verb|L113
+猜|cāi|to guess|verb|L113
+感觉|gǎnjué|to feel; feeling|verb|L113
+印象|yìnxiàng|impression|noun|L113
+回忆|huíyì|memory; to recall|noun|L113
+梦|mèng|dream|noun|L113
+理想|lǐxiǎng|ideal; dream (goal)|noun|L113
+怀疑|huáiyí|to doubt; to suspect|verb|L113
+信任|xìnrèn|to trust|verb|L113
+信心|xìnxīn|confidence|noun|L113
+同情|tóngqíng|to sympathise; sympathy|verb|L113
+精神|jīngshén|spirit; mind|noun|L113
+主动|zhǔdòng|on your own initiative|adjective|L113
+冷静|lěngjìng|calm|adjective|L113
+得意|déyì|pleased with yourself|adjective|L113
+感情|gǎnqíng|feelings; emotion|noun|L114
+流泪|liú lèi|to shed tears|verb|L114
+尊重|zūnzhòng|to respect|verb|L114
+态度|tàidu|attitude|noun|L114
+性别|xìngbié|gender|noun|L114
+年龄|niánlíng|age|noun|L114
+民族|mínzú|ethnic group; nation|noun|L114
+出生|chūshēng|to be born|verb|L114
+成熟|chéngshú|mature|adjective|L114
+有趣|yǒuqù|interesting; fun|adjective|L114
+厉害|lìhai|amazing; severe|adjective|L114
+辛苦|xīnkǔ|hard; tiring|adjective|L114
+轻松|qīngsōng|relaxed; easy|adjective|L114
+可惜|kěxī|it's a pity|adjective|L114
+压力|yālì|pressure; stress|noun|L114
+力气|lìqi|strength|noun|L114
+穷|qióng|poor|adjective|L114
+进行|jìnxíng|to carry out|verb|L115
+继续|jìxù|to continue|verb|L115
+坚持|jiānchí|to keep at it|verb|L115
+放弃|fàngqì|to give up|verb|L115
+停止|tíngzhǐ|to stop|verb|L115
+改变|gǎibiàn|to change|verb|L115
+成为|chéngwéi|to become|verb|L115
+获得|huòdé|to gain; to win|verb|L115
+积累|jīlěi|to build up|verb|L115
+举办|jǔbàn|to hold (an event)|verb|L115
+组织|zǔzhī|to organise; organisation|verb|L115
+管理|guǎnlǐ|to manage|verb|L115
+责任|zérèn|responsibility|noun|L115
+提供|tígōng|to provide|verb|L115
+使用|shǐyòng|to use|verb|L115
+代替|dàitì|to replace|verb|L115
+代表|dàibiǎo|to represent; representative|verb|L115
+效果|xiàoguǒ|effect; result|noun|L116
+好处|hǎochu|benefit|noun|L116
+优点|yōudiǎn|strength; good point|noun|L116
+缺点|quēdiǎn|weakness; drawback|noun|L116
+特点|tèdiǎn|feature|noun|L116
+区别|qūbié|difference|noun|L116
+重点|zhòngdiǎn|key point|noun|L116
+关键|guānjiàn|key; crucial|noun|L116
+方法|fāngfǎ|method|noun|L116
+方面|fāngmiàn|aspect; side|noun|L116
+条件|tiáojiàn|condition|noun|L116
+情况|qíngkuàng|situation|noun|L116
+过程|guòchéng|process|noun|L116
+能力|nénglì|ability|noun|L116
+经验|jīngyàn|experience (skill)|noun|L116
+经历|jīnglì|experience (things you've been through)|noun|L116
+基础|jīchǔ|foundation; basis|noun|L116
+正确|zhèngquè|correct|adjective|L117
+准确|zhǔnquè|accurate|adjective|L117
+正常|zhèngcháng|normal|adjective|L117
+正式|zhèngshì|formal; official|adjective|L117
+严格|yángé|strict|adjective|L117
+严重|yánzhòng|serious|adjective|L117
+详细|xiángxì|detailed|adjective|L117
+仔细|zǐxì|careful|adjective|L117
+整齐|zhěngqí|neat; tidy|adjective|L117
+复杂|fùzá|complicated|adjective|L117
+普遍|pǔbiàn|common; widespread|adjective|L117
+直接|zhíjiē|direct|adjective|L117
+及时|jíshí|in time; timely|adjective|L117
+顺利|shùnlì|smooth; without problems|adjective|L117
+合适|héshì|suitable; right|adjective|L117
+适合|shìhé|to suit|verb|L117
+符合|fúhé|to match; to meet (rules)|verb|L117
+社会|shèhuì|society|noun|L118
+经济|jīngjì|economy|noun|L118
+法律|fǎlǜ|law|noun|L118
+国际|guójì|international|adjective|L118
+市场|shìchǎng|market|noun|L118
+做生意|zuò shēngyi|to do business|verb|L118
+富|fù|rich|adjective|L118
+技术|jìshù|technology; skill|noun|L118
+科学|kēxué|science|noun|L118
+现代|xiàndài|modern|noun|L118
+世纪|shìjì|century|noun|L118
+地球|dìqiú|the Earth|noun|L118
+亚洲|Yàzhōu|Asia|noun|L118
+艺术|yìshù|art|noun|L118
+著名|zhùmíng|famous|adjective|L118
+调查|diàochá|to investigate; survey|verb|L118
+发展|fāzhǎn|to develop; development|verb|L118
+流利|liúlì|fluent|adjective|L119
+流行|liúxíng|popular; in fashion|adjective|L119
+内容|nèiróng|content|noun|L119
+范围|fànwéi|scope; range|noun|L119
+内|nèi|inside; within|noun|L119
+反映|fǎnyìng|to reflect|verb|L119
+引起|yǐnqǐ|to cause|verb|L119
+吸引|xīyǐn|to attract|verb|L119
+证明|zhèngmíng|to prove|verb|L119
+总结|zǒngjié|to sum up|verb|L119
+养成|yǎngchéng|to form (a habit)|verb|L119
+重视|zhòngshì|to value; to take seriously|verb|L119
+重新|chóngxīn|again; from the start|adverb|L119
+专门|zhuānmén|specially|adverb|L119
+值得|zhíde|to be worth|verb|L119
+高级|gāojí|advanced; high-level|adjective|L119
+作者|zuòzhě|author|noun|L119
+将来|jiānglái|future|noun|L120
+永远|yǒngyuǎn|forever|adverb|L120
+暂时|zànshí|for now; temporarily|adjective|L120
+最后|zuìhòu|finally; last|noun|L120
+最好|zuìhǎo|had better; best|adverb|L120
+寒假|hánjià|winter holiday|noun|L120
+放暑假|fàng shǔjià|to start the summer holiday|verb|L120
+报名|bào míng|to sign up|verb|L120
+活动|huódòng|activity; event|noun|L120
+节约|jiéyuē|to save (resources)|verb|L120
+浪费|làngfèi|to waste|verb|L120
+发生|fāshēng|to happen|verb|L120
+往|wǎng|towards|preposition|L120
+由|yóu|by; from|preposition|L120
+当|dāng|when; to serve as|preposition|L120
+指|zhǐ|to point at; to mean|verb|L120
+顺便|shùnbiàn|on the way; while you're at it|adverb|L120
+按照|ànzhào|according to|preposition|L121
+包括|bāokuò|to include|verb|L121
+保护|bǎohù|to protect|verb|L121
+保证|bǎozhèng|to guarantee; to promise|verb|L121
+通过|tōngguò|through; to pass|preposition|L121
+受到|shòudào|to receive (praise, help)|verb|L121
+适应|shìyìng|to adapt; to get used to|verb|L121
+熟悉|shúxī|familiar|adjective|L121
+缺少|quēshǎo|to lack|verb|L121
+制造|zhìzào|to make; to manufacture|verb|L121
+组成|zǔchéng|to make up|verb|L121
+积极|jījí|positive; active|adjective|L121
+实际|shíjì|actual; reality|adjective|L121
+困难|kùnnan|difficulty; difficult|noun|L121
+共同|gòngtóng|common; together|adjective|L121
+相反|xiāngfǎn|opposite; on the contrary|adjective|L121
+动作|dòngzuò|movement; action|noun|L122
+丰富|fēngfù|rich; plentiful|adjective|L122
+份|fèn|portion; copy|measure word|L122
+工具|gōngjù|tool|noun|L122
+光|guāng|light; only; used up|noun|L122
+假|jiǎ|fake; false|adjective|L122
+速度|sùdù|speed|noun|L122
+随便|suíbiàn|as you like; casual|adverb|L122
+响|xiǎng|loud; to ring|verb|L122
+行|xíng|OK; will do|verb|L122
+许多|xǔduō|many|number|L122
+呀|ya|(softer form of 啊)|particle|L122
+以|yǐ|with; in order to|preposition|L122
+之|zhī|of (formal)|particle|L122
+自然|zìrán|nature; natural|noun|L122
+起来|qǐlái|to get up|verb|L122
+暗|àn|dark; dim|adjective|L122

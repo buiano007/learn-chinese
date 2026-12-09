@@ -125,3 +125,43 @@ verb + 错 / 对|Getting it wrong or right|写错 means to write it wrong. 做�
 不太 + adjective|Not very|不太 makes a negative softer.|他不太爱说话。|tā bú tài ài shuō huà.|He doesn't talk much.|L98
 让 + person + feeling|Making someone feel|让 + person + a feeling word says something makes them feel that way.|这个消息让我很吃惊。|zhège xiāoxi ràng wǒ hěn chī jīng.|This news surprised me.|L99
 让人 + feeling|Makes you feel|让人 + a feeling word means "makes you feel".|这部电影真让人感动。|zhè bù diànyǐng zhēn ràng rén gǎndòng.|This film is really moving.|L99
+不仅 … 还 / 也 …|Not only … but also|不仅 works like 不但. Follow it with 还 or 也 in the second part.|她不仅漂亮，还很聪明。|tā bùjǐn piàoliang, hái hěn cōngming.|She's not only pretty but also clever.|L103
+连 … 都 / 也 …|Even|连 + the surprising item + 都 or 也 means "even".|他忙得连饭都没吃。|tā máng de lián fàn dōu méi chī.|He was so busy he didn't even eat.|L103
+只要 … 就 …|As long as|只要 gives a condition that's enough, 就 gives the result.|只要不下雨，我们就去爬山。|zhǐyào bú xià yǔ, wǒmen jiù qù pá shān.|As long as it doesn't rain, we'll go hiking.|L104
+即使 … 也 …|Even if|即使 gives a situation, 也 says the result won't change.|即使很累，我也要学习。|jíshǐ hěn lèi, wǒ yě yào xuéxí.|Even if I'm tired, I'll still study.|L104
+本来 … 后来 …|At first, but later|本来 says what was planned or true at first, 后来 what happened later.|我本来想坐飞机，后来坐了火车。|wǒ běnlái xiǎng zuò fēijī, hòulái zuò le huǒchē.|I was going to fly, but in the end I took the train.|L105
+竟然|Surprise!|竟然 before the verb shows something is surprising.|他竟然忘了自己的生日。|tā jìngrán wàng le zìjǐ de shēngrì.|He actually forgot his own birthday.|L105
+恐怕 …|I'm afraid|恐怕 softens bad news or a guess.|恐怕他今天不能来了。|kǒngpà tā jīntiān bù néng lái le.|I'm afraid he can't come today.|L106
+至少 + amount|At least|Put 至少 before an amount.|去机场至少要一个小时。|qù jīchǎng zhìshǎo yào yí ge xiǎoshí.|It takes at least an hour to get to the airport.|L106
+verb + 掉|Getting rid of|掉 after a verb means it's gone: 扔掉, 忘掉, 卖掉.|我把旧衣服都扔掉了。|wǒ bǎ jiù yīfu dōu rēng diào le.|I threw away all my old clothes.|L107
+把 + thing + 寄给 + person|Sending to someone|Use 把 + thing + 寄给 or 交给 + person.|我把礼物寄给了妈妈。|wǒ bǎ lǐwù jì gěi le māma.|I posted the present to my mum.|L107
+够 + verb|Enough to|够 before a verb says there's enough to do it.|钱不够买房子。|qián bú gòu mǎi fángzi.|There isn't enough money to buy a house.|L108
+算 …|Counts as|算 means "counts as" or "is considered".|今天不算冷。|jīntiān bú suàn lěng.|Today isn't really cold.|L108
+顿, 场 and 遍|More measure words|顿 for meals, 场 for games and shows, 遍 for doing something from start to finish.|这部电影我看了三遍。|zhè bù diànyǐng wǒ kàn le sān biàn.|I've watched this film three times.|L109
+禁止 + verb|Not allowed|禁止 on signs means something is forbidden.|这里禁止停车。|zhèlǐ jìnzhǐ tíng chē.|No parking here.|L109
+A 分之 B|Fractions|Say the bottom number first: 三分之一 is one third, 百分之五十 is 50%.|百分之八十的人同意。|bǎi fēnzhī bāshí de rén tóngyì.|80% of people agree.|L110
+增加了 + amount|Going up by|After 增加 or 减少, 了 + an amount says by how much.|学生增加了一倍。|xuésheng zēngjiā le yí bèi.|The number of students has doubled.|L110
+向 + person + verb|To someone|向 + person goes before verbs like 解释, 介绍 and 道歉.|我向老师解释了原因。|wǒ xiàng lǎoshī jiěshì le yuányīn.|I explained the reason to the teacher.|L111
+打扰一下|Excuse me|打扰一下 is a polite way to interrupt or ask a stranger.|打扰一下，这儿有人吗？|dǎrǎo yíxià, zhèr yǒu rén ma?|Excuse me, is anyone sitting here?|L111
+受不了|Can't stand it|verb + 不了 means you can't. 受不了 means you can't stand it.|这么热，我受不了了。|zhème rè, wǒ shòubuliǎo le.|It's so hot, I can't stand it.|L112
+不是故意的|Not on purpose|是 … 的 with 故意 says whether you meant to do it.|对不起，我不是故意的。|duìbuqǐ, wǒ bú shì gùyì de.|Sorry, I didn't mean to.|L112
+既然 … 就 …|Since that's so|既然 gives a known fact, 就 gives what follows from it.|既然你累了，就早点儿睡吧。|jìrán nǐ lèi le, jiù zǎo diǎnr shuì ba.|Since you're tired, go to bed early.|L113
+想起来 and 想出来|Remembering or thinking up|想起来 means to remember. 想出来 means to come up with.|我想起来了，他叫小王。|wǒ xiǎng qǐlái le, tā jiào Xiǎo Wáng.|I remember now, he's called Xiao Wang.|L113
+尽管 … 但是 …|Even though|尽管 gives a fact, 但是 or 可是 gives the contrast.|尽管工作很辛苦，但是他很开心。|jǐnguǎn gōngzuò hěn xīnkǔ, dànshì tā hěn kāixīn.|Even though the work is hard, he's happy.|L114
+可惜 …|What a pity|可惜 at the start of a sentence means "unfortunately".|可惜你没来，昨天很热闹。|kěxī nǐ méi lái, zuótiān hěn rènao.|Pity you didn't come, yesterday was lively.|L114
+继续 + verb|Keep going|继续 + verb means to carry on doing it.|休息一下，我们再继续学习。|xiūxi yíxià, wǒmen zài jìxù xuéxí.|Let's rest, then carry on studying.|L115
+成为 + role|Becoming|成为 + a role means to become it.|我想成为一名医生。|wǒ xiǎng chéngwéi yì míng yīshēng.|I want to become a doctor.|L115
+… 的好处是 …|The good thing is|Name the thing, then 的好处是 or 的缺点是 + the point.|骑自行车的好处是又快又便宜。|qí zìxíngchē de hǎochu shì yòu kuài yòu piányi.|The good thing about cycling is it's fast and cheap.|L116
+在 … 方面|When it comes to|在 + area + 方面 means "in that area".|在学习方面，他很努力。|zài xuéxí fāngmiàn, tā hěn nǔlì.|When it comes to studying, he works hard.|L116
+无论 … 都 …|Whatever|无论 is a more formal 不管. Use it with 都.|无论多忙，他都每天锻炼。|wúlùn duō máng, tā dōu měitiān duànliàn.|However busy he is, he exercises every day.|L117
+AABB adjectives|Doubling for emphasis|Some two-character adjectives double each character for emphasis: 整整齐齐, 干干净净, 仔仔细细.|房间收拾得干干净净。|fángjiān shōushi de gān gān jìng jìng.|The room has been tidied spotless.|L117
+由于 … 因此 …|Because of this|由于 gives the cause, 因此 the result. Both are formal.|由于下大雨，因此比赛推迟了。|yóuyú xià dà yǔ, yīncǐ bǐsài tuīchí le.|Because of heavy rain, the match was postponed.|L118
+随着 …|Along with|随着 + a change says something else changes with it.|随着经济发展，人们的生活越来越好。|suízhe jīngjì fāzhǎn, rénmen de shēnghuó yuè lái yuè hǎo.|As the economy grows, life keeps getting better.|L118
+值得 + verb|Worth doing|值得 + verb means it's worth doing.|这个地方值得去看看。|zhège dìfang zhíde qù kànkan.|This place is worth a visit.|L119
+重新 + verb|Starting over|重新 before a verb means to do it again from the start.|写错了，我重新写一遍。|xiě cuò le, wǒ chóngxīn xiě yí biàn.|I got it wrong, I'll write it again.|L119
+当 … 的时候|When|当 at the start and 的时候 at the end mean "when".|当我到家的时候，天已经黑了。|dāng wǒ dào jiā de shíhou, tiān yǐjīng hēi le.|When I got home, it was already dark.|L120
+最好 + verb|You'd better|最好 + verb gives advice.|你最好带把伞。|nǐ zuìhǎo dài bǎ sǎn.|You'd better take an umbrella.|L120
+按照 …|According to|按照 + a plan or rule means "following it".|请按照老师说的做。|qǐng ànzhào lǎoshī shuō de zuò.|Please do as the teacher said.|L121
+通过 …|Through|通过 + a way or person means "by means of".|我通过朋友认识了她。|wǒ tōngguò péngyou rènshi le tā.|I met her through a friend.|L121
+… 之一|One of|之一 after a group means "one of them".|长城是中国最有名的地方之一。|Chángchéng shì Zhōngguó zuì yǒumíng de dìfang zhī yī.|The Great Wall is one of the most famous places in China.|L122
+随便 + verb|However you like|随便 + verb means do it however you like.|你随便点吧，我请客。|nǐ suíbiàn diǎn ba, wǒ qǐng kè.|Order whatever you like, it's my treat.|L122

@@ -191,3 +191,63 @@ hanzi|pinyin|meaning|situation|note|lesson_id
 今天我心情很好。|jīntiān wǒ xīnqíng hěn hǎo.|I'm in a good mood today.|HSK 4||L99
 祝你生活愉快！|zhù nǐ shēnghuó yúkuài!|Wishing you a happy life!|HSK 4||L99
 我真羡慕你。|wǒ zhēn xiànmù nǐ.|I really envy you.|HSK 4||L99
+我不仅会说中文，还会写汉字。|wǒ bùjǐn huì shuō Zhōngwén, hái huì xiě Hànzì.|I can not only speak Chinese but also write characters.|HSK 4||L103
+连小孩子都知道。|lián xiǎo háizi dōu zhīdào.|Even little kids know that.|HSK 4||L103
+首先，我想谢谢大家。|shǒuxiān, wǒ xiǎng xièxie dàjiā.|First of all, I'd like to thank everyone.|HSK 4||L103
+只要你努力，就能学好。|zhǐyào nǐ nǔlì, jiù néng xué hǎo.|As long as you work hard, you'll learn it well.|HSK 4||L104
+快点儿，否则来不及了。|kuài diǎnr, fǒuzé láibují le.|Hurry up, or we'll be late.|HSK 4||L104
+千万别忘了！|qiānwàn bié wàng le!|Whatever you do, don't forget!|HSK 4||L104
+原来是你啊！|yuánlái shì nǐ a!|Oh, it's you!|HSK 4||L105
+你到底想去哪儿？|nǐ dàodǐ xiǎng qù nǎr?|Where on earth do you want to go?|HSK 4||L105
+我刚刚到。|wǒ gānggāng dào.|I've only just arrived.|HSK 4||L105
+恐怕要下雨了。|kǒngpà yào xià yǔ le.|I'm afraid it's going to rain.|HSK 4||L106
+差不多了。|chàbuduō le.|That's about it.|HSK 4||L106
+我估计他不来了。|wǒ gūjì tā bù lái le.|I reckon he isn't coming.|HSK 4||L106
+我的手机丢了。|wǒ de shǒujī diū le.|I've lost my phone.|HSK 4||L107
+别把垃圾扔在地上。|bié bǎ lājī rēng zài dì shang.|Don't throw rubbish on the floor.|HSK 4||L107
+有人在敲门。|yǒu rén zài qiāo mén.|Someone's knocking at the door.|HSK 4||L107
+我想租一个房子。|wǒ xiǎng zū yí ge fángzi.|I want to rent a flat.|HSK 4||L108
+你在干什么？|nǐ zài gàn shénme?|What are you doing?|HSK 4||L108
+时间不够了。|shíjiān bú gòu le.|There isn't enough time.|HSK 4||L108
+这里禁止吸烟。|zhèlǐ jìnzhǐ xī yān.|No smoking here.|HSK 4||L109
+晚上一个人出去不太安全。|wǎnshang yí ge rén chūqù bú tài ānquán.|It's not very safe to go out alone at night.|HSK 4||L109
+请按顺序排队。|qǐng àn shùnxù pái duì.|Please queue in order.|HSK 4||L109
+价格降低了一半。|jiàgé jiàngdī le yíbàn.|The price has dropped by half.|HSK 4||L110
+三分之一的学生是外国人。|sān fēnzhī yī de xuésheng shì wàiguó rén.|A third of the students are foreigners.|HSK 4||L110
+人口超过了一亿。|rénkǒu chāoguò le yí yì.|The population is over 100 million.|HSK 4||L110
+打扰一下，请问洗手间在哪儿？|dǎrǎo yíxià, qǐngwèn xǐshǒujiān zài nǎr?|Excuse me, where's the toilet?|HSK 4||L111
+你有什么好主意？|nǐ yǒu shénme hǎo zhǔyi?|Do you have any good ideas?|HSK 4||L111
+别吵了，孩子在睡觉。|bié chǎo le, háizi zài shuì jiào.|Stop making noise, the child is sleeping.|HSK 4||L111
+真抱歉，让你久等了。|zhēn bàoqiàn, ràng nǐ jiǔ děng le.|Sorry to keep you waiting.|HSK 4||L112
+麻烦你帮我一下。|máfan nǐ bāng wǒ yíxià.|Could you give me a hand?|HSK 4||L112
+谢谢你的鼓励。|xièxie nǐ de gǔlì.|Thanks for the encouragement.|HSK 4||L112
+让我考虑一下。|ràng wǒ kǎolǜ yíxià.|Let me think about it.|HSK 4||L113
+你猜猜我是谁。|nǐ cāicai wǒ shì shéi.|Guess who I am.|HSK 4||L113
+我对他的印象很好。|wǒ duì tā de yìnxiàng hěn hǎo.|I have a good impression of him.|HSK 4||L113
+你辛苦了！|nǐ xīnkǔ le!|Thanks for all your hard work!|HSK 4||L114
+我最近压力很大。|wǒ zuìjìn yālì hěn dà.|I've been under a lot of stress lately.|HSK 4||L114
+太可惜了！|tài kěxī le!|What a pity!|HSK 4||L114
+坚持就是胜利。|jiānchí jiù shì shènglì.|Keep going and you'll win.|HSK 4||L115
+别放弃！|bié fàngqì!|Don't give up!|HSK 4||L115
+我们继续吧。|wǒmen jìxù ba.|Let's carry on.|HSK 4||L115
+这个方法效果很好。|zhège fāngfǎ xiàoguǒ hěn hǎo.|This method works well.|HSK 4||L116
+关键是要多练习。|guānjiàn shì yào duō liànxí.|The key is to practise a lot.|HSK 4||L116
+现在情况怎么样？|xiànzài qíngkuàng zěnmeyàng?|How are things now?|HSK 4||L116
+你说得很正确。|nǐ shuō de hěn zhèngquè.|What you said is right.|HSK 4||L117
+这件衣服很适合你。|zhè jiàn yīfu hěn shìhé nǐ.|This outfit suits you.|HSK 4||L117
+一切都很顺利。|yíqiè dōu hěn shùnlì.|Everything went smoothly.|HSK 4||L117
+中国经济发展得很快。|Zhōngguó jīngjì fāzhǎn de hěn kuài.|China's economy is developing fast.|HSK 4||L118
+他在中国做生意。|tā zài Zhōngguó zuò shēngyi.|He does business in China.|HSK 4||L118
+我们去市场买菜吧。|wǒmen qù shìchǎng mǎi cài ba.|Let's go to the market for groceries.|HSK 4||L118
+你的中文说得真流利！|nǐ de Zhōngwén shuō de zhēn liúlì!|Your Chinese is so fluent!|HSK 4||L119
+这本书值得看。|zhè běn shū zhíde kàn.|This book is worth reading.|HSK 4||L119
+现在流行什么歌？|xiànzài liúxíng shénme gē?|What songs are popular now?|HSK 4||L119
+最好早点儿出发。|zuìhǎo zǎo diǎnr chūfā.|Better set off early.|HSK 4||L120
+别浪费时间了。|bié làngfèi shíjiān le.|Stop wasting time.|HSK 4||L120
+发生了什么事？|fāshēng le shénme shì?|What happened?|HSK 4||L120
+我已经适应这里的生活了。|wǒ yǐjīng shìyìng zhèlǐ de shēnghuó le.|I've got used to life here.|HSK 4||L121
+有困难就告诉我。|yǒu kùnnan jiù gàosu wǒ.|Tell me if you run into problems.|HSK 4||L121
+价格包括早饭吗？|jiàgé bāokuò zǎofàn ma?|Does the price include breakfast?|HSK 4||L121
+随便坐。|suíbiàn zuò.|Sit anywhere you like.|HSK 4||L122
+行，没问题。|xíng, méi wèntí.|OK, no problem.|HSK 4||L122
+你的手机响了。|nǐ de shǒujī xiǎng le.|Your phone's ringing.|HSK 4||L122
