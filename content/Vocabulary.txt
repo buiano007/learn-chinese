@@ -375,3 +375,304 @@ hanzi|pinyin|meaning|part_of_speech|lesson_id
 下载|xiàzài|to download|verb|L55
 视频|shìpín|video|noun|L55
 用|yòng|to use|verb|L55
+弟弟|dìdi|younger brother|noun|L61
+哥哥|gēge|older brother|noun|L61
+姐姐|jiějie|older sister|noun|L61
+妹妹|mèimei|younger sister|noun|L61
+孩子|háizi|child|noun|L61
+男人|nánrén|man|noun|L61
+女人|nǚrén|woman|noun|L61
+丈夫|zhàngfu|husband|noun|L61
+妻子|qīzi|wife|noun|L61
+大家|dàjiā|everyone|pronoun|L61
+您|nín|you (polite)|pronoun|L61
+它|tā|it|pronoun|L61
+服务员|fúwùyuán|waiter; waitress|noun|L61
+姓|xìng|to be surnamed; surname|verb|L61
+欢迎|huānyíng|to welcome|verb|L61
+饭馆|fànguǎn|restaurant|noun|L62
+鸡蛋|jīdàn|egg|noun|L62
+咖啡|kāfēi|coffee|noun|L62
+牛奶|niúnǎi|milk|noun|L62
+西瓜|xīguā|watermelon|noun|L62
+羊肉|yángròu|lamb; mutton|noun|L62
+鱼|yú|fish|noun|L62
+报纸|bàozhǐ|newspaper|noun|L62
+手表|shǒubiǎo|watch|noun|L62
+自行车|zìxíngchē|bicycle|noun|L62
+船|chuán|boat; ship|noun|L62
+公斤|gōngjīn|kilogram|measure word|L62
+百|bǎi|hundred|number|L62
+千|qiān|thousand|number|L62
+时间|shíjiān|time|noun|L62
+白|bái|white|adjective|L63
+黑|hēi|black; dark|adjective|L63
+红|hóng|red|adjective|L63
+高|gāo|tall; high|adjective|L63
+真|zhēn|really; truly|adverb|L63
+错|cuò|wrong; mistake|adjective|L63
+快乐|kuàilè|happy|adjective|L63
+晴|qíng|sunny; clear|adjective|L63
+阴|yīn|cloudy; overcast|adjective|L63
+雪|xuě|snow|noun|L63
+外|wài|outside|noun|L63
+每|měi|every; each|pronoun|L63
+门|mén|door; gate|noun|L63
+题|tí|question (in a test)|noun|L63
+回答|huídá|to answer|verb|L63
+出|chū|to go out; to come out|verb|L64
+进|jìn|to enter; to come in|verb|L64
+走|zǒu|to walk; to leave|verb|L64
+洗|xǐ|to wash|verb|L64
+笑|xiào|to laugh; to smile|verb|L64
+送|sòng|to give (as a gift); to see someone off|verb|L64
+问|wèn|to ask|verb|L64
+让|ràng|to let; to make (someone do)|verb|L64
+踢|tī|to kick|verb|L64
+要|yào|to want; will|verb|L64
+也|yě|also; too|adverb|L64
+就|jiù|then; right away; just|adverb|L64
+得|de|(links a verb to how it's done)|particle|L64
+着|zhe|(shows an ongoing state)|particle|L64
+为|wèi|for|preposition|L64
+向|xiàng|towards|preposition|L64
+阿姨|āyí|auntie (also a nanny or cleaner)|noun|L65
+叔叔|shūshu|uncle|noun|L65
+奶奶|nǎinai|grandma (father's mother)|noun|L65
+爷爷|yéye|grandpa (father's father)|noun|L65
+邻居|línjū|neighbour|noun|L65
+客人|kèrén|guest|noun|L65
+经理|jīnglǐ|manager|noun|L65
+校长|xiàozhǎng|head teacher; principal|noun|L65
+司机|sījī|driver|noun|L65
+别人|biérén|other people|pronoun|L65
+自己|zìjǐ|oneself|pronoun|L65
+关系|guānxi|relationship; connection|noun|L65
+结婚|jié hūn|to get married|verb|L65
+照顾|zhàogù|to take care of|verb|L65
+关心|guānxīn|to care about|verb|L65
+鼻子|bízi|nose|noun|L66
+耳朵|ěrduo|ear|noun|L66
+脸|liǎn|face|noun|L66
+脚|jiǎo|foot|noun|L66
+腿|tuǐ|leg|noun|L66
+头发|tóufa|hair|noun|L66
+眼镜|yǎnjìng|glasses|noun|L66
+矮|ǎi|short (height)|adjective|L66
+胖|pàng|fat; chubby|adjective|L66
+瘦|shòu|thin|adjective|L66
+健康|jiànkāng|healthy; health|adjective|L66
+锻炼|duànliàn|to exercise|verb|L66
+饱|bǎo|full (after eating)|adjective|L66
+检查|jiǎnchá|to check; check-up|verb|L66
+年轻|niánqīng|young|adjective|L66
+菜单|càidān|menu|noun|L67
+蛋糕|dàngāo|cake|noun|L67
+果汁|guǒzhī|fruit juice|noun|L67
+面包|miànbāo|bread|noun|L67
+面条|miàntiáo|noodles|noun|L67
+啤酒|píjiǔ|beer|noun|L67
+葡萄|pútao|grape|noun|L67
+香蕉|xiāngjiāo|banana|noun|L67
+糖|táng|sugar; sweets|noun|L67
+甜|tián|sweet|adjective|L67
+筷子|kuàizi|chopsticks|noun|L67
+盘子|pánzi|plate|noun|L67
+碗|wǎn|bowl|noun|L67
+超市|chāoshì|supermarket|noun|L67
+新鲜|xīnxiān|fresh|adjective|L67
+伞|sǎn|umbrella|noun|L68
+衬衫|chènshān|shirt|noun|L68
+铅笔|qiānbǐ|pencil|noun|L68
+行李箱|xínglixiāng|suitcase|noun|L68
+照相机|zhàoxiàngjī|camera|noun|L68
+空调|kōngtiáo|air conditioner|noun|L68
+电梯|diàntī|lift; elevator|noun|L68
+电子|diànzǐ|electronic|adjective|L68
+礼物|lǐwù|gift|noun|L68
+信|xìn|letter|noun|L68
+包|bāo|bag|noun|L68
+层|céng|floor; storey|measure word|L68
+地图|dìtú|map|noun|L68
+黑板|hēibǎn|blackboard|noun|L68
+字典|zìdiǎn|dictionary|noun|L68
+城市|chéngshì|city|noun|L69
+街道|jiēdào|street|noun|L69
+附近|fùjìn|nearby|noun|L69
+公园|gōngyuán|park|noun|L69
+花园|huāyuán|garden|noun|L69
+图书馆|túshūguǎn|library|noun|L69
+银行|yínháng|bank|noun|L69
+办公室|bàngōngshì|office|noun|L69
+地方|dìfang|place|noun|L69
+世界|shìjiè|world|noun|L69
+国家|guójiā|country|noun|L69
+环境|huánjìng|environment; surroundings|noun|L69
+河|hé|river|noun|L69
+树|shù|tree|noun|L69
+草|cǎo|grass|noun|L69
+太阳|tàiyáng|sun|noun|L70
+月亮|yuèliang|moon|noun|L70
+季节|jìjié|season|noun|L70
+春|chūn|spring|noun|L70
+夏|xià|summer|noun|L70
+秋|qiū|autumn|noun|L70
+冬|dōng|winter|noun|L70
+刮|guā|to blow (of wind)|verb|L70
+云|yún|cloud|noun|L70
+动物|dòngwù|animal|noun|L70
+熊猫|xióngmāo|panda|noun|L70
+鸟|niǎo|bird|noun|L70
+马|mǎ|horse|noun|L70
+花|huā|flower; to spend|noun|L70
+东|dōng|east|noun|L71
+西|xī|west|noun|L71
+南|nán|south|noun|L71
+北方|běifāng|the north|noun|L71
+中间|zhōngjiān|middle; between|noun|L71
+一边|yìbiān|one side; while|noun|L71
+绿|lǜ|green|adjective|L71
+蓝|lán|blue|adjective|L71
+黄|huáng|yellow|adjective|L71
+低|dī|low|adjective|L71
+短|duǎn|short (length)|adjective|L71
+安静|ānjìng|quiet|adjective|L71
+干净|gānjìng|clean|adjective|L71
+坏|huài|bad; broken|adjective|L71
+简单|jiǎndān|simple|adjective|L71
+方便|fāngbiàn|convenient|adjective|L71
+班|bān|class (group of students)|noun|L72
+年级|niánjí|year (at school); grade|noun|L72
+成绩|chéngjì|results; grades|noun|L72
+数学|shùxué|maths|noun|L72
+历史|lìshǐ|history|noun|L72
+文化|wénhuà|culture|noun|L72
+普通话|pǔtōnghuà|Mandarin|noun|L72
+句子|jùzi|sentence|noun|L72
+词语|cíyǔ|word; expression|noun|L72
+复习|fùxí|to review|verb|L72
+练习|liànxí|to practise; exercise|verb|L72
+水平|shuǐpíng|level|noun|L72
+提高|tígāo|to improve; to raise|verb|L72
+努力|nǔlì|to work hard|verb|L72
+认真|rènzhēn|serious; careful|adjective|L72
+聪明|cōngming|clever|adjective|L72
+讲|jiǎng|to explain; to tell|verb|L72
+教|jiāo|to teach|verb|L72
+会议|huìyì|meeting|noun|L73
+节目|jiémù|programme; show|noun|L73
+节日|jiérì|festival; holiday|noun|L73
+比赛|bǐsài|match; competition|noun|L73
+表演|biǎoyǎn|to perform; performance|verb|L73
+参加|cānjiā|to take part|verb|L73
+举行|jǔxíng|to hold (an event)|verb|L73
+结束|jiéshù|to end|verb|L73
+完成|wánchéng|to finish; to complete|verb|L73
+解决|jiějué|to solve|verb|L73
+办法|bànfǎ|way; method|noun|L73
+机会|jīhuì|chance; opportunity|noun|L73
+要求|yāoqiú|requirement; to require|noun|L73
+需要|xūyào|to need|verb|L73
+迟到|chídào|to be late|verb|L73
+体育|tǐyù|sport; PE|noun|L73
+新闻|xīnwén|news|noun|L73
+搬|bān|to move (something heavy)|verb|L74
+放|fàng|to put|verb|L74
+拿|ná|to take; to hold|verb|L74
+带|dài|to bring; to take along|verb|L74
+换|huàn|to change; to swap|verb|L74
+借|jiè|to borrow; to lend|verb|L74
+接|jiē|to pick up; to answer (a call)|verb|L74
+打扫|dǎsǎo|to clean|verb|L74
+刷|shuā|to brush|verb|L74
+骑|qí|to ride|verb|L74
+画|huà|to draw; picture|verb|L74
+哭|kū|to cry|verb|L74
+站|zhàn|to stand|verb|L74
+关|guān|to close; to turn off|verb|L74
+遇到|yùdào|to run into|verb|L74
+离开|líkāi|to leave|verb|L74
+着急|zháojí|worried; in a hurry|adjective|L75
+奇怪|qíguài|strange|adjective|L75
+可爱|kě'ài|cute|adjective|L75
+热情|rèqíng|warm; friendly|adjective|L75
+有名|yǒumíng|famous|adjective|L75
+特别|tèbié|special; especially|adjective|L75
+重要|zhòngyào|important|adjective|L75
+主要|zhǔyào|main|adjective|L75
+一般|yìbān|ordinary; usually|adjective|L75
+相同|xiāngtóng|the same|adjective|L75
+小心|xiǎoxīn|careful; be careful|adjective|L75
+注意|zhùyì|to pay attention|verb|L75
+兴趣|xìngqù|interest|noun|L75
+习惯|xíguàn|habit; to be used to|noun|L75
+满意|mǎnyì|satisfied|adjective|L75
+敢|gǎn|to dare|verb|L75
+认为|rènwéi|to think; to believe|verb|L76
+以为|yǐwéi|to (wrongly) think|verb|L76
+相信|xiāngxìn|to believe; to trust|verb|L76
+记得|jìde|to remember|verb|L76
+忘记|wàngjì|to forget|verb|L76
+明白|míngbai|to understand; clear|verb|L76
+清楚|qīngchu|clear|adjective|L76
+了解|liǎojiě|to understand; to know about|verb|L76
+发现|fāxiàn|to discover; to notice|verb|L76
+决定|juédìng|to decide|verb|L76
+打算|dǎsuàn|to plan|verb|L76
+选择|xuǎnzé|to choose; choice|verb|L76
+同意|tóngyì|to agree|verb|L76
+愿意|yuànyì|to be willing|verb|L76
+应该|yīnggāi|should|verb|L76
+必须|bìxū|must|adverb|L76
+才|cái|only then; only|adverb|L77
+又|yòu|again|adverb|L77
+先|xiān|first|adverb|L77
+然后|ránhòu|then; after that|conjunction|L77
+终于|zhōngyú|finally|adverb|L77
+突然|tūrán|suddenly|adverb|L77
+马上|mǎshàng|right away|adverb|L77
+一直|yìzhí|all along; straight on|adverb|L77
+一会儿|yíhuìr|a moment|noun|L77
+总是|zǒngshì|always|adverb|L77
+经常|jīngcháng|often|adverb|L77
+最近|zuìjìn|recently|noun|L77
+过去|guòqù|the past|noun|L77
+久|jiǔ|long (time)|adjective|L77
+几乎|jīhū|almost|adverb|L77
+如果|rúguǒ|if|conjunction|L78
+而且|érqiě|and also; moreover|conjunction|L78
+除了|chúle|apart from|preposition|L78
+为了|wèile|in order to|preposition|L78
+关于|guānyú|about|preposition|L78
+根据|gēnjù|according to|preposition|L78
+跟|gēn|with; and|preposition|L78
+被|bèi|(marks the passive)|preposition|L78
+把|bǎ|(moves the object before the verb)|preposition|L78
+地|de|(turns a word into "-ly")|particle|L78
+越|yuè|the more|adverb|L78
+极|jí|extremely|adverb|L78
+多么|duōme|how (very)|adverb|L78
+比较|bǐjiào|fairly; to compare|adverb|L78
+其实|qíshí|actually|adverb|L78
+其他|qítā|other|pronoun|L78
+啊|a|(adds feeling to a sentence)|particle|L79
+差|chà|poor; to be short of|adjective|L79
+出现|chūxiàn|to appear|verb|L79
+变化|biànhuà|change|noun|L79
+表示|biǎoshì|to express; to show|verb|L79
+影响|yǐngxiǎng|to affect; influence|verb|L79
+作用|zuòyòng|effect; use|noun|L79
+故事|gùshi|story|noun|L79
+声音|shēngyīn|sound; voice|noun|L79
+口|kǒu|(for family members)|measure word|L79
+段|duàn|section; period|measure word|L79
+种|zhǒng|kind; type|measure word|L79
+辆|liàng|(for vehicles)|measure word|L79
+米|mǐ|metre|measure word|L79
+分|fēn|point; cent|measure word|L79
+万|wàn|ten thousand|number|L79
+老|lǎo|old|adjective|L79
+使|shǐ|to make; to cause|verb|L79
+祝|zhù|to wish|verb|L79
+经过|jīngguò|to pass by; to go through|verb|L79
+像|xiàng|to look like; to be like|verb|L79

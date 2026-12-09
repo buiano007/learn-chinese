@@ -52,3 +52,44 @@ place + 有 + thing|There is …|Start with the place, then 有 and the thing.|�
 别 + verb|Don't …|别 before a verb tells someone not to do it.|别担心。|bié dānxīn.|Don't worry.|L54
 用 + thing + verb|Using something|Put 用 and the thing you use before the action.|我用手机付钱。|wǒ yòng shǒujī fù qián.|I pay with my phone.|L55
 给 + person + verb|Doing it for someone|Put 给 and the person before the verb.|我给你发微信。|wǒ gěi nǐ fā Wēixìn.|I'll send you a WeChat message.|L55
+姓 + surname|Giving your family name|Use 姓 for your family name and 叫 for your full or given name.|我姓王，叫王小明。|wǒ xìng Wáng, jiào Wáng Xiǎomíng.|My surname is Wang. My name is Wang Xiaoming.|L61
+您|Polite "you"|Use 您 instead of 你 with older people, customers and people you respect.|您贵姓？|nín guìxìng?|What is your surname? (polite)|L61
+number + 百 / 千|Big numbers|Say the digit, then 百 (hundred) or 千 (thousand).|三千五百块|sānqiān wǔbǎi kuài|3,500 yuan|L62
+有时间 / 没有时间|Being free or busy|有时间 means you are free. 没有时间 means you are busy.|你今天有时间吗？|nǐ jīntiān yǒu shíjiān ma?|Are you free today?|L62
+真 + adjective|Really …|真 before an adjective means "really" or "so".|今天真冷！|jīntiān zhēn lěng!|It's really cold today!|L63
+每 + measure word + noun + 都|Every single one|Use 每 with a measure word, and put 都 before the verb.|每个人都很高兴。|měi ge rén dōu hěn gāoxìng.|Everyone is happy.|L63
+verb + 得 + adjective|How well you do something|Put 得 after the verb, then say how it was done.|他说得很快。|tā shuō de hěn kuài.|He speaks fast.|L64
+让 + person + verb|Letting or making someone|让 means to let or make someone do something.|妈妈让我早点儿睡觉。|māma ràng wǒ zǎo diǎnr shuìjiào.|Mum makes me go to bed early.|L64
+verb + 着|An ongoing state|着 after a verb shows a state that continues, like a door being open.|门开着。|mén kāi zhe.|The door is open.|L64
+就|Then; right away|就 shows something happens soon or easily.|我马上就来。|wǒ mǎshàng jiù lái.|I'm coming right away.|L64
+跟 … 一样|The same as|Use 跟 … 一样 to say two things are the same.|我跟我哥哥一样高。|wǒ gēn wǒ gēge yíyàng gāo.|I'm as tall as my older brother.|L65
+自己 + verb|By yourself|Put 自己 before the verb to say you do it yourself.|我自己做饭。|wǒ zìjǐ zuò fàn.|I cook for myself.|L65
+越来越 + adjective|More and more|越来越 before an adjective shows something keeps changing.|他越来越胖了。|tā yuè lái yuè pàng le.|He's getting fatter and fatter.|L66
+又 … 又 …|Both … and …|Put 又 before each of two adjectives.|她又高又瘦。|tā yòu gāo yòu shòu.|She's tall and thin.|L66
+先 … 然后 …|First … then …|Use 先 for the first step and 然后 for the next.|先洗手，然后吃饭。|xiān xǐ shǒu, ránhòu chī fàn.|Wash your hands first, then eat.|L67
+把 + thing + verb|Doing something to a thing|把 moves the object before the verb, to say what you do with it.|请把菜单给我。|qǐng bǎ càidān gěi wǒ.|Please give me the menu.|L67
+带 + thing|Taking something with you|带 means to bring or take something with you.|别忘了带伞。|bié wàng le dài sǎn.|Don't forget your umbrella.|L68
+number + 层|Which floor|层 counts the floors of a building.|我住在八层。|wǒ zhù zài bā céng.|I live on the 8th floor.|L68
+place + 附近 + 有 …|What's nearby|Name a place, add 附近, then 有 and what is there.|学校附近有一个公园。|xuéxiào fùjìn yǒu yí ge gōngyuán.|There's a park near the school.|L69
+是 … 的|When, where or how it happened|Put 是 … 的 around the detail you want to stress about something that already happened.|我是坐飞机来的。|wǒ shì zuò fēijī lái de.|I came by plane.|L69
+越 … 越 …|The more … the more …|Put 越 before two words to show one changes with the other.|雨越下越大。|yǔ yuè xià yuè dà.|The rain is getting heavier and heavier.|L70
+快要 … 了|About to happen|快要 … 了 means something will happen very soon.|冬天快要到了。|dōngtiān kuàiyào dào le.|Winter is almost here.|L70
+一边 … 一边 …|Doing two things at once|Put 一边 before each action.|他一边吃饭一边看电视。|tā yìbiān chī fàn yìbiān kàn diànshì.|He watches TV while he eats.|L71
+A 没有 B + adjective|Not as … as|A 没有 B + adjective means A is less so than B.|北京没有上海热。|Běijīng méiyǒu Shànghǎi rè.|Beijing isn't as hot as Shanghai.|L71
+verb + 懂 / 完 / 好|Did it work?|Add a result after a verb. 听懂 means to listen and understand.|我听懂了。|wǒ tīng dǒng le.|I understood what I heard.|L72
+为了 + goal|In order to|Put 为了 and the goal first, then what you do.|为了去中国，我每天学中文。|wèile qù Zhōngguó, wǒ měitiān xué Zhōngwén.|To go to China, I study Chinese every day.|L72
+才|Not until (later than expected)|才 shows something happened late or took a lot.|他十点才来。|tā shí diǎn cái lái.|He didn't come until ten.|L73
+如果 … 就 …|If … then …|Put the condition after 如果, and the result after 就.|如果下雨，我们就不去了。|rúguǒ xià yǔ, wǒmen jiù bú qù le.|If it rains, we won't go.|L73
+verb + 出来 / 进去|Which way it moves|Add 来 (towards you) or 去 (away from you) after 出, 进, 上 or 下 to show direction.|他从房间走出来了。|tā cóng fángjiān zǒu chūlái le.|He walked out of the room.|L74
+被|Something happened to it|Put the thing first, then 被, who did it, and the verb.|我的自行车被人借走了。|wǒ de zìxíngchē bèi rén jiè zǒu le.|Someone borrowed my bike.|L74
+对 … 有兴趣|Being interested in|Use 对 + thing + 有兴趣.|我对中国文化很有兴趣。|wǒ duì Zhōngguó wénhuà hěn yǒu xìngqù.|I'm very interested in Chinese culture.|L75
+adjective + 极了|Extremely|Add 极了 after an adjective for "extremely".|今天热极了！|jīntiān rè jí le!|It's extremely hot today!|L75
+以为 and 认为|Thought (but wrongly)|以为 is for something you thought that turned out wrong. 认为 is your opinion.|我以为你是老师。|wǒ yǐwéi nǐ shì lǎoshī.|I thought you were a teacher (but you're not).|L76
+必须 and 应该|Must and should|必须 is a must. 应该 is what's right or expected.|你必须带护照。|nǐ bìxū dài hùzhào.|You must bring your passport.|L76
+又 and 再|Again: done, or still to come|又 is for something that already happened again. 再 is for doing it again later.|他又迟到了。|tā yòu chídào le.|He was late again.|L77
+一直|All along; straight on|一直 means something kept going, or to go straight ahead.|一直往前走。|yìzhí wǎng qián zǒu.|Go straight ahead.|L77
+除了 … 以外，还 …|As well as|除了 … 以外 with 还 means "as well as". With 都 it means "except".|除了中文以外，我还会说英语。|chúle Zhōngwén yǐwài, wǒ hái huì shuō Yīngyǔ.|As well as Chinese, I can speak English.|L78
+adjective + 地 + verb|How you do it|Put 地 after a word to describe how an action is done.|他高兴地笑了。|tā gāoxìng de xiào le.|He laughed happily.|L78
+不但 … 而且 …|Not only … but also|不但 gives the first point, 而且 adds a bigger one.|她不但聪明，而且很努力。|tā búdàn cōngming, érqiě hěn nǔlì.|She's not only clever but also hard-working.|L78
+祝 + person + wish|Good wishes|Start with 祝, then the person and your wish.|祝你生日快乐！|zhù nǐ shēngrì kuàilè!|Happy birthday!|L79
+像|Looking like|像 means to look like or to be like.|他长得像他爸爸。|tā zhǎng de xiàng tā bàba.|He looks like his dad.|L79

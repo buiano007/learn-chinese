@@ -59,3 +59,26 @@ L57|13|Life in China|57|Train tickets|Buy a ticket for the fast train|dialogue
 L58|13|Life in China|58|Buying clothes|Ask for a size and try things on|dialogue
 L59|13|Life in China|59|Making friends|Chat with someone new and swap WeChat|dialogue
 L60|13|Life in China|60|At the supermarket|Pay with your phone|dialogue
+L61|14|HSK 2 Review|61|Family and polite words|Brothers, sisters, husband, wife and polite 您|vocab
+L62|14|HSK 2 Review|62|Food, money and things|Coffee, milk, big numbers and kilos|vocab
+L63|14|HSK 2 Review|63|Weather and describing|Sunny, cloudy, snow and 真|vocab
+L64|14|HSK 2 Review|64|Small but important words|得, 着, 就, 让 and other key words|vocab
+L65|15|HSK 3 · People and Places|65|People around you|Neighbours, grandparents, bosses and drivers|vocab
+L66|15|HSK 3 · People and Places|66|Body and health|Describe people and stay healthy|vocab
+L67|15|HSK 3 · People and Places|67|At the table|Menus, chopsticks and what you like to eat|vocab
+L68|15|HSK 3 · People and Places|68|Things you use|Umbrellas, suitcases, maps and gifts|vocab
+L69|15|HSK 3 · People and Places|69|Around town|Banks, parks, libraries and what's nearby|vocab
+L70|15|HSK 3 · People and Places|70|Nature and seasons|Sun, moon, seasons and animals|vocab
+L71|16|HSK 3 · Daily Life|71|Where and what it's like|Directions, colours and describing places|vocab
+L72|16|HSK 3 · Daily Life|72|School and learning|Study words and talking about your progress|vocab
+L73|16|HSK 3 · Daily Life|73|Work and events|Meetings, matches, festivals and solving problems|vocab
+L74|16|HSK 3 · Daily Life|74|Everyday actions|Take, put, borrow, pick up and more|vocab
+L75|16|HSK 3 · Daily Life|75|Feelings and character|Worried, strange, famous and important|vocab
+L76|17|HSK 3 · Thinking and Linking|76|Thinking and deciding|Believe, remember, decide and agree|vocab
+L77|17|HSK 3 · Thinking and Linking|77|When and how often|Finally, suddenly, always and right away|vocab
+L78|17|HSK 3 · Thinking and Linking|78|Linking ideas|If, apart from, not only … but also|vocab
+L79|17|HSK 3 · Thinking and Linking|79|More useful words|Stories, sounds, kinds and good wishes|vocab
+L80|18|HSK 3 · Real Conversations|80|Moving house|Help a friend move, using 把|dialogue
+L81|18|HSK 3 · Real Conversations|81|The lost phone|Say what happened, using 被|dialogue
+L82|18|HSK 3 · Real Conversations|82|At the bank|Change money|dialogue
+L83|18|HSK 3 · Real Conversations|83|A birthday party|Give a present and good wishes|dialogue

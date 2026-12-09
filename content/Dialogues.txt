@@ -111,3 +111,35 @@ L60|At the supermarket|5|Cashier|them|袋子三毛，一共六十八块八。|d�
 L60|At the supermarket|6|You|me|我扫你还是你扫我？|wǒ sǎo nǐ háishi nǐ sǎo wǒ?|Do I scan your code, or do you scan mine?
 L60|At the supermarket|7|Cashier|them|我扫你。请打开付款码。|wǒ sǎo nǐ. qǐng dǎkāi fùkuǎnmǎ.|I'll scan yours. Please open your payment code.
 L60|At the supermarket|8|You|me|好的，给你。|hǎo de, gěi nǐ.|OK, here you go.
+L80|Moving house|1|Xiao Li|them|你明天有时间吗？我要搬家。|nǐ míngtiān yǒu shíjiān ma? wǒ yào bān jiā.|Are you free tomorrow? I'm moving house.
+L80|Moving house|2|You|me|有啊，我来帮你。|yǒu a, wǒ lái bāng nǐ.|Yes, I'll come and help you.
+L80|Moving house|3|Xiao Li|them|太好了！新房子离公司很近。|tài hǎo le! xīn fángzi lí gōngsī hěn jìn.|Great! The new place is close to my office.
+L80|Moving house|4|You|me|有电梯吗？|yǒu diàntī ma?|Is there a lift?
+L80|Moving house|5|Xiao Li|them|有，在十五层。|yǒu, zài shíwǔ céng.|Yes. It's on the 15th floor.
+L80|Moving house|6|You|me|那就方便多了。这个箱子放在哪儿？|nà jiù fāngbiàn duō le. zhège xiāngzi fàng zài nǎr?|That makes it much easier. Where shall I put this box?
+L80|Moving house|7|Xiao Li|them|请把它放在卧室里。|qǐng bǎ tā fàng zài wòshì lǐ.|Please put it in the bedroom.
+L80|Moving house|8|You|me|好的。搬完以后我们一起吃饭吧！|hǎo de. bān wán yǐhòu wǒmen yìqǐ chī fàn ba!|OK. Let's eat together when we've finished!
+L81|The lost phone|1|Friend|them|你怎么了？看起来很着急。|nǐ zěnme le? kàn qǐlái hěn zháojí.|What's wrong? You look worried.
+L81|The lost phone|2|You|me|我的手机不见了！|wǒ de shǒujī bú jiàn le!|My phone is gone!
+L81|The lost phone|3|Friend|them|别着急。你最后在哪儿用的？|bié zháojí. nǐ zuìhòu zài nǎr yòng de?|Don't worry. Where did you last use it?
+L81|The lost phone|4|You|me|在地铁上。我觉得被人拿走了。|zài dìtiě shang. wǒ juéde bèi rén ná zǒu le.|On the metro. I think someone took it.
+L81|The lost phone|5|Friend|them|我给你打个电话试试。|wǒ gěi nǐ dǎ ge diànhuà shìshi.|Let me try calling you.
+L81|The lost phone|6|You|me|听，在响！在我的包里！|tīng, zài xiǎng! zài wǒ de bāo lǐ!|Listen, it's ringing! It's in my bag!
+L81|The lost phone|7|Friend|them|哈哈，下次小心点儿。|hāhā, xià cì xiǎoxīn diǎnr.|Ha ha, be more careful next time.
+L81|The lost phone|8|You|me|我以为丢了，真不好意思。|wǒ yǐwéi diū le, zhēn bù hǎoyìsi.|I thought I'd lost it. How embarrassing.
+L82|At the bank|1|Clerk|them|您好，您要办什么？|nín hǎo, nín yào bàn shénme?|Hello, what can I do for you?
+L82|At the bank|2|You|me|我想把美元换成人民币。|wǒ xiǎng bǎ Měiyuán huàn chéng Rénmínbì.|I'd like to change US dollars into renminbi.
+L82|At the bank|3|Clerk|them|换多少？|huàn duōshao?|How much?
+L82|At the bank|4|You|me|五百美元。今天一美元换多少人民币？|wǔbǎi Měiyuán. jīntiān yì Měiyuán huàn duōshao Rénmínbì?|Five hundred dollars. How many yuan do I get for a dollar today?
+L82|At the bank|5|Clerk|them|七块左右。请给我您的护照。|qī kuài zuǒyòu. qǐng gěi wǒ nín de hùzhào.|About seven yuan. Please give me your passport.
+L82|At the bank|6|You|me|好的，给您。|hǎo de, gěi nín.|Sure, here you are.
+L82|At the bank|7|Clerk|them|请在这里写您的名字。|qǐng zài zhèlǐ xiě nín de míngzi.|Please write your name here.
+L82|At the bank|8|You|me|写好了。谢谢您！|xiě hǎo le. xièxie nín!|Done. Thank you!
+L83|A birthday party|1|Xiao Mei|them|明天是我的生日，你来参加我的生日会吧！|míngtiān shì wǒ de shēngrì, nǐ lái cānjiā wǒ de shēngrì huì ba!|Tomorrow's my birthday. Come to my party!
+L83|A birthday party|2|You|me|好啊！要我带什么吗？|hǎo a! yào wǒ dài shénme ma?|Sure! Shall I bring anything?
+L83|A birthday party|3|Xiao Mei|them|不用，你来就好。|búyòng, nǐ lái jiù hǎo.|No need, just come.
+L83|A birthday party|4|You|me|生日快乐！这是我送你的礼物。|shēngrì kuàilè! zhè shì wǒ sòng nǐ de lǐwù.|Happy birthday! Here's a present for you.
+L83|A birthday party|5|Xiao Mei|them|谢谢！你太客气了。|xièxie! nǐ tài kèqi le.|Thank you! You shouldn't have.
+L83|A birthday party|6|You|me|祝你越来越漂亮！|zhù nǐ yuè lái yuè piàoliang!|Wishing you more beauty every year!
+L83|A birthday party|7|Xiao Mei|them|哈哈，谢谢！快来吃蛋糕吧。|hāhā, xièxie! kuài lái chī dàngāo ba.|Ha ha, thanks! Come and have some cake.
+L83|A birthday party|8|You|me|这个蛋糕又好看又好吃！|zhège dàngāo yòu hǎokàn yòu hǎochī!|This cake looks great and tastes great!

@@ -98,3 +98,48 @@ hanzi|pinyin|meaning|situation|note|lesson_id
 对不对？|duì bu duì?|Right?|Everyday talk||L46
 你为什么学中文？|nǐ wèishénme xué Zhōngwén?|Why are you learning Chinese?|Everyday talk||L46
 今天或者明天都可以。|jīntiān huòzhě míngtiān dōu kěyǐ.|Today or tomorrow, either is fine.|Everyday talk||L46
+这是我的邻居。|zhè shì wǒ de línjū.|This is my neighbour.|HSK 3||L65
+我奶奶照顾我。|wǒ nǎinai zhàogù wǒ.|My grandma looks after me.|HSK 3||L65
+没关系，我自己来。|méi guānxi, wǒ zìjǐ lái.|It's fine, I'll do it myself.|HSK 3||L65
+我吃饱了。|wǒ chī bǎo le.|I'm full.|HSK 3||L66
+你应该多锻炼。|nǐ yīnggāi duō duànliàn.|You should exercise more.|HSK 3||L66
+我的腿有点儿疼。|wǒ de tuǐ yǒudiǎnr téng.|My leg hurts a bit.|HSK 3||L66
+服务员，请给我菜单。|fúwùyuán, qǐng gěi wǒ càidān.|Waiter, the menu please.|HSK 3||L67
+我不会用筷子。|wǒ bú huì yòng kuàizi.|I can't use chopsticks.|HSK 3||L67
+这个蛋糕太甜了。|zhège dàngāo tài tián le.|This cake is too sweet.|HSK 3||L67
+电梯在哪儿？|diàntī zài nǎr?|Where is the lift?|HSK 3||L68
+这是送你的礼物。|zhè shì sòng nǐ de lǐwù.|This is a present for you.|HSK 3||L68
+我的行李箱太重了。|wǒ de xínglixiāng tài zhòng le.|My suitcase is too heavy.|HSK 3||L68
+附近有银行吗？|fùjìn yǒu yínháng ma?|Is there a bank nearby?|HSK 3||L69
+这个城市的环境很好。|zhège chéngshì de huánjìng hěn hǎo.|This city is a nice place to live.|HSK 3||L69
+图书馆几点开门？|túshūguǎn jǐ diǎn kāi mén?|When does the library open?|HSK 3||L69
+今天刮大风。|jīntiān guā dà fēng.|It's very windy today.|HSK 3||L70
+你最喜欢哪个季节？|nǐ zuì xǐhuan nǎ ge jìjié?|Which season do you like best?|HSK 3||L70
+熊猫真可爱！|xióngmāo zhēn kě'ài!|Pandas are so cute!|HSK 3||L70
+我的房间很干净。|wǒ de fángjiān hěn gānjìng.|My room is clean.|HSK 3||L71
+坐地铁很方便。|zuò dìtiě hěn fāngbiàn.|Taking the metro is convenient.|HSK 3||L71
+我的手机坏了。|wǒ de shǒujī huài le.|My phone is broken.|HSK 3||L71
+我的普通话水平不高。|wǒ de pǔtōnghuà shuǐpíng bù gāo.|My Mandarin isn't very good yet.|HSK 3||L72
+请再讲一遍。|qǐng zài jiǎng yí biàn.|Please explain it once more.|HSK 3||L72
+我每天练习说中文。|wǒ měitiān liànxí shuō Zhōngwén.|I practise speaking Chinese every day.|HSK 3||L72
+会议几点结束？|huìyì jǐ diǎn jiéshù?|What time does the meeting end?|HSK 3||L73
+对不起，我迟到了。|duìbuqǐ, wǒ chídào le.|Sorry, I'm late.|HSK 3||L73
+我们有办法解决。|wǒmen yǒu bànfǎ jiějué.|We have a way to solve it.|HSK 3||L73
+我去机场接你。|wǒ qù jīchǎng jiē nǐ.|I'll pick you up at the airport.|HSK 3||L74
+可以借我你的笔吗？|kěyǐ jiè wǒ nǐ de bǐ ma?|Could I borrow your pen?|HSK 3||L74
+请把空调关了。|qǐng bǎ kōngtiáo guān le.|Please turn off the air conditioner.|HSK 3||L74
+别着急，慢慢来。|bié zháojí, mànmàn lái.|Don't rush, take your time.|HSK 3||L75
+我还不习惯这里的天气。|wǒ hái bù xíguàn zhèlǐ de tiānqì.|I'm still not used to the weather here.|HSK 3||L75
+过马路要小心。|guò mǎlù yào xiǎoxīn.|Be careful crossing the road.|HSK 3||L75
+我打算明年去中国。|wǒ dǎsuàn míngnián qù Zhōngguó.|I plan to go to China next year.|HSK 3||L76
+你明白我的意思吗？|nǐ míngbai wǒ de yìsi ma?|Do you understand what I mean?|HSK 3||L76
+我同意你的看法。|wǒ tóngyì nǐ de kànfǎ.|I agree with you.|HSK 3||L76
+我马上就到。|wǒ mǎshàng jiù dào.|I'll be there right away.|HSK 3||L77
+好久不见！|hǎo jiǔ bú jiàn!|Long time no see!|HSK 3||L77
+我终于明白了。|wǒ zhōngyú míngbai le.|I finally get it.|HSK 3||L77
+其实我不太饿。|qíshí wǒ bú tài è.|Actually, I'm not very hungry.|HSK 3||L78
+这是关于中国历史的书。|zhè shì guānyú Zhōngguó lìshǐ de shū.|This is a book about Chinese history.|HSK 3||L78
+你跟我一起去吧。|nǐ gēn wǒ yìqǐ qù ba.|Come with me.|HSK 3||L78
+祝你一路顺风！|zhù nǐ yí lù shùn fēng!|Have a good trip!|HSK 3||L79
+你家有几口人？|nǐ jiā yǒu jǐ kǒu rén?|How many people are in your family?|HSK 3||L79
+这种水果叫什么？|zhè zhǒng shuǐguǒ jiào shénme?|What is this kind of fruit called?|HSK 3||L79
