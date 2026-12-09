@@ -123,3 +123,24 @@ L121|28|HSK 4 · Getting Better|121|Useful verbs|Include, protect, adapt and lac
 L122|28|HSK 4 · Getting Better|122|Handy words|Small words you'll hear every day|vocab
 L123|29|HSK 4 · More Conversations|123|Renting a flat|Ask about rent, safety and a better price|dialogue
 L124|29|HSK 4 · More Conversations|124|The lost phone|Retrace your steps and get it back|dialogue
+L125|30|HSK 5 · Talking Like a Native|125|Key linking words|As, regarding, whether, anyway and after all|vocab
+L126|30|HSK 5 · Talking Like a Native|126|Seems, surely, actually|Obviously, absolutely, at all and any time|vocab
+L127|30|HSK 5 · Talking Like a Native|127|Everyday verbs|Handle, snap a photo, rescue, shout and store|vocab
+L128|30|HSK 5 · Talking Like a Native|128|Hands-on verbs|Cut, stir-fry, bite, touch and shake|vocab
+L129|31|HSK 5 · Work and Business|129|Projects and plans|Goals, designs, deadlines and measures|vocab
+L130|31|HSK 5 · Work and Business|130|Business and money|Investing, sales, contracts and loans|vocab
+L131|31|HSK 5 · Work and Business|131|At the office|Departments, reports, data and retiring|vocab
+L132|31|HSK 5 · Work and Business|132|Getting ahead|Skills, progress, challenges and goals|vocab
+L133|32|HSK 5 · Mind and Heart|133|Deep feelings|Missing someone, regret, gratitude and calm|vocab
+L134|32|HSK 5 · Mind and Heart|134|Character|Confident, kind, modest, curious and crazy|vocab
+L135|32|HSK 5 · Mind and Heart|135|Opinions|Analyse, suggest, admit, deny and persuade|vocab
+L136|32|HSK 5 · Mind and Heart|136|Love and marriage|Dating, weddings, family and a lifetime|vocab
+L137|33|HSK 5 · The Wider World|137|News and politics|Government, peace, freedom and the facts|vocab
+L138|33|HSK 5 · The Wider World|138|History and culture|Tradition, legends, emperors and kung fu|vocab
+L139|33|HSK 5 · The Wider World|139|Science and tech|Software, viruses, energy and the universe|vocab
+L140|33|HSK 5 · The Wider World|140|Body and health|Treatment, injuries, allergies and recovery|vocab
+L141|34|HSK 5 · Life in China|141|Around the city|Squares, alleys, queues and crowds|vocab
+L142|34|HSK 5 · Life in China|142|Eating out|Snacks, tofu, chilli, the bill and receipts|vocab
+L143|34|HSK 5 · Life in China|143|Fun and entertainment|Stars, finals, fans, parties and pets|vocab
+L144|35|HSK 5 · Conversations|144|At the doctor's|Describe symptoms and get advice|dialogue
+L145|35|HSK 5 · Conversations|145|A new project|Take on a project and ask for what you need|dialogue

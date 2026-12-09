@@ -251,3 +251,60 @@ hanzi|pinyin|meaning|situation|note|lesson_id
 随便坐。|suíbiàn zuò.|Sit anywhere you like.|HSK 4||L122
 行，没问题。|xíng, méi wèntí.|OK, no problem.|HSK 4||L122
 你的手机响了。|nǐ de shǒujī xiǎng le.|Your phone's ringing.|HSK 4||L122
+作为朋友，我必须告诉你。|zuòwéi péngyou, wǒ bìxū gàosu nǐ.|As your friend, I have to tell you.|HSK 5||L125
+反正我没事。|fǎnzhèng wǒ méi shì.|I'm free anyway.|HSK 5||L125
+万一下雨怎么办？|wànyī xià yǔ zěnme bàn?|What if it rains?|HSK 5||L125
+我根本不认识他。|wǒ gēnběn bú rènshi tā.|I don't know him at all.|HSK 5||L126
+看来要下雪了。|kànlái yào xià xuě le.|Looks like it's going to snow.|HSK 5||L126
+有事随时给我打电话。|yǒu shì suíshí gěi wǒ dǎ diànhuà.|Call me any time if you need anything.|HSK 5||L126
+你在搞什么？|nǐ zài gǎo shénme?|What are you up to?|HSK 5||L127
+帮我拍张照片吧。|bāng wǒ pāi zhāng zhàopiàn ba.|Could you take a photo of me?|HSK 5||L127
+你吓死我了！|nǐ xià sǐ wǒ le!|You scared me to death!|HSK 5||L127
+我一口也没吃。|wǒ yì kǒu yě méi chī.|I didn't eat a single bite.|HSK 5||L128
+杯子碎了。|bēizi suì le.|The glass broke.|HSK 5||L128
+别摸，很烫！|bié mō, hěn tàng!|Don't touch, it's hot!|HSK 5||L128
+会议取消了。|huìyì qǔxiāo le.|The meeting's been cancelled.|HSK 5||L129
+我们的目标是什么？|wǒmen de mùbiāo shì shénme?|What's our goal?|HSK 5||L129
+我再确认一下。|wǒ zài quèrèn yíxià.|Let me double-check.|HSK 5||L129
+生意怎么样？|shēngyi zěnmeyàng?|How's business?|HSK 5||L130
+合同签好了。|hétong qiān hǎo le.|The contract is signed.|HSK 5||L130
+我们老板人很好。|wǒmen lǎobǎn rén hěn hǎo.|Our boss is really nice.|HSK 5||L130
+我在销售部门工作。|wǒ zài xiāoshòu bùmén gōngzuò.|I work in the sales department.|HSK 5||L131
+请把文件发给我。|qǐng bǎ wénjiàn fā gěi wǒ.|Please send me the file.|HSK 5||L131
+他上个月辞职了。|tā shàng ge yuè cí zhí le.|He quit last month.|HSK 5||L131
+我会努力争取的。|wǒ huì nǔlì zhēngqǔ de.|I'll do my best to get it.|HSK 5||L132
+他的表现很出色。|tā de biǎoxiàn hěn chūsè.|He did brilliantly.|HSK 5||L132
+你进步很大！|nǐ jìnbù hěn dà!|You've improved a lot!|HSK 5||L132
+我很想念家人。|wǒ hěn xiǎngniàn jiārén.|I really miss my family.|HSK 5||L133
+周末好好放松一下。|zhōumò hǎohǎo fàngsōng yíxià.|Have a good rest this weekend.|HSK 5||L133
+真遗憾！|zhēn yíhàn!|What a shame!|HSK 5||L133
+你别傻了。|nǐ bié shǎ le.|Don't be silly.|HSK 5||L134
+你的孩子真乖。|nǐ de háizi zhēn guāi.|Your child is so well-behaved.|HSK 5||L134
+我对这个很好奇。|wǒ duì zhège hěn hàoqí.|I'm really curious about this.|HSK 5||L134
+你有什么建议？|nǐ yǒu shénme jiànyì?|Do you have any suggestions?|HSK 5||L135
+我同意你的观点。|wǒ tóngyì nǐ de guāndiǎn.|I agree with your point.|HSK 5||L135
+这话有道理。|zhè huà yǒu dàoli.|That makes sense.|HSK 5||L135
+他们下个月举行婚礼。|tāmen xià ge yuè jǔxíng hūnlǐ.|They're having their wedding next month.|HSK 5||L136
+亲爱的，我回来了。|qīn'ài de, wǒ huílai le.|Honey, I'm home.|HSK 5||L136
+我想跟你过一辈子。|wǒ xiǎng gēn nǐ guò yíbèizi.|I want to spend my life with you.|HSK 5||L136
+这是事实。|zhè shì shìshí.|That's a fact.|HSK 5||L137
+我们都希望和平。|wǒmen dōu xīwàng hépíng.|We all hope for peace.|HSK 5||L137
+今天总统发表了讲话。|jīntiān zǒngtǒng fābiǎo le jiǎnghuà.|The president gave a speech today.|HSK 5||L137
+春节是中国最重要的传统节日。|Chūnjié shì Zhōngguó zuì zhòngyào de chuántǒng jiérì.|Spring Festival is China's most important traditional festival.|HSK 5||L138
+你会功夫吗？|nǐ huì gōngfu ma?|Do you know kung fu?|HSK 5||L138
+我们一起庆祝一下吧！|wǒmen yìqǐ qìngzhù yíxià ba!|Let's celebrate!|HSK 5||L138
+这个软件很好用。|zhège ruǎnjiàn hěn hǎo yòng.|This app is easy to use.|HSK 5||L139
+这里没有信号。|zhèlǐ méiyǒu xìnhào.|There's no signal here.|HSK 5||L139
+电脑中病毒了。|diànnǎo zhòng bìngdú le.|The computer has a virus.|HSK 5||L139
+我对花生过敏。|wǒ duì huāshēng guòmǐn.|I'm allergic to peanuts.|HSK 5||L140
+我头有点儿晕。|wǒ tóu yǒudiǎnr yūn.|I feel a bit dizzy.|HSK 5||L140
+他的腿受伤了。|tā de tuǐ shòu shāng le.|He hurt his leg.|HSK 5||L140
+不好意思，我好像迷路了。|bù hǎoyìsi, wǒ hǎoxiàng mí lù le.|Sorry, I think I'm lost.|HSK 5||L141
+地铁里太拥挤了。|dìtiě lǐ tài yōngjǐ le.|The metro is too crowded.|HSK 5||L141
+请排队！|qǐng pái duì!|Please queue up!|HSK 5||L141
+服务员，结账！|fúwùyuán, jié zhàng!|Waiter, the bill please!|HSK 5||L142
+可以开发票吗？|kěyǐ kāi fāpiào ma?|Can I get an official receipt?|HSK 5||L142
+我口味比较清淡。|wǒ kǒuwèi bǐjiào qīngdàn.|I prefer light food.|HSK 5||L142
+周末有个聚会，你来吗？|zhōumò yǒu ge jùhuì, nǐ lái ma?|There's a party this weekend, are you coming?|HSK 5||L143
+他是我最喜欢的明星。|tā shì wǒ zuì xǐhuan de míngxīng.|He's my favourite star.|HSK 5||L143
+今天运气真好！|jīntiān yùnqi zhēn hǎo!|I'm so lucky today!|HSK 5||L143

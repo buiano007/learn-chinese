@@ -1259,3 +1259,328 @@ hanzi|pinyin|meaning|part_of_speech|lesson_id
 自然|zìrán|nature; natural|noun|L122
 起来|qǐlái|to get up|verb|L122
 暗|àn|dark; dim|adjective|L122
+如何|rúhé|how (formal)|pronoun|L125
+作为|zuòwéi|as (a role)|preposition|L125
+对于|duìyú|regarding; for|preposition|L125
+是否|shìfǒu|whether|adverb|L125
+以及|yǐjí|as well as|conjunction|L125
+同时|tóngshí|at the same time|noun|L125
+则|zé|then (formal)|conjunction|L125
+便|biàn|then (formal 就)|adverb|L125
+某|mǒu|a certain; some|pronoun|L125
+非|fēi|not; non-|adverb|L125
+一旦|yídàn|once; as soon as|adverb|L125
+要是|yàoshi|if|conjunction|L125
+简直|jiǎnzhí|simply; practically|adverb|L125
+反正|fǎnzhèng|anyway|adverb|L125
+毕竟|bìjìng|after all|adverb|L125
+万一|wànyī|just in case; what if|conjunction|L125
+至于|zhìyú|as for|preposition|L125
+似乎|sìhū|seemingly|adverb|L126
+看来|kànlái|it seems|verb|L126
+居然|jūrán|unexpectedly|adverb|L126
+显然|xiǎnrán|obviously|adjective|L126
+的确|díquè|indeed|adverb|L126
+绝对|juéduì|absolutely|adverb|L126
+根本|gēnběn|at all; basically|adverb|L126
+相当|xiāngdāng|quite; fairly|adverb|L126
+更加|gèngjiā|even more|adverb|L126
+曾经|céngjīng|once; ever (in the past)|adverb|L126
+依然|yīrán|still|adverb|L126
+通常|tōngcháng|usually|adjective|L126
+不断|búduàn|continuously|adverb|L126
+随时|suíshí|any time|adverb|L126
+立即|lìjí|immediately|adverb|L126
+立刻|lìkè|at once|adverb|L126
+赶紧|gǎnjǐn|hurry to; quickly|adverb|L126
+搞|gǎo|to do; to make (casual)|verb|L127
+处理|chǔlǐ|to handle; to deal with|verb|L127
+拍|pāi|to take (a photo); to pat|verb|L127
+装|zhuāng|to install; to pack; to pretend|verb|L127
+提|tí|to carry; to raise (a topic)|verb|L127
+抢|qiǎng|to grab; to rob|verb|L127
+救|jiù|to rescue; to save|verb|L127
+冲|chōng|to rush; to rinse|verb|L127
+翻|fān|to turn over; to flip through|verb|L127
+摆|bǎi|to put; to lay out|verb|L127
+吓|xià|to scare|verb|L127
+吹|chuī|to blow|verb|L127
+吐|tǔ|to spit; to throw up|verb|L127
+滚|gǔn|to roll; get lost! (rude)|verb|L127
+逃|táo|to escape; to run away|verb|L127
+喊|hǎn|to shout|verb|L127
+存|cún|to store; to deposit|verb|L127
+退|tuì|to go back; to return (goods)|verb|L128
+升|shēng|to rise; to go up|verb|L128
+背|bēi|to carry on your back|verb|L128
+切|qiē|to cut; to slice|verb|L128
+盖|gài|to cover; to build|verb|L128
+炒|chǎo|to stir-fry|verb|L128
+欠|qiàn|to owe|verb|L128
+举|jǔ|to lift; to raise|verb|L128
+碎|suì|broken (into pieces)|adjective|L128
+念|niàn|to read aloud; to study|verb|L128
+闻|wén|to smell|verb|L128
+咬|yǎo|to bite|verb|L128
+摸|mō|to touch; to feel|verb|L128
+插|chā|to insert; to plug in|verb|L128
+煮|zhǔ|to boil|verb|L128
+踩|cǎi|to step on|verb|L128
+摇|yáo|to shake|verb|L128
+项目|xiàngmù|project; item|noun|L129
+目标|mùbiāo|goal; target|noun|L129
+方案|fāng'àn|plan; proposal|noun|L129
+设计|shèjì|to design; design|verb|L129
+执行|zhíxíng|to carry out|verb|L129
+实现|shíxiàn|to achieve; to come true|verb|L129
+达到|dádào|to reach (a level)|verb|L129
+合作|hézuò|to work together|verb|L129
+参与|cānyù|to take part|verb|L129
+承担|chéngdān|to take on (responsibility)|verb|L129
+采取|cǎiqǔ|to take (action, measures)|verb|L129
+措施|cuòshī|measure; step|noun|L129
+调整|tiáozhěng|to adjust|verb|L129
+取消|qǔxiāo|to cancel|verb|L129
+确认|quèrèn|to confirm|verb|L129
+确定|quèdìng|to decide; sure|verb|L129
+记录|jìlù|record; to record|noun|L129
+投资|tóuzī|to invest; investment|verb|L130
+资金|zījīn|funds|noun|L130
+销售|xiāoshòu|sales; to sell|verb|L130
+产品|chǎnpǐn|product|noun|L130
+生产|shēngchǎn|to produce|verb|L130
+商业|shāngyè|business; commerce|noun|L130
+企业|qǐyè|company; enterprise|noun|L130
+合同|hétong|contract|noun|L130
+利益|lìyì|interest; benefit|noun|L130
+损失|sǔnshī|loss; to lose|noun|L130
+保险|bǎoxiǎn|insurance; safe|noun|L130
+费用|fèiyòng|cost; expenses|noun|L130
+老板|lǎobǎn|boss|noun|L130
+经营|jīngyíng|to run (a business)|verb|L130
+行业|hángyè|industry; trade|noun|L130
+股票|gǔpiào|shares; stocks|noun|L130
+贷款|dàikuǎn|loan|noun|L130
+人员|rényuán|staff|noun|L131
+部门|bùmén|department|noun|L131
+领导|lǐngdǎo|leader; to lead|noun|L131
+单位|dānwèi|workplace; unit|noun|L131
+报告|bàogào|report|noun|L131
+文件|wénjiàn|document; file|noun|L131
+资料|zīliào|information; materials|noun|L131
+数据|shùjù|data|noun|L131
+系统|xìtǒng|system|noun|L131
+程序|chéngxù|procedure; program|noun|L131
+设备|shèbèi|equipment|noun|L131
+功能|gōngnéng|function; feature|noun|L131
+秘书|mìshū|secretary|noun|L131
+会计|kuàijì|accountant; accounting|noun|L131
+辞职|cí zhí|to resign|verb|L131
+退休|tuìxiū|to retire|verb|L131
+打工|dǎ gōng|to work (a job)|verb|L131
+优势|yōushì|advantage|noun|L132
+发挥|fāhuī|to make the most of|verb|L132
+掌握|zhǎngwò|to master|verb|L132
+训练|xùnliàn|to train; training|verb|L132
+成长|chéngzhǎng|to grow up|verb|L132
+进步|jìnbù|progress; to improve|verb|L132
+成就|chéngjiù|achievement|noun|L132
+成果|chéngguǒ|result; outcome|noun|L132
+资格|zīgé|qualification|noun|L132
+人才|réncái|talented person|noun|L132
+专家|zhuānjiā|expert|noun|L132
+出色|chūsè|outstanding|adjective|L132
+争取|zhēngqǔ|to strive for|verb|L132
+追求|zhuīqiú|to pursue|verb|L132
+挑战|tiǎozhàn|challenge; to challenge|noun|L132
+面对|miànduì|to face|verb|L132
+克服|kèfú|to overcome|verb|L132
+感受|gǎnshòu|feeling; to feel|noun|L133
+情绪|qíngxù|mood; emotions|noun|L133
+心理|xīnlǐ|psychology; mental|noun|L133
+痛苦|tòngkǔ|pain; painful|adjective|L133
+遗憾|yíhàn|regret; a shame|adjective|L133
+恨|hèn|to hate|verb|L133
+期待|qīdài|to look forward to|verb|L133
+想念|xiǎngniàn|to miss (someone)|verb|L133
+怀念|huáiniàn|to remember fondly|verb|L133
+寂寞|jìmò|lonely|adjective|L133
+愤怒|fènnù|angry|adjective|L133
+委屈|wěiqu|feel wronged|adjective|L133
+感激|gǎnjī|grateful|verb|L133
+珍惜|zhēnxī|to treasure|verb|L133
+享受|xiǎngshòu|to enjoy|verb|L133
+满足|mǎnzú|satisfied; to satisfy|verb|L133
+放松|fàngsōng|to relax|verb|L133
+自信|zìxìn|confident|adjective|L134
+坚强|jiānqiáng|strong (inside)|adjective|L134
+勇气|yǒngqì|courage|noun|L134
+乐观|lèguān|optimistic|adjective|L134
+悲观|bēiguān|pessimistic|adjective|L134
+善良|shànliáng|kind-hearted|adjective|L134
+温柔|wēnróu|gentle|adjective|L134
+温暖|wēnnuǎn|warm|adjective|L134
+可靠|kěkào|reliable|adjective|L134
+老实|lǎoshi|honest|adjective|L134
+谦虚|qiānxū|modest|adjective|L134
+自私|zìsī|selfish|adjective|L134
+傻|shǎ|silly; stupid|adjective|L134
+乖|guāi|well-behaved|adjective|L134
+个性|gèxìng|personality|noun|L134
+好奇|hàoqí|curious|adjective|L134
+疯狂|fēngkuáng|crazy|adjective|L134
+思考|sīkǎo|to think deeply|verb|L135
+想象|xiǎngxiàng|to imagine|verb|L135
+分析|fēnxī|to analyse|verb|L135
+观点|guāndiǎn|point of view|noun|L135
+观念|guānniàn|idea; way of thinking|noun|L135
+思想|sīxiǎng|thought; thinking|noun|L135
+理由|lǐyóu|reason|noun|L135
+道理|dàoli|sense; reason|noun|L135
+建议|jiànyì|to suggest; suggestion|verb|L135
+评价|píngjià|to evaluate; review|verb|L135
+承认|chéngrèn|to admit|verb|L135
+否认|fǒurèn|to deny|verb|L135
+答应|dāying|to agree; to promise|verb|L135
+赞成|zànchéng|to approve of|verb|L135
+主张|zhǔzhāng|to advocate; view|verb|L135
+说服|shuōfú|to persuade|verb|L135
+犹豫|yóuyù|to hesitate|verb|L135
+亲爱|qīn'ài|dear|adjective|L136
+宝贝|bǎobèi|baby; darling|noun|L136
+恋爱|liàn'ài|to be in love; romance|verb|L136
+婚姻|hūnyīn|marriage|noun|L136
+婚礼|hūnlǐ|wedding|noun|L136
+嫁|jià|(of a woman) to marry|verb|L136
+娶|qǔ|(of a man) to marry|verb|L136
+离婚|lí hūn|to divorce|verb|L136
+家庭|jiātíng|family; household|noun|L136
+兄弟|xiōngdì|brothers|noun|L136
+太太|tàitai|wife; Mrs|noun|L136
+女士|nǚshì|lady; Ms|noun|L136
+姑娘|gūniang|girl; young woman|noun|L136
+小伙子|xiǎohuǒzi|young man|noun|L136
+吻|wěn|to kiss; kiss|verb|L136
+拥抱|yōngbào|to hug|verb|L136
+一辈子|yíbèizi|a whole lifetime|noun|L136
+政府|zhèngfǔ|government|noun|L137
+政治|zhèngzhì|politics|noun|L137
+政策|zhèngcè|policy|noun|L137
+总统|zǒngtǒng|president|noun|L137
+主席|zhǔxí|chairman|noun|L137
+战争|zhànzhēng|war|noun|L137
+和平|hépíng|peace|noun|L137
+自由|zìyóu|freedom; free|noun|L137
+权利|quánlì|right (legal)|noun|L137
+法院|fǎyuàn|court of law|noun|L137
+宣布|xuānbù|to announce|verb|L137
+发表|fābiǎo|to publish; to give (a speech)|verb|L137
+公布|gōngbù|to make public|verb|L137
+采访|cǎifǎng|to interview|verb|L137
+事实|shìshí|fact|noun|L137
+现象|xiànxiàng|phenomenon|noun|L137
+地区|dìqū|region; area|noun|L137
+传统|chuántǒng|tradition; traditional|noun|L138
+时代|shídài|era; age|noun|L138
+年代|niándài|decade; years|noun|L138
+古代|gǔdài|ancient times|noun|L138
+文明|wénmíng|civilisation; civilised|noun|L138
+文学|wénxué|literature|noun|L138
+作品|zuòpǐn|work (of art)|noun|L138
+诗|shī|poem|noun|L138
+传说|chuánshuō|legend|noun|L138
+神话|shénhuà|myth|noun|L138
+英雄|yīngxióng|hero|noun|L138
+皇帝|huángdì|emperor|noun|L138
+龙|lóng|dragon|noun|L138
+宗教|zōngjiào|religion|noun|L138
+功夫|gōngfu|kung fu; effort|noun|L138
+武术|wǔshù|martial arts|noun|L138
+庆祝|qìngzhù|to celebrate|verb|L138
+纪念|jìniàn|to commemorate; souvenir|verb|L138
+实验|shíyàn|experiment|noun|L139
+理论|lǐlùn|theory|noun|L139
+发明|fāmíng|to invent; invention|verb|L139
+创造|chuàngzào|to create|verb|L139
+软件|ruǎnjiàn|software; app|noun|L139
+硬件|yìngjiàn|hardware|noun|L139
+电池|diànchí|battery|noun|L139
+机器|jīqì|machine|noun|L139
+病毒|bìngdú|virus|noun|L139
+能源|néngyuán|energy|noun|L139
+资源|zīyuán|resources|noun|L139
+化学|huàxué|chemistry|noun|L139
+物理|wùlǐ|physics|noun|L139
+宇宙|yǔzhòu|universe|noun|L139
+人类|rénlèi|humankind|noun|L139
+空间|kōngjiān|space|noun|L139
+信号|xìnhào|signal|noun|L139
+治疗|zhìliáo|treatment; to treat|verb|L140
+手术|shǒushù|operation (surgery)|noun|L140
+受伤|shòu shāng|to get hurt|verb|L140
+恢复|huīfù|to recover|verb|L140
+呼吸|hūxī|to breathe|verb|L140
+心脏|xīnzàng|heart|noun|L140
+胃|wèi|stomach|noun|L140
+腰|yāo|waist; lower back|noun|L140
+胸|xiōng|chest|noun|L140
+脖子|bózi|neck|noun|L140
+肩膀|jiānbǎng|shoulder|noun|L140
+手指|shǒuzhǐ|finger|noun|L140
+骨头|gǔtou|bone|noun|L140
+肌肉|jīròu|muscle|noun|L140
+营养|yíngyǎng|nutrition|noun|L140
+过敏|guòmǐn|allergic; allergy|verb|L140
+晕|yūn|dizzy|adjective|L140
+中心|zhōngxīn|centre|noun|L141
+广场|guǎngchǎng|square (public)|noun|L141
+公寓|gōngyù|apartment|noun|L141
+餐厅|cāntīng|restaurant; canteen|noun|L141
+酒吧|jiǔbā|bar|noun|L141
+博物馆|bówùguǎn|museum|noun|L141
+宿舍|sùshè|dormitory|noun|L141
+工厂|gōngchǎng|factory|noun|L141
+郊区|jiāoqū|suburbs|noun|L141
+胡同|hútòng|alley (hutong)|noun|L141
+隔壁|gébì|next door|noun|L141
+位置|wèizhì|location; position|noun|L141
+出口|chūkǒu|exit; to export|noun|L141
+排队|pái duì|to queue|verb|L141
+迷路|mí lù|to get lost|verb|L141
+拥挤|yōngjǐ|crowded|adjective|L141
+景色|jǐngsè|view; scenery|noun|L141
+名胜|míngshèng|famous sight|noun|L141
+食物|shíwù|food|noun|L142
+蔬菜|shūcài|vegetables|noun|L142
+海鲜|hǎixiān|seafood|noun|L142
+点心|diǎnxin|pastries; dim sum|noun|L142
+小吃|xiǎochī|snack; street food|noun|L142
+零食|língshí|snacks (between meals)|noun|L142
+包子|bāozi|steamed bun|noun|L142
+豆腐|dòufu|tofu|noun|L142
+辣椒|làjiāo|chilli|noun|L142
+口味|kǒuwèi|taste (in food)|noun|L142
+清淡|qīngdàn|light (not oily or spicy)|adjective|L142
+优惠|yōuhuì|discount; special offer|noun|L142
+发票|fāpiào|official receipt|noun|L142
+付款|fù kuǎn|to pay|verb|L142
+结账|jié zhàng|to pay the bill|verb|L142
+零钱|língqián|small change|noun|L142
+名牌|míngpái|famous brand|noun|L142
+娱乐|yúlè|entertainment|noun|L143
+明星|míngxīng|star; celebrity|noun|L143
+导演|dǎoyǎn|director (film)|noun|L143
+角色|juésè|role; character|noun|L143
+冠军|guànjūn|champion|noun|L143
+决赛|juésài|final (match)|noun|L143
+教练|jiàoliàn|coach|noun|L143
+球迷|qiúmí|(sports) fan|noun|L143
+俱乐部|jùlèbù|club|noun|L143
+聚会|jùhuì|party; get-together|noun|L143
+摄影|shèyǐng|photography|noun|L143
+展览|zhǎnlǎn|exhibition|noun|L143
+时尚|shíshàng|fashion; fashionable|noun|L143
+风格|fēnggé|style|noun|L143
+休闲|xiūxián|leisure|noun|L143
+宠物|chǒngwù|pet|noun|L143
+运气|yùnqi|luck|noun|L143

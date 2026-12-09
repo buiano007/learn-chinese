@@ -183,3 +183,19 @@ L124|The lost phone|5|Waiter|them|你们是在找这个手机吗？|nǐmen shì 
 L124|The lost phone|6|You|me|对！原来在这儿！|duì! yuánlái zài zhèr!|Yes! So that's where it was!
 L124|The lost phone|7|Waiter|them|刚才有人交给我们的。|gāngcái yǒu rén jiāo gěi wǒmen de.|Someone just handed it in.
 L124|The lost phone|8|You|me|太感谢你们了！|tài gǎnxiè nǐmen le!|Thank you so much!
+L144|At the doctor's|1|Doctor|them|请坐，你哪儿不舒服？|qǐng zuò, nǐ nǎr bù shūfu?|Have a seat. What's the problem?
+L144|At the doctor's|2|You|me|我头晕，还一直咳嗽。|wǒ tóu yūn, hái yìzhí késou.|I'm dizzy and I keep coughing.
+L144|At the doctor's|3|Doctor|them|多长时间了？|duō cháng shíjiān le?|How long has it been?
+L144|At the doctor's|4|You|me|差不多三天了。|chàbuduō sān tiān le.|About three days.
+L144|At the doctor's|5|Doctor|them|你对什么药过敏吗？|nǐ duì shénme yào guòmǐn ma?|Are you allergic to any medicine?
+L144|At the doctor's|6|You|me|没有，我不过敏。|méiyǒu, wǒ bú guòmǐn.|No, I'm not allergic.
+L144|At the doctor's|7|Doctor|them|是感冒，不严重。多喝水，好好休息，两天就能恢复。|shì gǎnmào, bù yánzhòng. duō hē shuǐ, hǎohǎo xiūxi, liǎng tiān jiù néng huīfù.|It's a cold, nothing serious. Drink lots of water and rest, and you'll recover in two days.
+L144|At the doctor's|8|You|me|太好了，谢谢大夫！|tài hǎo le, xièxie dàifu!|Great, thank you, doctor!
+L145|A new project|1|Boss|them|这个项目由你负责。|zhège xiàngmù yóu nǐ fùzé.|You'll be in charge of this project.
+L145|A new project|2|You|me|没问题。我们的目标是什么？|méi wèntí. wǒmen de mùbiāo shì shénme?|No problem. What's our goal?
+L145|A new project|3|Boss|them|年底以前，销售增长百分之二十。|niándǐ yǐqián, xiāoshòu zēngzhǎng bǎi fēnzhī èrshí.|Grow sales by 20% before the end of the year.
+L145|A new project|4|You|me|时间有点儿紧，我需要更多人员。|shíjiān yǒudiǎnr jǐn, wǒ xūyào gèng duō rényuán.|Time's a bit tight. I'll need more staff.
+L145|A new project|5|Boss|them|可以，你先做一个详细的方案。|kěyǐ, nǐ xiān zuò yí ge xiángxì de fāng'àn.|OK. Draw up a detailed plan first.
+L145|A new project|6|You|me|好的，我星期五以前交给您。|hǎo de, wǒ xīngqīwǔ yǐqián jiāo gěi nín.|Sure, I'll give it to you before Friday.
+L145|A new project|7|Boss|them|有困难随时找我。|yǒu kùnnan suíshí zhǎo wǒ.|Come to me any time if there are problems.
+L145|A new project|8|You|me|谢谢您的信任，我一定尽力。|xièxie nín de xìnrèn, wǒ yídìng jìnlì.|Thanks for trusting me. I'll do my best.

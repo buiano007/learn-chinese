@@ -165,3 +165,41 @@ AABB adjectives|Doubling for emphasis|Some two-character adjectives double each 
 通过 …|Through|通过 + a way or person means "by means of".|我通过朋友认识了她。|wǒ tōngguò péngyou rènshi le tā.|I met her through a friend.|L121
 … 之一|One of|之一 after a group means "one of them".|长城是中国最有名的地方之一。|Chángchéng shì Zhōngguó zuì yǒumíng de dìfang zhī yī.|The Great Wall is one of the most famous places in China.|L122
 随便 + verb|However you like|随便 + verb means do it however you like.|你随便点吧，我请客。|nǐ suíbiàn diǎn ba, wǒ qǐng kè.|Order whatever you like, it's my treat.|L122
+作为 + role|As (a role)|作为 + a role says in what role you act.|作为老师，他非常负责。|zuòwéi lǎoshī, tā fēicháng fùzé.|As a teacher, he's very responsible.|L125
+万一 …|Just in case|万一 brings up something unlikely but possible, usually bad.|带把伞吧，万一下雨呢。|dài bǎ sǎn ba, wànyī xià yǔ ne.|Take an umbrella, just in case it rains.|L125
+根本 + 不 / 没|Not at all|根本 before 不 or 没 makes the negative much stronger.|我根本没听说过这件事。|wǒ gēnběn méi tīngshuō guo zhè jiàn shì.|I've never heard of this at all.|L126
+似乎 …|It seems|似乎 is a more formal 好像.|他似乎不太高兴。|tā sìhū bú tài gāoxìng.|He doesn't seem very happy.|L126
+搞 + result|Getting it done|搞 is a casual "do". 搞清楚 means to figure out, 搞错 means to get it wrong.|对不起，我搞错了。|duìbuqǐ, wǒ gǎo cuò le.|Sorry, I got it wrong.|L127
+装 + verb|Pretending|装 before a verb or adjective means to pretend.|他装不知道。|tā zhuāng bù zhīdào.|He's pretending not to know.|L127
+verb + 碎|Smashed|碎 after a verb means it broke into pieces: 打碎, 摔碎.|我不小心把碗打碎了。|wǒ bù xiǎoxīn bǎ wǎn dǎ suì le.|I accidentally broke the bowl.|L128
+一 + measure word + 也 / 都 + 没|Not even one|一 + measure word + 也没 or 都没 means not even one.|我一分钱都没有。|wǒ yì fēn qián dōu méiyǒu.|I don't have a single cent.|L128
+对 … 进行 + verb|Carrying out|对 + thing + 进行 + a two-character verb is a formal way to say you act on it.|我们对这个问题进行了讨论。|wǒmen duì zhège wèntí jìnxíng le tǎolùn.|We discussed this problem.|L129
+采取措施|Taking measures|采取 goes with 措施 or 行动 for taking action.|我们必须马上采取措施。|wǒmen bìxū mǎshàng cǎiqǔ cuòshī.|We must take measures right away.|L129
+跟 + party + 签合同|Signing a contract|签 means to sign. 跟 + company or person + 签合同 means to sign a contract with them.|我们跟那家公司签了合同。|wǒmen gēn nà jiā gōngsī qiān le hétong.|We signed a contract with that company.|L130
+比 … 增长了 + amount|Growth on last time|比 + time + 增长了 + amount says how much something grew.|今年的收入比去年增长了百分之十。|jīnnián de shōurù bǐ qùnián zēngzhǎng le bǎi fēnzhī shí.|This year's income is up 10% on last year.|L130
+由 + person + verb|Who does it|由 + person + verb says who is responsible.|这件事由我来处理。|zhè jiàn shì yóu wǒ lái chǔlǐ.|I'll handle this.|L131
+要是 … 的话|If|要是 is a spoken 如果. 的话 at the end is optional.|要是你有时间的话，来帮帮我。|yàoshi nǐ yǒu shíjiān de huà, lái bāngbang wǒ.|If you have time, come and help me.|L131
+为了 … 而 …|For the sake of|为了 + goal + 而 + verb is a formal way to say why you do something.|他为了梦想而努力。|tā wèile mèngxiǎng ér nǔlì.|He works hard for his dream.|L132
+面对 + difficulty|Facing it|面对 + a difficulty means to face it.|面对困难，不要放弃。|miànduì kùnnan, bú yào fàngqì.|Don't give up when you face difficulties.|L132
+对 … 感到 + feeling|Feeling about something|对 + thing + 感到 + a feeling says how you feel about it.|我对结果感到很满意。|wǒ duì jiéguǒ gǎndào hěn mǎnyì.|I'm very satisfied with the result.|L133
+期待 + thing|Looking forward to|期待 + a noun or a clause means to look forward to it.|我很期待你的回信。|wǒ hěn qīdài nǐ de huíxìn.|I'm looking forward to your reply.|L133
+A 是 A，就是 …|Yes, but …|Repeat the adjective with 是, then 就是 + the problem.|这件衣服好看是好看，就是太贵了。|zhè jiàn yīfu hǎokàn shì hǎokàn, jiùshì tài guì le.|This top looks nice, it's just too expensive.|L134
+显得 + adjective|Comes across as|显得 + adjective says how someone looks or seems.|她今天显得很累。|tā jīntiān xiǎnde hěn lèi.|She looks tired today.|L134
+在我看来|In my view|在我看来 introduces your opinion.|在我看来，这个方案不错。|zài wǒ kànlái, zhège fāng'àn búcuò.|In my view, this plan is good.|L135
+与其 … 不如 …|Better … than …|与其 gives the worse option, 不如 the better one.|与其在家睡觉，不如出去走走。|yǔqí zài jiā shuì jiào, bùrú chūqù zǒuzou.|Rather than sleep at home, better to go out for a walk.|L135
+嫁给 + person|Marrying someone|嫁给 is for a woman marrying a man. 娶 is for a man marrying a woman.|她嫁给了一个医生。|tā jià gěi le yí ge yīshēng.|She married a doctor.|L136
+跟 + person + 结婚|Getting married|跟 + person + 结婚 or 离婚 works for anyone.|他跟女朋友结婚了。|tā gēn nǚpéngyou jié hūn le.|He married his girlfriend.|L136
+据 … 报道|According to reports|据 + source + 报道 or 说 says where news comes from.|据新闻报道，明天有大雨。|jù xīnwén bàodào, míngtiān yǒu dà yǔ.|According to the news, there'll be heavy rain tomorrow.|L137
+在 … 下|With someone's help|在 + someone's help or support + 下 means "with" or "under".|在大家的帮助下，我们成功了。|zài dàjiā de bāngzhù xià, wǒmen chénggōng le.|With everyone's help, we succeeded.|L137
+被称为 …|Known as|被称为 means "is called" or "is known as".|熊猫被称为中国的国宝。|xióngmāo bèi chēngwéi Zhōngguó de guóbǎo.|The panda is known as China's national treasure.|L138
+有 + time + 的历史|A history of|有 + length of time + 的历史 says how old something is.|中国有五千年的历史。|Zhōngguó yǒu wǔqiān nián de lìshǐ.|China has five thousand years of history.|L138
+用 … 来 + verb|Using it to|用 + tool + 来 + verb says what you use it for.|我们用这个软件来学习中文。|wǒmen yòng zhège ruǎnjiàn lái xuéxí Zhōngwén.|We use this app to learn Chinese.|L139
+… 以上 / 以下|Above or below|以上 after a number means "or more", 以下 means "or less".|百分之九十以上的人有手机。|bǎi fēnzhī jiǔshí yǐshàng de rén yǒu shǒujī.|Over 90% of people have a phone.|L139
+verb + 伤|Getting hurt|伤 after a verb says someone got hurt: 摔伤, 撞伤.|他踢球时把腿摔伤了。|tā tī qiú shí bǎ tuǐ shuāi shāng le.|He hurt his leg playing football.|L140
+对 … 过敏|Allergic to|对 + thing + 过敏 means you're allergic to it.|她对猫过敏。|tā duì māo guòmǐn.|She's allergic to cats.|L140
+verb + 满|Full of|满 after a verb means filled up: 坐满, 挤满, 写满.|广场上挤满了人。|guǎngchǎng shang jǐ mǎn le rén.|The square was packed with people.|L141
+顺着 … 走|Follow along|顺着 + a road or river + 走 means to follow it.|顺着这条路一直走就到了。|shùnzhe zhè tiáo lù yìzhí zǒu jiù dào le.|Just follow this road and you'll get there.|L141
+verb + 不起|Can't afford|不起 after 买 or 吃 means you can't afford it.|这么贵的东西我买不起。|zhème guì de dōngxi wǒ mǎi bu qǐ.|I can't afford something this expensive.|L142
+多 + verb + 点儿|Have some more|多 before a verb and 点儿 after tell someone to have more.|你多吃点儿！|nǐ duō chī diǎnr!|Have some more!|L142
+为 + person + 加油|Cheering someone on|为 + person + 加油 means to cheer them on.|我们都为你加油！|wǒmen dōu wèi nǐ jiā yóu!|We're all cheering for you!|L143
+… 迷|A big fan|迷 after a hobby means a fan of it: 球迷, 电影迷, 书迷.|我爸爸是个足球迷。|wǒ bàba shì ge zúqiú mí.|My dad is a big football fan.|L143
