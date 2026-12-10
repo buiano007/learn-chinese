@@ -50,6 +50,7 @@
   --r-sm: 12px; --r-md: 16px; --r-lg: 22px; --r-xl: 28px; --r-pill: 999px;
   --max: 560px;
   --top-h: 60px;
+  --top-pad: env(safe-area-inset-top, 0px); /* space above the top bar for the status bar */
   --nav-h: 70px;
   --ease: cubic-bezier(.22, 1, .36, 1);
   --spring: cubic-bezier(.34, 1.56, .64, 1);
@@ -106,7 +107,7 @@ body.no-pinyin .py:not(.py-keep), body.no-pinyin .ct-py { display: none; }
 /* ---------- shell ---------- */
 .app { max-width: var(--max); margin: 0 auto; min-height: 100dvh; padding-bottom: calc(var(--nav-h) + env(safe-area-inset-bottom) + 16px); }
 .topbar {
-  position: sticky; top: 0; z-index: 30; height: calc(var(--top-h) + env(safe-area-inset-top)); padding: env(safe-area-inset-top) 16px 0;
+  position: sticky; top: 0; z-index: 30; min-height: calc(var(--top-h) + var(--top-pad)); padding: var(--top-pad) 16px 0;
   display: flex; align-items: center; justify-content: space-between; gap: 12px;
   background: color-mix(in srgb, var(--bg) 86%, transparent); backdrop-filter: saturate(1.4) blur(14px); -webkit-backdrop-filter: saturate(1.4) blur(14px);
   border-bottom: 1px solid color-mix(in srgb, var(--line) 70%, transparent);
@@ -396,7 +397,7 @@ body.player-open .toast { bottom: 140px; }
 
 /* ---------- settings popover ---------- */
 .settings-pop {
-  position: fixed; z-index: 60; top: calc(var(--top-h) + env(safe-area-inset-top) + 6px); right: max(12px, calc(50% - var(--max) / 2 + 12px));
+  position: fixed; z-index: 60; top: calc(var(--top-h) + var(--top-pad) + 6px); right: max(12px, calc(50% - var(--max) / 2 + 12px));
   width: 290px; padding: 8px; border-radius: var(--r-lg); background: var(--surface); border: 1px solid var(--line); box-shadow: var(--shadow-lg);
   opacity: 0; transform: translateY(-6px) scale(.98); transform-origin: top right; transition: opacity .18s, transform .22s var(--ease);
 }
@@ -472,7 +473,7 @@ body.player-open .toast { bottom: 140px; }
 .player.open { opacity: 1; transform: none; }
 .player-top {
   display: flex; align-items: center; gap: 12px; width: 100%; max-width: var(--max); margin: 0 auto;
-  padding: calc(10px + env(safe-area-inset-top)) 16px 10px;
+  padding: calc(10px + var(--top-pad)) 16px 10px;
 }
 .pbar { flex: 1; height: 12px; border-radius: 6px; background: var(--sunken); overflow: hidden; }
 .pbar i { display: block; height: 100%; width: 0; border-radius: 6px; background: linear-gradient(90deg, var(--jade), #5CC5A6); transition: width .45s var(--ease); position: relative; }
@@ -673,4 +674,14 @@ body.player-open .toast { bottom: 140px; }
   max-width: 150px; height: 34px; padding: 0 28px 0 10px; border-radius: 10px; border: 1.5px solid var(--line);
   background: var(--sunken) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='m7 10 5 5 5-5' fill='none' stroke='%238A8177' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 6px center / 18px;
   color: var(--ink); font: inherit; font-size: 13px; font-weight: 700; -webkit-appearance: none; appearance: none;
+}
+
+/* ---------- installed app (Home Screen, full screen) ----------
+   iPadOS can report a zero safe-area inset in full screen, so the top bar
+   slid under the status bar. Give it a fallback, let it grow, and paint the
+   strip behind the status bar with the page background so it looks seamless. */
+@media (display-mode: standalone), (display-mode: fullscreen) {
+  :root { --top-pad: calc(env(safe-area-inset-top, 20px) + 16px); }
+  html, body { background: var(--bg); }
+  .topbar { height: auto; background: var(--bg); }
 }
