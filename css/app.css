@@ -685,3 +685,17 @@ body.player-open .toast { bottom: 140px; }
   html, body { background: var(--bg); }
   .topbar { height: auto; background: var(--bg); }
 }
+
+/* ---------- speaking focus: sound and pinyin first, characters hidden ---------- */
+.set-speak > span small { display: block; max-width: 210px; margin-top: 2px; font-size: 11.5px; font-weight: 500; color: var(--ink-3); line-height: 1.3; }
+body.speak-mode #player .hz, body.speak-mode .preview-chips { display: none; }
+body.speak-mode #player .teach-py, body.speak-mode #player .fc-back .teach-py { font-size: 34px; }
+body.speak-mode #player .q-py { font-size: 30px; font-weight: 700; }
+body.speak-mode #player .opt-py { font-size: 19px; font-weight: 700; }
+body.speak-mode #player .bubble .py, body.speak-mode #player .ex .py { font-size: 17px; }
+body.speak-mode .pr-main .py, body.speak-mode .ex .py { order: -1; font-size: 17px; }
+body.speak-mode .pr-hz, body.speak-mode #view-phrases .ex .hz { font-size: 14px; color: var(--ink-3); }
+.tile.py-tile { font-family: var(--font); font-size: 19px; font-weight: 700; }
+.rate-row.two { grid-template-columns: 1fr 1fr; }
+.say-answer { display: flex; flex-direction: column; align-items: center; margin-top: 18px; animation: pop .25s var(--spring); }
+.fc-en { margin-top: 14px; }

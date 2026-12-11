@@ -3,6 +3,7 @@
   var P = window.Pinyin, esc = P.esc;
   var A = window.App, C = A.Course;
   var icon = A.icon, hz = A.hz, py = A.py, playBtn = A.playBtn;
+  function speakOn() { return !!Store.settings().speak; }
 
   /* ------------------------------------------------------------------ */
   /* Player engine                                                        */
@@ -307,10 +308,38 @@
   }
 
   function cardReveal(c) {
+    if (speakOn()) return P.pinyinHTML(c.pinyin) + ' · ' + esc(c.meaning);
     return '<span lang="zh-CN">' + esc(c.hanzi) + '</span> · ' + P.pinyinHTML(c.pinyin) + ' · ' + esc(c.meaning);
   }
 
   var Q = {
+    hear: function (card, pool) {
+      return mcq({
+        label: 'Listen. What does it mean?', key: card.key, say: card.hanzi, sayOnRight: false,
+        prompt: '<button class="big-play" data-say="' + esc(card.hanzi) + '" aria-label="Play again">' + icon('speaker') + '</button>',
+        options: [{ html: esc(card.meaning), correct: true }].concat(distract(card, pool, 'meaning', 3).map(function (d) { return { html: esc(d.meaning) }; })),
+        reveal: cardReveal(card)
+      });
+    },
+    say: function (card) {
+      function make() {
+        return { type: 'say', make: make, render: function (st, ctx) {
+          st.innerHTML = '<div class="question"><span class="q-label">Say it in Chinese</span><div class="q-en">“' + esc(card.meaning) + '”</div>' +
+            '<p class="q-sub">Say it out loud first, then check.</p>' +
+            '<div class="say-answer" id="s-ans" hidden>' + py(card.pinyin, 'q-py py-keep') + playBtn(card.hanzi, 'sm q-play', 'Hear it again') + '</div></div>';
+          ctx.actions('<button class="btn btn-primary btn-block" id="s-show">' + icon('mic') + 'I said it. Check</button>');
+          document.getElementById('s-show').onclick = function () {
+            st.querySelector('#s-ans').hidden = false;
+            Speech.speak(card.hanzi);
+            ctx.actions('<div class="rate-row two"><button class="btn rate again" id="s-no"><b>Not quite</b><small>Try again later</small></button>' +
+              '<button class="btn rate good btn-primary" id="s-yes"><b>Got it</b><small>It matched</small></button></div>');
+            document.getElementById('s-no').onclick = function () { ctx.answer(false, { key: card.key }); };
+            document.getElementById('s-yes').onclick = function () { ctx.answer(true, { key: card.key }); };
+          };
+        } };
+      }
+      return make();
+    },
     meaning: function (card, pool) {
       return mcq({
         label: 'What does this mean?', key: card.key, say: card.hanzi, autoplay: true,
@@ -371,20 +400,25 @@
       return make();
     },
     build: function (card) {
-      var tiles = P.hanOnly(card.hanzi);
+      var han = P.hanOnly(card.hanzi);
+      var tiles = han, sayTile = han;
+      if (speakOn()) {
+        tiles = P.syllables(card.pinyin).filter(function (x) { return !x.sep; }).map(function (x) { return x.text.toLowerCase(); });
+        sayTile = tiles.length === han.length ? han : null;
+      }
       function make() {
         return { type: 'build', make: make, render: function (st, ctx) {
           var order = A.shuffle(tiles.map(function (t, i) { return { t: t, i: i }; }));
           if (tiles.length > 1 && order.every(function (o, i) { return o.i === i; })) order.reverse();
           st.innerHTML = '<div class="question"><span class="q-label">Build the sentence</span><div class="q-en">“' + esc(card.meaning) + '”</div>' +
             '<div class="build-line" id="b-line"></div><div class="build-bank" id="b-bank">' +
-            order.map(function (o, k) { return '<button class="tile" data-k="' + k + '" lang="zh-CN">' + esc(o.t) + '</button>'; }).join('') + '</div></div>';
+            order.map(function (o, k) { return '<button class="tile' + (tiles !== han ? ' py-tile' : '') + '" data-k="' + k + '" data-i="' + o.i + '" lang="zh-CN">' + esc(o.t) + '</button>'; }).join('') + '</div></div>';
           var line = st.querySelector('#b-line'), bank = st.querySelector('#b-bank');
           var btn = ctx.waitNext('Check');
           function update() { btn.disabled = line.children.length !== tiles.length; }
           bank.onclick = function (e) {
             var t = e.target.closest('.tile'); if (!t || Player.run.locked) return;
-            line.appendChild(t); Speech.speak(t.textContent, { rate: 1 }); update();
+            line.appendChild(t); if (sayTile) Speech.speak(sayTile[Number(t.dataset.i)], { rate: 1 }); update();
           };
           line.onclick = function (e) {
             var t = e.target.closest('.tile'); if (!t || Player.run.locked) return;
@@ -488,10 +522,12 @@
       steps.push(S.dialogue(it.dialogue, title));
       var lines = it.dialogue.map(function (x) { return C.card('l:' + x.hanzi); });
       var mine = it.dialogue.filter(function (x) { return x.side === 'me'; }).map(function (x) { return C.card('l:' + x.hanzi); });
-      A.shuffle(lines).slice(0, 4).forEach(function (c) { steps.push(Q.meaning(c, lines)); });
+      var sp = speakOn();
+      A.shuffle(lines).slice(0, sp ? 6 : 4).forEach(function (c) { steps.push((sp ? Q.hear : Q.meaning)(c, lines)); });
       mine.forEach(function (c, i) {
         var n = P.hanOnly(c.hanzi).length;
-        steps.push(n >= 3 && n <= 9 && i % 2 === 0 ? Q.build(c) : Q.listen(c, lines));
+        if (sp) steps.push(Q.say(c));
+        else steps.push(n >= 3 && n <= 9 && i % 2 === 0 ? Q.build(c) : Q.listen(c, lines));
         keys.push(c.key);
       });
       steps.push(S.dialogue(it.dialogue, title + ' · once more'));
@@ -500,23 +536,27 @@
       var vocab = it.vocab.map(function (w) { return C.card('w:' + w.hanzi); });
       var phr = it.phrases.map(function (p) { return C.card('p:' + p.hanzi); });
       var gr = it.grammar.slice();
+      var sp = speakOn();
+      var wordQs = sp ? [Q.hear, Q.meaning, Q.listen] : [Q.meaning, Q.hanzi, Q.listen];
       chunk(vocab, 5).forEach(function (grp) {
         grp.forEach(function (c) { steps.push(S.learn(c, 'New word')); keys.push(c.key); });
-        A.shuffle(grp).forEach(function (c, i) { steps.push([Q.meaning, Q.hanzi, Q.listen][i % 3](c, grp.length >= 4 ? vocab : pl.words)); });
+        A.shuffle(grp).forEach(function (c, i) { steps.push(wordQs[i % 3](c, grp.length >= 4 ? vocab : pl.words)); });
+        if (sp) A.shuffle(grp).slice(0, 2).forEach(function (c) { steps.push(Q.say(c)); });
         if (gr.length) steps.push(S.grammar(gr.shift()));
       });
       chunk(phr, 4).forEach(function (grp) {
         grp.forEach(function (c) { steps.push(S.learn(c, 'Useful phrase')); keys.push(c.key); });
         A.shuffle(grp).forEach(function (c, i) {
-          var n = P.hanOnly(c.hanzi).length;
-          if (i % 2 === 0 && n >= 3 && n <= 8) steps.push(Q.build(c));
-          else steps.push(Q.meaning(c, phr.length >= 4 ? phr : pl.words));
+          var n = P.hanOnly(c.hanzi).length, pool = phr.length >= 4 ? phr : pl.words;
+          if (sp) steps.push(i % 3 === 0 ? Q.say(c) : i % 3 === 1 ? Q.hear(c, pool) : (n >= 3 && n <= 8 ? Q.build(c) : Q.say(c)));
+          else if (i % 2 === 0 && n >= 3 && n <= 8) steps.push(Q.build(c));
+          else steps.push(Q.meaning(c, pool));
         });
         if (gr.length) steps.push(S.grammar(gr.shift()));
       });
       gr.forEach(function (g) { steps.push(S.grammar(g)); });
       var mix = A.shuffle(vocab.concat(phr)).slice(0, 4);
-      mix.forEach(function (c) { steps.push(Q.listen(c, vocab.concat(phr).length >= 4 ? vocab.concat(phr) : pl.words)); });
+      mix.forEach(function (c, i) { steps.push((sp && i % 2 ? Q.hear : Q.listen)(c, vocab.concat(phr).length >= 4 ? vocab.concat(phr) : pl.words)); });
     }
     return { steps: steps, keys: keys };
   }
@@ -529,9 +569,12 @@
       var extra = '';
       if (card.type === 'char' && card.src) extra = '<p class="memory-tip">' + icon('star') + esc(card.src.memory_tip) + '</p>';
       if (card.src && card.src.note) extra = '<p class="teach-note">' + esc(card.src.note) + '</p>';
+      var front = speakOn() && card.type !== 'char'
+        ? '<div class="q-en fc-en">“' + esc(card.meaning) + '”</div><p class="q-sub">Say it in Chinese, then flip</p>'
+        : '<div class="fc-hz">' + hz(card.hanzi, card.pinyin) + '</div><p class="q-sub">Say it out loud, then flip</p>';
       st.innerHTML = '<div class="flashcard" id="fc">' +
         '<div class="fc-face fc-front"><span class="tag">' + ({ char: 'Character', word: 'Word', phrase: 'Phrase', line: 'Sentence' }[card.type] || '') + '</span>' +
-          '<div class="fc-hz">' + hz(card.hanzi, card.pinyin) + '</div><p class="q-sub">Say it out loud, then flip</p></div>' +
+          front + '</div>' +
         '<div class="fc-face fc-back"><div class="fc-hz sm">' + hz(card.hanzi, card.pinyin) + '</div>' + py(card.pinyin, 'teach-py py-keep') +
           '<div class="teach-en">' + esc(card.meaning) + '</div>' + extra + playBtn(card.hanzi, 'xl') + '</div>' +
       '</div>';
@@ -588,7 +631,7 @@
     },
 
     review: function () {
-      var due = Store.dueKeys().filter(function (k) { return C.card(k); }).slice(0, 20);
+      var due = Store.dueKeys().filter(function (k) { return C.card(k) && !(speakOn() && C.card(k).type === 'char'); }).slice(0, 20);
       if (!due.length) return A.toast('Nothing due right now');
       Player.open(A.shuffle(due).map(function (k) { return flash(C.card(k)); }), {
         title: 'Review', kind: 'review', finishTitle: 'Review done!',
@@ -604,13 +647,17 @@
       var learned = Store.allKeys().map(function (k) { return C.card(k); }).filter(Boolean).filter(function (c) { return c.type !== 'line' || P.hanOnly(c.hanzi).length < 8; });
       var base = learned.length >= 6 ? learned : learned.concat(C.items('L09').vocab.concat(C.items('L10').vocab).map(function (w) { return C.card('w:' + w.hanzi); }));
       var steps = [];
-      var titles = { tones: 'Tone trainer', listen: 'Listening', meaning: 'Meanings', write: 'Writing' };
+      var titles = { tones: 'Tone trainer', listen: 'Listening', meaning: 'Meanings', write: 'Writing', speak: 'Speaking' };
+      var sp = speakOn();
+      if (sp) base = base.filter(function (c) { return c.type !== 'char'; });
       if (mode === 'tones') {
         A.shuffle(singleSyllables()).slice(0, 15).forEach(function (x) { steps.push(Q.tone(x)); });
       } else if (mode === 'listen') {
-        A.shuffle(base).slice(0, 10).forEach(function (c) { steps.push(Q.listen(c, c.type === 'char' ? pl.chars : base.length >= 8 ? base : pl.words)); });
+        A.shuffle(base).slice(0, 10).forEach(function (c, i) { steps.push((sp && i % 2 === 0 ? Q.hear : Q.listen)(c, c.type === 'char' ? pl.chars : base.length >= 8 ? base : pl.words)); });
       } else if (mode === 'meaning') {
-        A.shuffle(base).slice(0, 10).forEach(function (c, i) { steps.push(i % 2 ? Q.hanzi(c, c.type === 'char' ? pl.chars : pl.words) : Q.meaning(c, c.type === 'char' ? pl.chars : pl.words)); });
+        A.shuffle(base).slice(0, 10).forEach(function (c, i) { steps.push(i % 2 ? (sp ? Q.hear : Q.hanzi)(c, c.type === 'char' ? pl.chars : pl.words) : Q.meaning(c, c.type === 'char' ? pl.chars : pl.words)); });
+      } else if (mode === 'speak') {
+        A.shuffle(base).slice(0, 10).forEach(function (c) { steps.push(Q.say(c)); });
       } else if (mode === 'write') {
         var cs = C.data.Characters.filter(function (c) { return Store.card('c:' + c.char); });
         if (cs.length < 3) cs = C.items('L05').chars;

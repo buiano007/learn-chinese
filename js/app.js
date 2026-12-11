@@ -81,15 +81,20 @@
       });
       return order;
     },
+    optional: function (l) { return !!Store.settings().speak && l.kind === 'characters'; },
     nextLesson: function () {
       var ls = Course.lessons();
-      for (var i = 0; i < ls.length; i++) if (!Store.lessonDone(ls[i].lesson_id)) return ls[i];
+      for (var i = 0; i < ls.length; i++) if (!Store.lessonDone(ls[i].lesson_id) && !Course.optional(ls[i])) return ls[i];
       return null;
     },
     isUnlocked: function (id) {
       var ls = Course.lessons();
       for (var i = 0; i < ls.length; i++) {
-        if (ls[i].lesson_id === id) return i === 0 || !!Store.lessonDone(ls[i - 1].lesson_id) || !!Store.lessonDone(id);
+        if (ls[i].lesson_id !== id) continue;
+        if (Store.lessonDone(id)) return true;
+        var j = i - 1;
+        while (j >= 0 && Course.optional(ls[j])) j--;
+        return j < 0 || !!Store.lessonDone(ls[j].lesson_id);
       }
       return false;
     }
@@ -240,7 +245,9 @@
   /* ---------------- settings ---------------- */
   function applySettings() {
     var s = Store.settings();
-    document.body.classList.toggle('no-pinyin', !s.pinyin);
+    document.body.classList.toggle('no-pinyin', !s.pinyin && !s.speak);
+    document.body.classList.toggle('speak-mode', !!s.speak);
+    document.getElementById('set-speak').setAttribute('aria-checked', String(!!s.speak));
     document.body.classList.toggle('no-tones', !s.toneColors);
     document.getElementById('set-pinyin').setAttribute('aria-checked', String(!!s.pinyin));
     document.getElementById('set-tones').setAttribute('aria-checked', String(!!s.toneColors));
@@ -290,6 +297,11 @@
     });
     document.addEventListener('keydown', function (e) {
       if (e.key === 'Escape') { closeSettings(); if (!document.getElementById('sheet').hidden) App.closeSheet(); }
+    });
+    document.getElementById('set-speak').addEventListener('click', function () {
+      var on = !Store.settings().speak;
+      Store.setSetting('speak', on); applySettings(); App.refresh();
+      App.toast(on ? 'Speaking focus on' : 'Speaking focus off');
     });
     document.getElementById('set-pinyin').addEventListener('click', function () { Store.setSetting('pinyin', !Store.settings().pinyin); applySettings(); });
     document.getElementById('set-tones').addEventListener('click', function () { Store.setSetting('toneColors', !Store.settings().toneColors); applySettings(); });
@@ -373,7 +385,7 @@
           return '<li class="path-item ' + (i % 2 ? 'right' : 'left') + '">' +
             '<button class="node ' + cls + '" data-lesson="' + l.lesson_id + '" aria-label="Lesson ' + l.order + ': ' + esc(l.title) + '">' +
               '<span class="node-disc">' + (d ? icon('check') : cls === 'locked' ? icon('lock') : icon(KIND_ICON[l.kind] || 'book')) + '</span>' +
-              '<span class="node-text"><small>Lesson ' + l.order + '</small><b>' + esc(l.title) + '</b>' + stars + '</span>' +
+              '<span class="node-text"><small>Lesson ' + l.order + (Course.optional(l) && !d ? ' · optional' : '') + '</small><b>' + esc(l.title) + '</b>' + stars + '</span>' +
             '</button></li>';
         }).join('');
         return '<section class="unit">' +
@@ -419,9 +431,9 @@
         '<h3 class="section-title">Practice</h3>' +
         '<div class="practice-grid">' +
           tile('tones', 'ear', 'Tone trainer', 'Hear a word, pick the tone', 't-red') +
-          tile('listen', 'speaker', 'Listening', 'Hear it, find the word', 't-blue') +
+          tile('listen', 'speaker', 'Listening', Store.settings().speak ? 'Hear it, pick the meaning' : 'Hear it, find the word', 't-blue') +
           tile('meaning', 'book', 'Meanings', 'Quick-fire word quiz', 't-jade') +
-          tile('write', 'pen', 'Writing', 'Draw characters stroke by stroke', 't-gold') +
+          (Store.settings().speak ? tile('speak', 'mic', 'Speaking', 'See English, say it in Chinese', 't-gold') : tile('write', 'pen', 'Writing', 'Draw characters stroke by stroke', 't-gold')) +
         '</div>';
 
       el.onclick = function (e) {

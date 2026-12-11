@@ -15,7 +15,7 @@
     streak: { count: 0, last: '' },
     days: {},                      // 'Y-M-D' -> items practised that day
     tones: { 1: [0, 0], 2: [0, 0], 3: [0, 0], 4: [0, 0] }, // [right, wrong]
-    settings: { pinyin: true, toneColors: true, speed: 0.85, goal: 20 },
+    settings: { pinyin: true, toneColors: true, speed: 0.85, goal: 20, speak: false },
     learnerId: ''
   };
 
